@@ -559,7 +559,7 @@ export const mexico: LeaderSeed[] = [
 		id: 18061,
 		countryId,
 		name: `Porfirio Díaz`,
-		party: `National Porfirist party`,
+		party: `National Porfirist Party`,
 		leaning: leanings.CENTER_RIGHT,
 		tookOffice: `1 December 1884`,
 		leftOffice: `25 May 1911`,

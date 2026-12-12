@@ -39,7 +39,7 @@ export const events = [
 		title: `Battle of Ayacucho`,
 		date: new Date(1824, 11, 9),
 		country: `Peru`,
-		description: `The Battle of Ayacucho was a crucial military clash in the Peruvian War of Independence led by Simón Bolivar's lieutenant Antonio José de Sucre. A decisive victory by the Patriot forces would result in the independence of Peru and Bolivia, and the end of Spanish rule in South America.`,
+		description: `The Battle of Ayacucho was a crucial military clash in the Peruvian War of Independence led by Simón Bolívar's lieutenant Antonio José de Sucre. A decisive victory by the Patriot forces would result in the independence of Peru and Bolivia, and the end of Spanish rule in South America.`,
 	},
 	{
 		title: `Mexican-American War`,
@@ -87,19 +87,19 @@ export const events = [
 		title: `Return to Democracy`,
 		date: new Date(1979, 7, 10),
 		country: `Ecuador`,
-		description: `Jaime Aguilera is elected president of Ecuador, marking the beginning of a return to democracy in Latin America. Over the next fifteen years, twenty countries in Latin America will return to democracy after decades of military rule.`,
+		description: `Jaime Roldós is elected president of Ecuador, marking the beginning of a return to democracy in Latin America. Over the next fifteen years, twenty countries in Latin America will return to democracy after decades of military rule.`,
 	},
 	{
 		title: `First Pink Tide`,
 		date: new Date(2007, 0, 10),
 		country: `Nicaragua`,
-		description: `Daniel Ortega is elected president of Nicaragua, following in the footsteps of leaders like Hugo Chávez of Venezuela, Evo Morales of Bolivia, and Néstor Kirchner in Argentina. The next decade will see nearly every country in South America elect a "pink", or left-leaning goverment.`,
+		description: `Daniel Ortega is elected president of Nicaragua, following in the footsteps of leaders like Hugo Chávez of Venezuela, Evo Morales of Bolivia, and Néstor Kirchner in Argentina. The next decade will see nearly every country in South America elect a "pink", or left-leaning government.`,
 	},
 	{
 		title: `Swing to the Populist Right`,
 		date: new Date(2019, 0, 1),
 		country: `Brazil`,
-		description: `Jair Bolsonaro is elected president of Brazil, continuing a global shift towards to populist right. Following in the footsteps of leaders like Donald Trump in the US, the first pink tide has been firmly ended across Latin America.`,
+		description: `Jair Bolsonaro is elected president of Brazil, continuing a global shift towards the populist right. Following in the footsteps of leaders like Donald Trump in the US, the first pink tide has been firmly ended across Latin America.`,
 	},
 	{
 		title: `Second Pink Tide`,

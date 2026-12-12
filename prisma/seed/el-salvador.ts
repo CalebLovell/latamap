@@ -813,7 +813,7 @@ export const elSalvador: LeaderSeed[] = [
 		id: 12089,
 		countryId,
 		name: `Andrés Ignacio Menéndez`,
-		party: `Armed Forces of El Salvador/National Pro-Patria Party`,
+		party: `Armed Forces of El Salvador / National Pro-Patria Party`,
 		leaning: leanings.FAR_RIGHT,
 		tookOffice: `29 August 1934`,
 		leftOffice: `1 March 1935`,
