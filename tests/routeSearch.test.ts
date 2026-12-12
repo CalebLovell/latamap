@@ -1,4 +1,4 @@
-import { describe, expect, it, vi } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 
 vi.mock("~/env", () => ({ env: { RESEND_API_KEY: "test-key" } }));
 vi.mock("~/db", () => ({ prisma: {} }));
@@ -94,5 +94,29 @@ describe("index route validateSearch", () => {
 		expect(validateSearch({ country: 42 }).country).toBe(
 			"United States of America",
 		);
+	});
+});
+
+describe("index route date stripping", () => {
+	const stripToday = Route.options.search?.middlewares?.[1] as unknown as (opts: {
+		search: Record<string, unknown>;
+		next: (s: Record<string, unknown>) => Record<string, unknown>;
+	}) => Record<string, unknown>;
+	const next = (s: Record<string, unknown>) => s;
+
+	afterEach(() => vi.useRealTimers());
+
+	it("drops the date from the URL when it is today", () => {
+		vi.useFakeTimers({ now: new Date(2024, 4, 10, 12) });
+		expect(stripToday({ search: { date: "2024-05-10" }, next })).toEqual({});
+	});
+
+	it("keeps yesterday's date once midnight has passed", () => {
+		vi.useFakeTimers({ now: new Date(2024, 4, 10, 23, 59) });
+		expect(stripToday({ search: { date: "2024-05-10" }, next })).toEqual({});
+		vi.setSystemTime(new Date(2024, 4, 11, 0, 1));
+		expect(stripToday({ search: { date: "2024-05-10" }, next })).toEqual({
+			date: "2024-05-10",
+		});
 	});
 });

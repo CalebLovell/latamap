@@ -11,3 +11,16 @@ export const parseDateParam = (s: string) => {
 	if (date > max) return max;
 	return date;
 };
+
+/**
+ * Leader dates are calendar days, not moments. Read them by their UTC day so
+ * every visitor (and the UTC server) sees the same day whatever their time zone.
+ */
+export const toDateKey = (d: Date | string) =>
+	new Date(d).toISOString().slice(0, 10);
+
+/** A leader date as local midnight of its calendar day, for date-fns `format`. */
+export const toCalendarDate = (d: Date | string) => {
+	const utc = new Date(d);
+	return new Date(utc.getUTCFullYear(), utc.getUTCMonth(), utc.getUTCDate());
+};

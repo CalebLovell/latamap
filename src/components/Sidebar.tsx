@@ -19,6 +19,7 @@ import {
 import { getRouteApi, useNavigate } from "@tanstack/react-router";
 import { format } from "date-fns";
 import * as React from "react";
+import { toCalendarDate } from "~/utils/date";
 
 const route = getRouteApi("/");
 
@@ -97,7 +98,7 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 	}`;
 	const formattedTookOffice = `Took office: ${
 		mostRecentLeader
-			? format(new Date(mostRecentLeader.tookOffice), `MMM do, yyyy`)
+			? format(toCalendarDate(mostRecentLeader.tookOffice), `MMM do, yyyy`)
 			: `Unknown`
 	}`;
 

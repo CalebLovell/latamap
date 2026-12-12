@@ -21,7 +21,7 @@ export const DateModal = () => {
 	const maxYear = React.useMemo(
 		() =>
 			leaders.reduce((max, l) => {
-				const y = new Date(l.tookOffice).getFullYear();
+				const y = new Date(l.tookOffice).getUTCFullYear();
 				return y > max ? y : max;
 			}, 1789),
 		[leaders],

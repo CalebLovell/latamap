@@ -1,3 +1,5 @@
+import { formatDateParam, toDateKey } from "~/utils/date";
+
 export type LeaderReturn = {
 	name: string;
 	party: string;
@@ -74,13 +76,10 @@ export const getLeaningColors = (mapColorType: MapKeyColorScheme) => {
 };
 
 export const getLeadersByDate = (leaders: LeaderReturn[], date: Date) => {
-	const leadersByDate = leaders.filter((x) => {
-		const tookOffice = new Date(x.tookOffice);
-		tookOffice.setHours(0, 0, 0, 0);
-		const leftOffice = x.leftOffice ? new Date(x.leftOffice) : new Date();
-		leftOffice.setHours(23, 59, 59, 999);
-		const dateIsBetween = date >= tookOffice && date <= leftOffice;
-		return dateIsBetween;
+	const day = formatDateParam(date);
+	return leaders.filter((x) => {
+		const tookOffice = toDateKey(x.tookOffice);
+		const leftOffice = x.leftOffice ? toDateKey(x.leftOffice) : "9999-12-31";
+		return tookOffice <= day && day <= leftOffice;
 	});
-	return leadersByDate;
 };

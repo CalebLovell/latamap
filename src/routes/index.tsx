@@ -25,7 +25,6 @@ const searchDefaults = {
 	disclaimerModal: false,
 	feedbackModal: false,
 	scheme: "default" as const,
-	date: formatDateParam(new Date()),
 	country: "United States of America",
 };
 
@@ -51,7 +50,17 @@ export const Route = createFileRoute("/")({
 				: "United States of America",
 	}),
 	search: {
-		middlewares: [stripSearchParams(searchDefaults)],
+		middlewares: [
+			stripSearchParams(searchDefaults),
+			// "Today" is checked on each navigation, not once at load, so a tab or
+			// server left running past midnight doesn't strip yesterday's date.
+			({ search, next }) => {
+				const result = next(search);
+				if (result.date !== formatDateParam(new Date())) return result;
+				const { date: _today, ...rest } = result;
+				return rest as typeof result;
+			},
+		],
 	},
 	loader: () => fetchData(),
 	// CDN-only cache: spares the DB on repeat hits while keeping data at most minutes old.
