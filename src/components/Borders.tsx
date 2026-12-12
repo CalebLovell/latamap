@@ -11,8 +11,9 @@ const route = getRouteApi("/");
 export const Borders = () => {
 	return (
 		<>
-			<SelectedBorders />
+			{/* Unselected first so the selected country's black outline is never covered by white arcs that meet it */}
 			<UnselectedBorders />
+			<SelectedBorders />
 		</>
 	);
 };
@@ -58,6 +59,7 @@ const SelectedBorders = () => {
 			fill="none"
 			className="transition duration-300 ease-in-out"
 			strokeLinejoin="round"
+			strokeLinecap="round"
 		/>
 	);
 };
