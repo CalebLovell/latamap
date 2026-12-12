@@ -235,7 +235,7 @@ export const bolivia: LeaderSeed[] = [
 		id: 3025,
 		countryId,
 		name: `Adolfo Ballivián`,
-		party: `The Red Party`,
+		party: `Red Party`,
 		leaning: leanings.CENTRIST,
 		tookOffice: `9 May 1873`,
 		leftOffice: `14 February 1874`,
@@ -585,7 +585,7 @@ export const bolivia: LeaderSeed[] = [
 	{
 		id: 3064,
 		countryId,
-		name: `Military Junta - René Barrientos, Alfredo Ovando Candía, René Barrientos, Alfredo Ovando Candía`,
+		name: `Military Junta - René Barrientos, Alfredo Ovando Candía`,
 		party: `Armed Forces of Bolivia`,
 		leaning: leanings.RIGHT,
 		tookOffice: `4 November 1964`,

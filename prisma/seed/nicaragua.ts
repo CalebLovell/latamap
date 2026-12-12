@@ -380,7 +380,7 @@ export const nicaragua: LeaderSeed[] = [
 		id: 19041,
 		countryId,
 		name: `Máximo Jerez and Tomás Martínez`,
-		party: `Non Partisan`,
+		party: `Non-partisan`,
 		leaning: leanings.CENTRIST,
 		tookOffice: `24 June 1857`,
 		leftOffice: `15 November 1857`,

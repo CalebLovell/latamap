@@ -109,7 +109,7 @@ export const cuba: LeaderSeed[] = [
 		id: 9011,
 		countryId,
 		name: `Pentarchy of 1933`,
-		party: `Nonpartisan`,
+		party: `Non-partisan`,
 		leaning: leanings.CENTRIST,
 		tookOffice: `5 September 1933`,
 		leftOffice: `10 September 1933`,
