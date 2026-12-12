@@ -63,6 +63,25 @@ describe("getLeadersByDate", () => {
 		expect(result).toHaveLength(1);
 	});
 
+	it("reads leader dates by their UTC day, whatever the viewer's time zone", () => {
+		const originalTz = process.env.TZ;
+		process.env.TZ = "America/Los_Angeles";
+		try {
+			// Stored as a seed run in Chicago did: local midnight there, 06:00 UTC.
+			const leader = createMockLeader({
+				tookOffice: new Date("2000-01-20T06:00:00Z"),
+				leftOffice: new Date("2004-01-20T06:00:00Z"),
+			});
+			expect(getLeadersByDate([leader], new Date(2000, 0, 19))).toHaveLength(0);
+			expect(getLeadersByDate([leader], new Date(2000, 0, 20))).toHaveLength(1);
+			expect(getLeadersByDate([leader], new Date(2004, 0, 20))).toHaveLength(1);
+			expect(getLeadersByDate([leader], new Date(2004, 0, 21))).toHaveLength(0);
+		} finally {
+			if (originalTz === undefined) delete process.env.TZ;
+			else process.env.TZ = originalTz;
+		}
+	});
+
 	it("returns empty array when no leaders match", () => {
 		const result = getLeadersByDate([], new Date(2000, 0, 1));
 		expect(result).toEqual([]);

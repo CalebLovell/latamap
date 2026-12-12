@@ -10,11 +10,12 @@ import { useRef } from "react";
 import Draggable from "react-draggable";
 import { getLeadersByDate, leaningLabels } from "~/data/types";
 import { formatDateParam, parseDateParam } from "~/routes/index";
+import { toCalendarDate, toDateKey } from "~/utils/date";
 
 const route = getRouteApi("/");
 
 const formatDate = (date: Date | undefined) =>
-	date ? format(new Date(date), `MMM d, yyyy`) : undefined;
+	date ? format(toCalendarDate(date), `MMM d, yyyy`) : undefined;
 
 export const DataPanel = () => {
 	const nodeRef = useRef<HTMLDivElement>(null);
@@ -102,7 +103,7 @@ export const DataPanel = () => {
 										<time
 											dateTime={
 												leader?.tookOffice
-													? formatDateParam(new Date(leader.tookOffice))
+													? toDateKey(leader.tookOffice)
 													: undefined
 											}
 										>
