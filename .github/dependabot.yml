@@ -1,0 +1,23 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "Etc/UTC"
+    open-pull-requests-limit: 5
+    groups:
+      # Security fixes, opened as soon as an advisory is published
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
+      # Weekly minor and patch bumps in one PR; majors get their own PRs
+      minor-and-patch:
+        applies-to: version-updates
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+    ignore:
+      # Pinned: newer versions reject the current biome.json
+      - dependency-name: "@biomejs/biome"
