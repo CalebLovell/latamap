@@ -28,7 +28,7 @@ export const DisclaimerModal = () => {
 						search: (prev) => ({ ...prev, disclaimerModal: false }),
 					})
 				}
-				className="fixed top-0 left-0 z-40 h-full w-full overflow-y-auto overflow-x-hidden text-gray-800"
+				className="fixed top-0 left-0 z-40 h-full w-full overflow-x-hidden overflow-y-auto text-gray-800"
 			>
 				<TransitionChild
 					as="div"
@@ -53,15 +53,15 @@ export const DisclaimerModal = () => {
 					className="relative mx-auto flex h-full w-full max-w-3xl items-center px-2 py-14"
 				>
 					<DialogPanel className="relative flex max-h-full w-full flex-col overflow-hidden rounded border-none bg-gray-100">
-						<div className="flex shrink-0 items-center justify-between rounded-t border-gray-300 border-b p-4">
-							<DialogTitle className="font-bold text-2xl">
+						<div className="flex shrink-0 items-center justify-between rounded-t border-b border-gray-300 p-4">
+							<DialogTitle className="text-2xl font-bold">
 								Map Explanation
 							</DialogTitle>
 						</div>
 						<div className="relative flex-auto overflow-y-auto p-4">
 							<div className="mb-2 flex items-center">
 								<ExclamationTriangleIcon className="mr-2 h-5 w-5 text-red-700" />
-								<DialogTitle as="h3" className="font-semibold text-xl">
+								<DialogTitle as="h3" className="text-xl font-semibold">
 									Disclaimer
 								</DialogTitle>
 							</div>
@@ -80,7 +80,7 @@ export const DisclaimerModal = () => {
 							</Description>
 							<div className="mb-2 flex items-center">
 								<LightBulbIcon className="mr-2 h-5 w-5 text-orange-400" />
-								<DialogTitle as="h3" className="font-semibold text-xl">
+								<DialogTitle as="h3" className="text-xl font-semibold">
 									Methodology
 								</DialogTitle>
 							</div>
@@ -100,7 +100,7 @@ export const DisclaimerModal = () => {
 							</Description>
 							<div className="mb-2 flex items-center">
 								<EnvelopeIcon className="mr-2 h-5 w-5 text-blue-600" />
-								<DialogTitle as="h3" className="font-semibold text-xl">
+								<DialogTitle as="h3" className="text-xl font-semibold">
 									Contact Me
 								</DialogTitle>
 							</div>
@@ -114,12 +114,12 @@ export const DisclaimerModal = () => {
 									target="_blank"
 									rel="noreferrer"
 								>
-									here
+									through my website
 								</a>
 								, or on my social media listed below.
 							</Description>
 						</div>
-						<div className="flex shrink-0 flex-wrap items-center justify-end rounded-b border-gray-300 border-t p-4">
+						<div className="flex shrink-0 flex-wrap items-center justify-end rounded-b border-t border-gray-300 p-4">
 							<button
 								type="button"
 								onClick={() =>
@@ -128,7 +128,7 @@ export const DisclaimerModal = () => {
 										search: (prev) => ({ ...prev, disclaimerModal: false }),
 									})
 								}
-								className="flex items-center rounded bg-gray-800 px-6 py-2.5 font-medium text-white text-xs uppercase leading-tight transition duration-150 ease-in-out hover:scale-105 hover:bg-gray-900 focus:border-gray-800 focus:outline-none focus:ring-2 focus:ring-gray-800 focus:ring-offset-2 active:bg-gray-800"
+								className="flex items-center rounded bg-gray-800 px-6 py-2.5 text-xs leading-tight font-medium text-white uppercase transition duration-150 ease-in-out hover:scale-105 hover:bg-gray-900 focus:border-gray-800 focus:ring-2 focus:ring-gray-800 focus:ring-offset-2 focus:outline-none active:bg-gray-800"
 							>
 								Close
 							</button>

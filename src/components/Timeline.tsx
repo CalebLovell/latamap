@@ -88,7 +88,7 @@ const Slider = ({ selectedYear, setSelectedYear }: Props) => {
 				type="button"
 				title="Previous Year"
 				onClick={decrement}
-				className="flex h-8 w-8 items-center justify-center rounded-md border-2 border-gray-800 bg-white focus:outline-none focus:ring-2 focus:ring-gray-800 focus:ring-offset-2 active:scale-95"
+				className="flex h-8 w-8 items-center justify-center rounded-md border-2 border-gray-800 bg-white focus:ring-2 focus:ring-gray-800 focus:ring-offset-2 focus:outline-none active:scale-95"
 			>
 				<ChevronLeftIcon className="mr-0.5 h-6 w-6 text-gray-800" />
 			</button>
@@ -133,7 +133,7 @@ const Slider = ({ selectedYear, setSelectedYear }: Props) => {
 						<div
 							key={key}
 							{...restProps}
-							className="flex h-8 w-8 items-center justify-center rounded-md border-2 border-gray-800 bg-white focus:outline-none focus:ring-2 focus:ring-gray-800 focus:ring-offset-2"
+							className="flex h-8 w-8 items-center justify-center rounded-md border-2 border-gray-800 bg-white focus:ring-2 focus:ring-gray-800 focus:ring-offset-2 focus:outline-none"
 						>
 							<div className="absolute -top-10 rounded-sm bg-gray-800 px-2 py-1 text-white">
 								{selectedYear}
@@ -152,7 +152,7 @@ const Slider = ({ selectedYear, setSelectedYear }: Props) => {
 				type="button"
 				title="Next Year"
 				onClick={increment}
-				className="flex h-8 w-8 items-center justify-center rounded-md border-2 border-gray-800 bg-white focus:outline-none focus:ring-2 focus:ring-gray-800 focus:ring-offset-2 active:scale-95"
+				className="flex h-8 w-8 items-center justify-center rounded-md border-2 border-gray-800 bg-white focus:ring-2 focus:ring-gray-800 focus:ring-offset-2 focus:outline-none active:scale-95"
 			>
 				<ChevronRightIcon className="ml-0.5 h-6 w-6 text-gray-800" />
 			</button>

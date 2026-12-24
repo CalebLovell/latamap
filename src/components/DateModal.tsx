@@ -22,7 +22,7 @@ export const DateModal = () => {
 		() =>
 			leaders.reduce((max, l) => {
 				const y = new Date(l.tookOffice).getUTCFullYear();
-				return y > max ? y : max;
+				return Math.max(y, max);
 			}, 1789),
 		[leaders],
 	);
@@ -91,7 +91,7 @@ export const DateModal = () => {
 						search: (prev) => ({ ...prev, dateModal: false }),
 					})
 				}
-				className="fixed top-0 left-0 z-40 h-full w-full overflow-y-auto overflow-x-hidden text-gray-800"
+				className="fixed top-0 left-0 z-40 h-full w-full overflow-x-hidden overflow-y-auto text-gray-800"
 			>
 				<TransitionChild
 					as="div"
@@ -116,8 +116,8 @@ export const DateModal = () => {
 					className="relative mx-auto flex h-full w-full max-w-xl items-center px-2 py-14"
 				>
 					<DialogPanel className="relative flex max-h-full w-full flex-col overflow-hidden rounded border-none bg-gray-100">
-						<div className="flex shrink-0 items-center justify-center rounded-t border-gray-300 border-b p-4">
-							<DialogTitle className="text-center font-bold text-2xl">
+						<div className="flex shrink-0 items-center justify-center rounded-t border-b border-gray-300 p-4">
+							<DialogTitle className="text-center text-2xl font-bold">
 								{formatDate(date)}
 							</DialogTitle>
 						</div>
@@ -141,9 +141,9 @@ export const DateModal = () => {
 								setSelected={setDay}
 							/>
 						</div>
-						<div className="flex shrink-0 items-center justify-between gap-4 rounded-b border-gray-300 border-t p-4">
+						<div className="flex shrink-0 items-center justify-between gap-4 rounded-b border-t border-gray-300 p-4">
 							<div className="flex items-center justify-center space-x-2">
-								<p className="font-semibold text-gray-900 text-sm">
+								<p className="text-sm font-semibold text-gray-900">
 									Pick any date between 1789 and today!
 								</p>
 							</div>
@@ -155,7 +155,7 @@ export const DateModal = () => {
 										search: (prev) => ({ ...prev, dateModal: false }),
 									})
 								}
-								className="flex items-center rounded bg-gray-800 px-6 py-2.5 font-medium text-white text-xs uppercase leading-tight transition duration-150 ease-in-out hover:scale-105 hover:bg-gray-900 focus:border-gray-800 focus:outline-none focus:ring-2 focus:ring-gray-800 focus:ring-offset-2 active:bg-gray-800"
+								className="flex items-center rounded bg-gray-800 px-6 py-2.5 text-xs leading-tight font-medium text-white uppercase transition duration-150 ease-in-out hover:scale-105 hover:bg-gray-900 focus:border-gray-800 focus:ring-2 focus:ring-gray-800 focus:ring-offset-2 focus:outline-none active:bg-gray-800"
 							>
 								Close
 							</button>

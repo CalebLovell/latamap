@@ -21,11 +21,11 @@ export const SelectMenu = ({ values, title, selected, setSelected }: Props) => {
 		<Listbox as="div" value={selected} onChange={setSelected}>
 			{({ open }) => (
 				<>
-					<Label className="block font-medium text-gray-900 text-sm leading-6">
+					<Label className="block text-sm leading-6 font-medium text-gray-900">
 						{title}
 					</Label>
 					<div className="relative mt-2">
-						<ListboxButton className="relative w-full rounded-md bg-white py-1.5 pr-10 pl-3 text-left text-gray-900 shadow-sm ring-1 ring-gray-300 ring-inset focus:outline-none focus:ring-2 focus:ring-gray-600 sm:text-sm sm:leading-6">
+						<ListboxButton className="relative w-full rounded-md bg-white py-1.5 pr-10 pl-3 text-left text-gray-900 shadow-sm ring-1 ring-gray-300 ring-inset focus:ring-2 focus:ring-gray-600 focus:outline-none sm:text-sm sm:leading-6">
 							<span className="block truncate">{selected.name}</span>
 							<span className="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-2">
 								<ChevronDownIcon
@@ -52,7 +52,7 @@ export const SelectMenu = ({ values, title, selected, setSelected }: Props) => {
 										className={({ focus }) =>
 											clsx(
 												focus ? `bg-gray-600 text-white` : `text-gray-900`,
-												`relative cursor-default select-none py-2 pr-9 pl-3`,
+												`relative cursor-default py-2 pr-9 pl-3 select-none`,
 											)
 										}
 										value={x}

@@ -24,7 +24,7 @@ export const EventList = () => {
 				>
 					<div className="pointer-events-auto h-0 w-screen max-w-xl pl-2">
 						<div className="mt-12 h-0.5 w-full" />
-						<div className="flex h-slideover w-full flex-col bg-white min-[1920px]:bg-transparent">
+						<div className="h-slideover flex w-full flex-col bg-white min-[1920px]:bg-transparent">
 							<SlideoverContent />
 						</div>
 					</div>
@@ -60,7 +60,7 @@ const SlideoverContent = () => {
 							key={x.title}
 							className={clsx(
 								i === 0 ? `pt-0 lg:pt-2` : ``,
-								`relative border-gray-900 border-l pl-4`,
+								`relative border-l border-gray-900 pl-4`,
 							)}
 						>
 							<button
@@ -85,13 +85,13 @@ const SlideoverContent = () => {
 								{i !== events.length - 1 && (
 									<div className="absolute -bottom-[1.6rem] -left-[.27rem] h-2 w-2 rounded-full bg-gray-900 pt-2" />
 								)}
-								<time className="pb-1 font-semibold text-gray-500 text-xs leading-none">
+								<time className="pb-1 text-xs leading-none font-semibold text-gray-500">
 									{formatDate(x.date)}
 								</time>
-								<h3 className="font-semibold text-gray-900 text-lg">
+								<h3 className="text-lg font-semibold text-gray-900">
 									{x.title}
 								</h3>
-								<p className="font-normal text-base text-gray-900">
+								<p className="text-base font-normal text-gray-900">
 									{x.description}
 								</p>
 							</button>
