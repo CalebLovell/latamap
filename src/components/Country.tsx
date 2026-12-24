@@ -74,7 +74,7 @@ export const Country = ({
 				d={d}
 				fill={fill}
 				onClick={onClick}
-				className="cursor-pointer outline-none transition duration-500 ease-in-out hover:opacity-80 focus:opacity-80 active:opacity-50"
+				className="cursor-pointer transition duration-500 ease-in-out outline-none hover:opacity-80 focus:opacity-80 active:opacity-50"
 				style={{ WebkitTapHighlightColor: `transparent` }}
 			>
 				<title>{name}</title>
@@ -93,7 +93,7 @@ export const Country = ({
 			<text
 				x={Math.round(centroid[0] * 100) / 100}
 				y={Math.round(centroid[1] * 100) / 100}
-				className="pointer-events-none select-none font-semibold"
+				className="pointer-events-none font-semibold select-none"
 				style={{
 					fontWeight: `bold`,
 					fontSize: `6px`,

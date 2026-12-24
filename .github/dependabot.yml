@@ -7,7 +7,7 @@ updates:
       day: "monday"
       time: "09:00"
       timezone: "Etc/UTC"
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 10
     groups:
       # Security fixes, opened as soon as an advisory is published
       security:
@@ -19,5 +19,20 @@ updates:
         patterns: ["*"]
         update-types: ["minor", "patch"]
     ignore:
-      # Pinned: newer versions reject the current biome.json
-      - dependency-name: "@biomejs/biome"
+      # Prisma 8 replaces the client, schema format and migrations. Prisma 7 is
+      # supported until June 2028, so move deliberately, not through a bump.
+      - dependency-name: "prisma"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@prisma/*"
+        update-types: ["version-update:semver-major"]
+      # Should match the Node.js major the app runs on
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      actions:
+        patterns: ["*"]

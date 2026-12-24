@@ -59,7 +59,7 @@ export const FeedbackModal = () => {
 		<Transition appear show={feedbackModal}>
 			<Dialog
 				onClose={handleClose}
-				className="fixed top-0 left-0 z-40 h-full w-full overflow-y-auto overflow-x-hidden text-gray-800"
+				className="fixed top-0 left-0 z-40 h-full w-full overflow-x-hidden overflow-y-auto text-gray-800"
 			>
 				<TransitionChild
 					as="div"
@@ -84,8 +84,8 @@ export const FeedbackModal = () => {
 					className="relative mx-auto flex h-full w-full max-w-3xl items-center px-2 py-14"
 				>
 					<DialogPanel className="relative flex max-h-full w-full flex-col overflow-hidden rounded border-none bg-gray-100">
-						<div className="flex shrink-0 items-center justify-between rounded-t border-gray-300 border-b p-4">
-							<DialogTitle className="font-bold text-2xl">
+						<div className="flex shrink-0 items-center justify-between rounded-t border-b border-gray-300 p-4">
+							<DialogTitle className="text-2xl font-bold">
 								Send Feedback
 							</DialogTitle>
 						</div>
@@ -102,7 +102,7 @@ export const FeedbackModal = () => {
 									rows={5}
 									required
 									disabled={mutation.isPending}
-									className="w-full resize-none rounded border border-gray-300 bg-white p-3 text-sm placeholder:text-gray-400 focus:border-blue-700 focus:outline-none focus:ring-1 focus:ring-blue-700 disabled:opacity-50"
+									className="w-full resize-none rounded border border-gray-300 bg-white p-3 text-sm placeholder:text-gray-400 focus:border-blue-700 focus:ring-1 focus:ring-blue-700 focus:outline-none disabled:opacity-50"
 								/>
 								<input
 									type="email"
@@ -110,21 +110,21 @@ export const FeedbackModal = () => {
 									onChange={(e) => setEmail(e.target.value)}
 									placeholder="Your email (optional)"
 									disabled={mutation.isPending}
-									className="mt-3 w-full rounded border border-gray-300 bg-white p-3 text-sm placeholder:text-gray-400 focus:border-blue-700 focus:outline-none focus:ring-1 focus:ring-blue-700 disabled:opacity-50"
+									className="mt-3 w-full rounded border border-gray-300 bg-white p-3 text-sm placeholder:text-gray-400 focus:border-blue-700 focus:ring-1 focus:ring-blue-700 focus:outline-none disabled:opacity-50"
 								/>
 							</div>
-							<div className="flex shrink-0 flex-wrap items-center justify-end gap-2 rounded-b border-gray-300 border-t p-4">
+							<div className="flex shrink-0 flex-wrap items-center justify-end gap-2 rounded-b border-t border-gray-300 p-4">
 								<button
 									type="button"
 									onClick={handleClose}
-									className="flex items-center rounded bg-gray-800 px-6 py-2.5 font-medium text-white text-xs uppercase leading-tight transition duration-150 ease-in-out hover:scale-105 hover:bg-gray-900 focus:border-gray-800 focus:outline-none focus:ring-2 focus:ring-gray-800 focus:ring-offset-2 active:bg-gray-800"
+									className="flex items-center rounded bg-gray-800 px-6 py-2.5 text-xs leading-tight font-medium text-white uppercase transition duration-150 ease-in-out hover:scale-105 hover:bg-gray-900 focus:border-gray-800 focus:ring-2 focus:ring-gray-800 focus:ring-offset-2 focus:outline-none active:bg-gray-800"
 								>
 									Close
 								</button>
 								<button
 									type="submit"
 									disabled={mutation.isPending}
-									className="flex items-center rounded bg-blue-800 px-6 py-2.5 font-medium text-white text-xs uppercase leading-tight transition duration-150 ease-in-out hover:scale-105 hover:bg-blue-700 focus:border-blue-800 focus:outline-none focus:ring-2 focus:ring-blue-800 focus:ring-offset-2 active:bg-blue-600"
+									className="flex items-center rounded bg-blue-800 px-6 py-2.5 text-xs leading-tight font-medium text-white uppercase transition duration-150 ease-in-out hover:scale-105 hover:bg-blue-700 focus:border-blue-800 focus:ring-2 focus:ring-blue-800 focus:ring-offset-2 focus:outline-none active:bg-blue-600"
 								>
 									{mutation.isPending ? "Submitting..." : "Submit"}
 									{mutation.isPending && <LoadingSpinner />}

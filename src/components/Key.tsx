@@ -34,7 +34,7 @@ export const Key = () => {
 									colors[Number(colorIndex) as keyof typeof colors],
 							}}
 						/>
-						<p className="font-semibold text-black text-xs sm:text-sm">
+						<p className="text-xs font-semibold text-black sm:text-sm">
 							{label}
 						</p>
 					</div>
