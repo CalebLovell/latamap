@@ -86,7 +86,7 @@ test("the speed controls fit on a phone and stay put as the speed changes", asyn
 		await expect(page.getByRole("slider").first().getByText("2000")).toBeVisible({ timeout: 15000 });
 		const start = await box(faster);
 		await faster.click();
-		await expect(page.getByText(/1\.25x$/)).toBeVisible();
+		await expect(page.getByText(/1\.5x$/)).toBeVisible();
 		expect((await box(faster)).x, `at ${path}`).toBe(start.x);
 		const captions = page.locator("main p").filter({ hasText: /x$|^(Slower|Faster|Más|Mais) ?/ });
 		await expect(captions).toHaveCount(3);
