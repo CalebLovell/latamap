@@ -15,18 +15,17 @@
     "typecheck": "tsc --noEmit",
     "clean": "biome check --write --unsafe && tsc --noEmit",
     "post-cta-init": "npx create-db@latest",
-    "db:generate": "dotenv -e .env -- prisma generate",
-    "db:push": "dotenv -e .env -- prisma db push",
-    "db:migrate": "dotenv -e .env -- prisma migrate dev",
+    "db:generate": "prisma contract emit",
+    "db:push": "dotenv -e .env -- prisma db update",
+    "db:migrate": "prisma contract emit && dotenv -e .env -- prisma migration plan && dotenv -e .env -- prisma db migrate",
     "db:studio": "dotenv -e .env -- prisma studio",
-    "db:seed": "dotenv -e .env -- prisma db seed",
-    "db:reset": "dotenv -e .env -- prisma migrate reset --force",
-    "db:repopulate": "npm run db:reset && npm run db:seed",
-    "db:dev": "dotenv -e .env -- prisma dev -n latamap -d",
-    "db:dev:stop": "dotenv -e .env -- prisma dev stop latamap",
-    "db:migrate:prod": "dotenv -e .env.prod -- prisma migrate deploy",
-    "db:seed:prod": "dotenv -e .env.prod -- prisma db seed",
-    "db:status:prod": "dotenv -e .env.prod -- prisma migrate status",
+    "db:seed": "dotenv -e .env -- tsx prisma/seed.ts",
+    "db:dev": "tsx scripts/dev-db.ts",
+    "db:dev:stop": "tsx scripts/dev-db.ts stop",
+    "db:migrate:prod": "dotenv -e .env.prod -- prisma db migrate --no-advance-ref",
+    "db:sign:prod": "dotenv -e .env.prod -- prisma db sign --no-advance-ref",
+    "db:seed:prod": "dotenv -e .env.prod -- tsx prisma/seed.ts",
+    "db:status:prod": "dotenv -e .env.prod -- prisma migration status",
     "db:backup:prod": "dotenv -e .env.prod -- tsx prisma/backup.ts save",
     "db:restore:prod": "dotenv -e .env.prod -- tsx prisma/backup.ts restore",
     "db:studio:prod": "dotenv -e .env.prod -- prisma studio",
@@ -35,8 +34,11 @@
   "dependencies": {
     "@headlessui/react": "^2.2.9",
     "@heroicons/react": "^2.2.0",
-    "@prisma/adapter-pg": "^7.10.1",
-    "@prisma/client": "^7.10.1",
+    "@prisma/orm-family-sql": "^8.0.1",
+    "@prisma/orm-framework": "^8.0.1",
+    "@prisma/orm-postgres": "^8.0.1",
+    "@prisma/orm-target-postgres": "^8.0.1",
+    "@prisma/orm-toolchain": "^8.0.1",
     "@t3-oss/env-core": "^0.13.8",
     "@tailwindcss/vite": "^4.3.5",
     "@tanstack/react-query": "^5.107.1",
@@ -49,6 +51,7 @@
     "d3": "^7.9.0",
     "date-fns": "^4.1.0",
     "nitro": "3.0.26122300",
+    "pg": "^8.23.1",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "react-draggable": "^5.0.0",
@@ -56,17 +59,20 @@
     "resend": "^6.37.0",
     "sonner": "^2.0.7",
     "tailwindcss": "^4.1.18",
+    "temporal-polyfill": "^1.0.9",
     "topojson-client": "^3.1.0",
     "zod": "^4.1.11"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.12",
     "@playwright/test": "^1.58.2",
+    "@prisma/dev": "^0.25.2",
     "@testing-library/dom": "^10.4.0",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.2.0",
     "@types/d3": "^7.4.3",
     "@types/node": "^22.10.2",
+    "@types/pg": "^8.23.1",
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
     "@types/topojson-client": "^3.1.5",
@@ -75,7 +81,7 @@
     "dotenv-cli": "^11.1.0",
     "husky": "^9.1.7",
     "jsdom": "^31.3.0",
-    "prisma": "^7.10.1",
+    "prisma": "^8.0.1",
     "srvx": "^1.0.8",
     "tsx": "^4.20.6",
     "typescript": "^7.1.2",
@@ -83,11 +89,8 @@
     "vitest": "^5.1.0"
   },
   "overrides": {
-    "@prisma/config": {
-      "effect": "^3.22.6"
-    },
-    "prisma": {
-      "mysql2": "^3.27.0"
+    "@mapbox/node-pre-gyp": {
+      "tar": "^8.0.2"
     }
   }
 }

@@ -32,8 +32,9 @@ jobs:
       - run: npx biome ci
       - run: npm run typecheck
       - run: npm run test
-      - name: Generated Prisma client is up to date
-        run: npx prisma generate && git diff --exit-code src/generated
+      - name: Generated Prisma files are up to date
+        # Fails if schema.prisma changed without `npm run db:generate` or `npm run db:migrate`
+        run: npm run db:generate && git diff --exit-code src/generated && npx prisma migration check
       - run: npm run build
 
   e2e:
@@ -59,8 +60,8 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npx playwright install --with-deps chromium
-      - run: npx prisma migrate deploy
-      - run: npx prisma db seed
+      - run: npx prisma db migrate
+      - run: npx tsx prisma/seed.ts
       - run: npm run test:e2e
 
   # Merges Dependabot's minor and patch npm updates once every check passes.

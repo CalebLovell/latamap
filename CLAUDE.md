@@ -16,13 +16,14 @@ Latamap is a React app built with TanStack Start (SSR), Vite, Prisma (PostgreSQL
 - `npm run typecheck` — TypeScript type checking only
 - `npm run format` — Format with biome
 - `npm run lint` — Lint with biome
-- `npm run db:push` — Push Prisma schema to database
-- `npm run db:migrate` — Run Prisma migrations
+- `npm run db:generate` — Regenerate `src/generated/prisma` from the schema; run after every schema change
+- `npm run db:push` — Make the local database match the schema (`prisma db update`)
+- `npm run db:migrate` — Write a migration for a schema change and apply it locally
 - `npm run db:seed` — Seed the database
 - `npm run db:studio` — Open Prisma Studio
-- `npm run db:dev` / `db:dev:stop` — Start/stop the local dev database (`prisma dev`, no Docker)
+- `npm run db:dev` / `db:dev:stop` — Start/stop the local dev database (`scripts/dev-db.ts`, no Docker)
 - `npm run db:status:prod` / `db:backup:prod` / `db:restore:prod -- <file>` — Check, back up (to `backups/`, gitignored) and restore **production**; ask before running
-- `npm run db:migrate:prod` / `db:seed:prod` / `db:studio:prod` — Same against **production** (`.env.prod`); ask before running
+- `npm run db:migrate:prod` / `db:sign:prod` / `db:seed:prod` / `db:studio:prod` — Same against **production** (`.env.prod`); ask before running
 
 ## Code Style & Conventions
 - **Formatter/Linter:** Biome (not ESLint/Prettier)
@@ -35,7 +36,7 @@ Latamap is a React app built with TanStack Start (SSR), Vite, Prisma (PostgreSQL
 ## Architecture
 - **Framework:** TanStack Start (React SSR with TanStack Router)
 - **Routing:** File-based routes in `src/routes/`; auto-generated `src/routeTree.gen.ts` (do not edit)
-- **Database:** Prisma ORM with PostgreSQL; schema in `prisma/schema.prisma`
+- **Database:** Prisma 8 with PostgreSQL; schema in `prisma/schema.prisma`, client in `src/db.ts` (`db.orm.public.<Model>`). Prisma 7 APIs and commands don't apply; docs: `node_modules/@prisma/orm-postgres/skills/prisma-8/`
 - **State/Data:** TanStack Router loaders for server data
 - **UI Components:** In `src/components/`; uses Headless UI, Heroicons, Lucide icons, Framer Motion
 - **Maps:** D3 + TopoJSON for geographic visualization

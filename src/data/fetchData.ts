@@ -1,53 +1,53 @@
 import { createServerFn } from "@tanstack/react-start";
-import { prisma } from "~/db";
+import { db } from "~/db";
+
+// Only the name goes to the browser. Selecting it in `include` would type Country as possibly null.
+const withCountryName = <Row extends { Country: { name: string } }>(
+	row: Row,
+) => ({ ...row, Country: { name: row.Country.name } });
 
 export const fetchData = createServerFn({
 	method: "GET",
 }).handler(async () => {
+	const { Leader, RegimePeriod } = db.orm.public;
+
 	const [leaders, mostRecentUpdate, newestLeader, regimePeriods] =
 		await Promise.all([
-			prisma.leader.findMany({
-				select: {
-					name: true,
-					party: true,
-					leaning: true,
-					leaningSource: true,
-					leaningSourceUrl: true,
-					rulerType: true,
-					tookOffice: true,
-					leftOffice: true,
-					Country: { select: { name: true } },
-				},
-			}),
-			prisma.leader.findFirst({
-				orderBy: { createdAt: `desc` },
-				select: { createdAt: true },
-			}),
-			prisma.leader.findFirst({
-				where: { tookOffice: { lte: new Date() } },
-				orderBy: { tookOffice: `desc` },
-				select: {
-					name: true,
-					tookOffice: true,
-					Country: { select: { name: true } },
-				},
-			}),
-			prisma.regimePeriod.findMany({
-				select: {
-					regime: true,
-					startYear: true,
-					endYear: true,
-					source: true,
-					sourceUrl: true,
-					Country: { select: { name: true } },
-				},
-			}),
+			Leader.select(
+				"name",
+				"party",
+				"leaning",
+				"leaningSource",
+				"leaningSourceUrl",
+				"rulerType",
+				"tookOffice",
+				"leftOffice",
+			)
+				.include("Country")
+				.all(),
+			Leader.select("createdAt")
+				.orderBy((leader) => leader.createdAt.desc())
+				.first(),
+			Leader.select("name", "tookOffice")
+				.include("Country")
+				.where((leader) => leader.tookOffice.lte(new Date()))
+				.orderBy((leader) => leader.tookOffice.desc())
+				.first(),
+			RegimePeriod.select(
+				"regime",
+				"startYear",
+				"endYear",
+				"source",
+				"sourceUrl",
+			)
+				.include("Country")
+				.all(),
 		]);
 
 	return {
-		leaders,
-		regimePeriods,
+		leaders: leaders.map(withCountryName),
+		regimePeriods: regimePeriods.map(withCountryName),
 		lastUpdated: mostRecentUpdate?.createdAt ?? new Date(),
-		mostRecentLeader: newestLeader,
+		mostRecentLeader: newestLeader && withCountryName(newestLeader),
 	};
 });

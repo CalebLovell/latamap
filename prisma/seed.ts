@@ -1,21 +1,16 @@
-import { PrismaPg } from '@prisma/adapter-pg';
-import { PrismaClient } from '../src/generated/prisma/client.js';
+import { all } from '@prisma/orm-postgres/orm-client';
 
+import { db } from '../src/db';
 import { countries, createdAt, leaders, parseSeedDate } from './seed/leaders';
 import { regimePeriods } from './seed/regimes';
 
-const adapter = new PrismaPg({
-	connectionString: process.env.DATABASE_URL!,
-});
-
-const prisma = new PrismaClient({ adapter });
-
 async function main() {
+	const { Country, Leader } = db.orm.public;
+
 	const upsertCountryPromises = countries.map(({ id, name }) => {
-		return prisma.country.upsert({
-			where: { id },
-			update: { name },
+		return Country.upsert({
 			create: { id, name, createdAt },
+			update: { name },
 		});
 	});
 	const seededCountries = await Promise.all(upsertCountryPromises);
@@ -34,28 +29,30 @@ async function main() {
 				tookOffice: parseSeedDate(tookOffice),
 				leftOffice: leftOffice ? parseSeedDate(leftOffice) : null,
 			};
-			return prisma.leader.upsert({
-				where: { id },
-				update: data,
+			return Leader.upsert({
 				create: { id, ...data, createdAt },
+				update: data,
 			});
 		},
 	);
 	// Upserting never removes entries dropped from the seed files, and they would overlap their replacements.
-	const dropped = { id: { notIn: leaders.map(({ id }) => id) } };
-	const removedLeaders = await prisma.leader.findMany({ where: dropped, select: { id: true, name: true }, orderBy: { id: 'asc' } });
-	await prisma.leader.deleteMany({ where: dropped });
+	const dropped = Leader.where(({ id }) => id.notIn(leaders.map((leader) => leader.id)));
+	const removedLeaders = await dropped
+		.select('id', 'name')
+		.orderBy(({ id }) => id.asc())
+		.all();
+	await dropped.deleteAll();
 	console.log({ removedLeaders: removedLeaders.map(({ id, name }) => `${id} ${name}`) });
 
 	const seededLeaders = await Promise.all(upsertLeaderPromises);
 	console.log({ seededLeaders: seededLeaders.length });
 
 	// Regime periods are generated wholesale from the source data, so replace them rather than upsert.
-	const [, seededRegimes] = await prisma.$transaction([
-		prisma.regimePeriod.deleteMany(),
-		prisma.regimePeriod.createMany({ data: regimePeriods }),
-	]);
-	console.log({ seededRegimePeriods: seededRegimes.count });
+	const seededRegimes = await db.transaction(async ({ orm }) => {
+		await orm.public.RegimePeriod.where(all()).deleteAll();
+		return orm.public.RegimePeriod.createAndCount(regimePeriods);
+	});
+	console.log({ seededRegimePeriods: seededRegimes });
 }
 
 main()
@@ -64,5 +61,5 @@ main()
 		process.exit(1);
 	})
 	.finally(async () => {
-		await prisma.$disconnect();
+		await db.close();
 	});

@@ -1,4 +1,4 @@
-import type { Country } from '../../src/generated/prisma/client.js';
+type Country = { id: number; name: string; createdAt: Date };
 
 import { argentina } from './argentina';
 // import { belize } from './belize';
