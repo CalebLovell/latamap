@@ -4,5 +4,7 @@ import { sentryOptions } from "~/utils/sentry";
 
 Sentry.init({
 	...sentryOptions,
-	integrations: [Sentry.serveTunnelIntegration()],
+	// Left to itself, the SDK answers tunnel requests before Vercel sees them, and
+	// Vercel then waits for an answer until it times out. server.ts does it instead.
+	integrations: [Sentry.serveTunnelIntegration({ intercept: false })],
 });

@@ -1,4 +1,7 @@
-import { wrapFetchWithSentry } from "@sentry/tanstackstart-react";
+import {
+	handleTunnelRequestIfMatched,
+	wrapFetchWithSentry,
+} from "@sentry/tanstackstart-react";
 import handler, {
 	createServerEntry,
 	type ServerEntry,
@@ -6,7 +9,9 @@ import handler, {
 
 // The wrapper sends pending error reports before Vercel freezes the function
 const entry: ServerEntry = wrapFetchWithSentry({
-	fetch: (request, opts) => handler.fetch(request, opts),
+	// Passes on error reports from browsers (see instrument.client.ts)
+	fetch: (request, opts) =>
+		handleTunnelRequestIfMatched(request) ?? handler.fetch(request, opts),
 });
 
 export default createServerEntry(entry);
