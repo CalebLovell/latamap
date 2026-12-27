@@ -8,10 +8,10 @@ import { sentryTanstackStart } from '@sentry/tanstackstart-react/vite'
 const config = defineConfig({
   // enables the `~/` path alias
   resolve: { tsconfigPaths: true },
-  // Sentry's Vercel integration sets NEXT_PUBLIC_SENTRY_DSN and the SENTRY_* build
+  // Sentry's Vercel integration sets SENTRY_DSN and the other SENTRY_* build
   // variables. The DSN is public: every visitor's browser gets it.
   define: {
-    'import.meta.env.VITE_SENTRY_DSN': JSON.stringify(process.env.NEXT_PUBLIC_SENTRY_DSN ?? ''),
+    'import.meta.env.VITE_SENTRY_DSN': JSON.stringify(process.env.SENTRY_DSN ?? ''),
     'import.meta.env.VITE_SENTRY_ENVIRONMENT': JSON.stringify(process.env.VERCEL_ENV ?? 'development'),
   },
   plugins: [
