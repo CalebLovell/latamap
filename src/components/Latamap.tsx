@@ -16,6 +16,9 @@ import { parseDateParam } from "~/routes/index";
 
 const route = getRouteApi("/");
 
+/** Longest fade between two dates, in ms. */
+const maxFade = 1000;
+
 export const Latamap = () => {
 	const { leaders, regimePeriods } = route.useLoaderData();
 	const { date: dateParam } = route.useSearch();
@@ -23,6 +26,16 @@ export const Latamap = () => {
 	const leadersByDate = getLeadersByDate(leaders, date);
 	const svgRef = React.useRef<SVGSVGElement>(null);
 	const gRef = React.useRef<SVGGElement>(null);
+
+	// Dates that change quickly (playback, dragging) get a shorter fade, so the map keeps up.
+	const lastChange = React.useRef(Number.NEGATIVE_INFINITY);
+	// biome-ignore lint/correctness/useExhaustiveDependencies: runs once per date
+	React.useLayoutEffect(() => {
+		const now = performance.now();
+		const fade = Math.min(maxFade, 2 * (now - lastChange.current));
+		lastChange.current = now;
+		svgRef.current?.style.setProperty(`--year-fade`, `${fade}ms`);
+	}, [dateParam]);
 
 	const zoom = React.useMemo(
 		() =>

@@ -20,6 +20,15 @@ test.describe("Feedback Modal", () => {
 		).not.toBeVisible();
 	});
 
+	test("opens from the map explanation", async ({ page }) => {
+		await page.goto("/?disclaimerModal=true");
+		await page.waitForLoadState("networkidle");
+		await page.getByRole("button", { name: "Send me feedback here" }).click();
+		await expect(page.getByRole("heading", { name: "Send Feedback" })).toBeVisible();
+		await expect(page.getByRole("heading", { name: "Map Explanation" })).toBeHidden();
+		await expect(page.getByPlaceholder("Type your feedback here...")).toBeEditable();
+	});
+
 	test("asks for confirmation before discarding unsaved text", async ({
 		page,
 	}) => {

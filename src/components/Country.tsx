@@ -1,8 +1,13 @@
 import { getRouteApi, useNavigate } from "@tanstack/react-router";
+import clsx from "clsx";
 import type { Feature, GeoJsonProperties, Geometry } from "geojson";
 import { path } from "~/data/map";
 import type { GovernmentType, LeaderReturn } from "~/data/types";
 import { getLeaningColors, governmentTypes, noDataColor } from "~/data/types";
+
+const patterns = Object.values(governmentTypes).flatMap(({ pattern }) =>
+	pattern ? [pattern] : [],
+);
 
 const route = getRouteApi("/");
 
@@ -75,14 +80,23 @@ export const Country = ({
 				d={d}
 				fill={fill}
 				onClick={onClick}
-				className="cursor-pointer transition duration-500 ease-in-out outline-none hover:opacity-80 focus:opacity-80 active:opacity-50"
+				className="cursor-pointer outline-none [transition:fill_var(--year-fade)_ease-in-out,opacity_500ms_ease-in-out] hover:opacity-80 focus:opacity-80 active:opacity-50"
 				style={{ WebkitTapHighlightColor: `transparent` }}
 			>
 				<title>{name}</title>
 			</path>
-			{pattern ? (
-				<path d={d} fill={`url(#${pattern})`} className="pointer-events-none" />
-			) : null}
+			{/* Every pattern is always drawn, so a change of government fades like a change of color. */}
+			{patterns.map((id) => (
+				<path
+					key={id}
+					d={d}
+					fill={`url(#${id})`}
+					className={clsx(
+						`pointer-events-none transition-opacity duration-(--year-fade) ease-in-out`,
+						id === pattern ? `opacity-100` : `opacity-0`,
+					)}
+				/>
+			))}
 			<text
 				x={Math.round(centroid[0] * 100) / 100}
 				y={Math.round(centroid[1] * 100) / 100}

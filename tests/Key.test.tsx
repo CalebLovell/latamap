@@ -32,7 +32,7 @@ describe("Key", () => {
 	it("separates leaning colors from government patterns", () => {
 		render(<Key />);
 		expect(screen.getByText("Leaning")).toBeInTheDocument();
-		expect(screen.getByText("Government")).toBeInTheDocument();
+		expect(screen.getByText("Government Type")).toBeInTheDocument();
 	});
 
 	it("lists every option, in the same order, on every date", () => {
@@ -53,7 +53,7 @@ describe("Key", () => {
 				"Right",
 				"Colonial",
 				"No Data",
-				"Government",
+				"Government Type",
 				"Democracy",
 				"Autocracy",
 				"Closed Autocracy",

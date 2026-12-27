@@ -5,6 +5,7 @@ import {
 	TransitionChild,
 } from "@headlessui/react";
 import {
+	ArrowPathIcon,
 	BookOpenIcon,
 	CalendarIcon,
 	ChatBubbleLeftEllipsisIcon,
@@ -12,12 +13,12 @@ import {
 	KeyIcon,
 	SwatchIcon,
 	TableCellsIcon,
+	UserCircleIcon,
 	XMarkIcon,
 } from "@heroicons/react/24/solid";
 import { getRouteApi, useNavigate } from "@tanstack/react-router";
 import { format } from "date-fns";
 import * as React from "react";
-import { toCalendarDate } from "~/utils/date";
 
 const route = getRouteApi("/");
 
@@ -89,18 +90,17 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 	];
 
 	const latestData = [
-		{ label: `Last updated`, value: format(lastUpdated, `MMM do, yyyy`) },
 		{
-			label: `Newest leader`,
-			value: mostRecentLeader
-				? `${mostRecentLeader.name}, ${mostRecentLeader.Country.name}`
-				: `Unknown`,
+			Icon: ArrowPathIcon,
+			text: `Updated ${format(lastUpdated, `MMM do, yyyy`)}`,
 		},
 		{
-			label: `Took office`,
-			value: mostRecentLeader
-				? format(toCalendarDate(mostRecentLeader.tookOffice), `MMM do, yyyy`)
-				: `Unknown`,
+			Icon: UserCircleIcon,
+			text: `Newest: ${
+				mostRecentLeader
+					? `${mostRecentLeader.name}, ${mostRecentLeader.Country.name}`
+					: `Unknown`
+			}`,
 		},
 	];
 
@@ -268,17 +268,17 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 										))}
 									</div>
 									<div>
-										<div className="my-2 text-xs leading-6 font-semibold text-gray-900">
-											Latest Data
-										</div>
-										<dl className="space-y-1 text-sm">
-											{latestData.map(({ label, value }) => (
-												<div key={label} className="flex justify-between gap-4">
-													<dt className="shrink-0 text-gray-600">{label}</dt>
-													<dd className="text-right text-gray-900">{value}</dd>
+										<div className="mt-2 space-y-1 text-sm text-gray-900">
+											{latestData.map(({ Icon, text }) => (
+												<div
+													key={text}
+													className="flex items-start justify-center gap-2"
+												>
+													<Icon className="mt-0.5 h-4 w-4 shrink-0 text-gray-600" />
+													<p>{text}</p>
 												</div>
 											))}
-										</dl>
+										</div>
 										<div className="flex items-center justify-center space-x-2 pt-2">
 											{socials.map((x) => (
 												<a

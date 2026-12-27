@@ -11,6 +11,7 @@ import { Key } from "~/components/Key";
 import { Latamap } from "~/components/Latamap";
 import { Sidebar } from "~/components/Sidebar";
 import { Timeline } from "~/components/Timeline";
+import { UpdateCard } from "~/components/UpdateCard";
 import { fetchData } from "~/data/fetchData";
 import { countryNames } from "~/data/map";
 import { formatDateParam, parseDateParam } from "~/utils/date";
@@ -94,6 +95,7 @@ function App() {
 				/>
 			</div>
 			<FeedbackButton />
+			<UpdateCard />
 			<DateModal />
 			<DisclaimerModal />
 			<FeedbackModal />
