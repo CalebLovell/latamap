@@ -1,5 +1,4 @@
 import { getRouteApi } from "@tanstack/react-router";
-import clsx from "clsx";
 import { type ReactNode, useRef } from "react";
 import Draggable from "react-draggable";
 import { RegimePatterns } from "~/components/RegimePatterns";
@@ -9,7 +8,6 @@ import {
 	governmentTypes,
 	leaningLabels,
 	leanings,
-	noDataColor,
 } from "~/data/types";
 
 const route = getRouteApi("/");
@@ -48,16 +46,7 @@ const KeyRow = ({ swatch, label }: { swatch: ReactNode; label: string }) => (
 const ColorRow = ({ color, label }: { color: string; label: string }) => (
 	<KeyRow
 		label={label}
-		swatch={
-			<div
-				className={clsx(
-					swatchClass,
-					// Without an edge, this gray fades into the background.
-					color === noDataColor && `ring-1 ring-gray-500 ring-inset`,
-				)}
-				style={{ backgroundColor: color }}
-			/>
-		}
+		swatch={<div className={swatchClass} style={{ backgroundColor: color }} />}
 	/>
 );
 
@@ -88,7 +77,7 @@ export const Key = () => {
 						label={leaningLabels[leaning]}
 					/>
 				))}
-				<KeyHeading>Government</KeyHeading>
+				<KeyHeading>Government Type</KeyHeading>
 				<svg className="absolute h-0 w-0" aria-hidden="true">
 					<RegimePatterns idSuffix="-key" />
 				</svg>

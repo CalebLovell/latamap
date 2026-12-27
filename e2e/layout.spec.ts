@@ -26,7 +26,7 @@ for (const viewport of [{ width: 360, height: 600 }, { width: 411, height: 764 }
 			});
 
 			const panel = await box(page.locator("dl"));
-			const feedback = await box(page.getByRole("button", { name: "Feedback" }));
+			const feedback = await box(page.getByRole("button", { name: "Feedback", exact: true }));
 			expect(overlaps(panel, feedback), "feedback tab covers the panel").toBe(false);
 			const key = await box(page.getByText("Foreign Rule").last());
 			const year = await box(page.getByRole("slider").first().getByText("1812"));

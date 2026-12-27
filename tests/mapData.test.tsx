@@ -291,6 +291,12 @@ describe("the same case gets the same answer", () => {
 	});
 });
 
+/** Every pattern is drawn on every country. These are the ones that can be seen on a country. */
+const visiblePatterns = (map: Element, shape: Element | null) =>
+	[...map.querySelectorAll("path.opacity-100")]
+		.filter((x) => x.getAttribute("d") === shape?.getAttribute("d"))
+		.map((x) => x.getAttribute("fill"));
+
 describe("the map, the panel and the key agree", () => {
 	const rgb = (color: string | null) => (color ?? "").replace(/\s/g, "");
 
@@ -315,8 +321,10 @@ describe("the map, the panel and the key agree", () => {
 		for (const country of covered) {
 			const { leader, leaning, government } = shownOn(country, date);
 			const shape = map.querySelector(`[aria-label="Select ${country}"]`);
-			const next = shape?.nextElementSibling;
-			const pattern = next?.tagName === "path" ? next.getAttribute("fill") : null;
+			// All patterns are drawn on every country, and only the visible one counts
+			const visible = visiblePatterns(map, shape);
+			expect(visible.length, `${country}: patterns`).toBeLessThanOrEqual(1);
+			const pattern = visible[0] ?? null;
 
 			// The country's color and pattern are the ones the key gives for its labels
 			expect(swatches.has(leaning ?? ""), `${country}: ${leaning} in key`).toBe(true);
@@ -345,11 +353,11 @@ describe("the map, the panel and the key agree", () => {
 
 	it("leaves the countries without data plain gray", () => {
 		search.date = "2000-01-01";
-		render(<Latamap />);
+		const { container: map } = render(<Latamap />);
 		for (const country of ignored.filter((name) => countryNames.has(name))) {
 			const shape = screen.getByLabelText(`Select ${country}`);
 			expect(rgb(shape.getAttribute("fill"))).toBe("rgb(209,213,219)");
-			expect(shape.nextElementSibling?.tagName).not.toBe("path");
+			expect(visiblePatterns(map, shape)).toEqual([]);
 		}
 	});
 });

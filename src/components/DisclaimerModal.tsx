@@ -12,45 +12,8 @@ import {
 	LightBulbIcon,
 } from "@heroicons/react/24/solid";
 import { getRouteApi, useNavigate } from "@tanstack/react-router";
-import { Fragment } from "react";
-import { sources } from "~/data/types";
 
 const route = getRouteApi("/");
-
-const leaningSources = [
-	sources.huberStephens,
-	sources.wiesehomeier,
-	sources.kas,
-	sources.herre,
-	sources.brambor,
-	sources.dpi,
-	sources.bti,
-	sources.cidob,
-	sources.encyclopedia,
-	sources.newWorld,
-	sources.wikipedia,
-];
-const governmentSources = [sources.lied, sources.vdem];
-
-const SourceLinks = ({
-	items,
-}: {
-	items: readonly { name: string; shortName: string; url: string }[];
-}) =>
-	items.map(({ name, shortName, url }, i) => (
-		<Fragment key={url}>
-			{i > 0 ? ", " : null}
-			<a
-				className="font-medium text-blue-900 underline hover:text-blue-700"
-				href={url}
-				title={name}
-				target="_blank"
-				rel="noreferrer"
-			>
-				{shortName}
-			</a>
-		</Fragment>
-	));
 
 export const DisclaimerModal = () => {
 	const { disclaimerModal } = route.useSearch();
@@ -109,18 +72,10 @@ export const DisclaimerModal = () => {
 								and highly subjective.
 							</Description>
 							<Description className="mb-2">
-								Leaders&#39; names, parties and dates come mostly from
-								Wikipedia. Their political leanings come from published datasets
-								where possible, and otherwise from Wikipedia and other reference
-								pages. Government types come mostly from the LIED and V-Dem
-								datasets. When no source gave a clear answer, I tried my best to
-								approximate the closest position based on their policies, stated
-								ideology, and political affiliations. The link icons in the data
-								panel open the source behind each rating.
-							</Description>
-							<Description className="mb-2">
-								Political leaning: <SourceLinks items={leaningSources} />.
-								Government type: <SourceLinks items={governmentSources} />.
+								Please do not take this map as any sort of authoritative
+								reference, because the whole concept itself is inherently
+								flawed! I made it to be a quick reference and fun visualization,
+								nothing more.
 							</Description>
 							<div className="mb-2 flex items-center">
 								<LightBulbIcon className="mr-2 h-5 w-5 text-orange-400" />
@@ -129,23 +84,19 @@ export const DisclaimerModal = () => {
 								</DialogTitle>
 							</div>
 							<Description className="mb-2">
-								&#34;Colonial&#34; means the country was a colony with no leader
-								of its own to rate. &#34;No Data&#34; means I found nothing
-								reliable enough to base a rating on.
+								Leanings and government types come from published datasets where
+								possible, and otherwise from Wikipedia and other reference
+								pages. When no source gave a clear answer, I tried my best to
+								approximate the closest position based on each leader&#39;s
+								policies, stated ideology, and political affiliations. The link
+								icons in the data panel open the source behind each rating.
 							</Description>
 							<Description className="mb-2">
-								To be clear, this gets harder and more absurd the farther back
-								in time you go. The oldest political parties have often switched
-								ideologies and priorities significantly throughout their
-								history, and whatever the left-right spectrum roughly represents
-								today is only vaguely applicable to the political stances of the
-								1800s.
-							</Description>
-							<Description className="mb-2">
-								In short, please do not take this map as any sort of
-								authoritative reference, because the whole concept itself is
-								inherently flawed! I made it to be a quick reference and fun
-								visualization, nothing more.
+								This gets harder and more absurd the farther back in time you
+								go. The oldest political parties have often switched ideologies
+								and priorities significantly throughout their history, and
+								whatever the left-right spectrum roughly represents today is
+								only vaguely applicable to the political stances of the 1800s.
 							</Description>
 							<div className="mb-2 flex items-center">
 								<EnvelopeIcon className="mr-2 h-5 w-5 text-blue-600" />
@@ -155,17 +106,24 @@ export const DisclaimerModal = () => {
 							</div>
 							<Description className="mb-2">
 								If you notice any errors in the data or any other bugs, or just
-								have a comment, I would love to hear from you! You can contact
-								me{` `}
-								<a
-									className="font-medium text-blue-900 underline hover:text-blue-700"
-									href="https://www.caleblovell.com/contact"
-									target="_blank"
-									rel="noreferrer"
+								have a comment, I would love to hear from you!{` `}
+								<button
+									type="button"
+									onClick={() =>
+										navigate({
+											from: "/",
+											search: (prev) => ({
+												...prev,
+												disclaimerModal: false,
+												feedbackModal: true,
+											}),
+										})
+									}
+									className="cursor-pointer font-medium text-blue-900 underline hover:text-blue-700"
 								>
-									through my website
-								</a>
-								, or on my social media listed below.
+									Send me feedback here
+								</button>
+								.
 							</Description>
 						</div>
 						<div className="flex shrink-0 flex-wrap items-center justify-end rounded-b border-t border-gray-300 p-4">

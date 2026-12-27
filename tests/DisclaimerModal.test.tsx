@@ -1,18 +1,17 @@
-import { render, screen } from "@testing-library/react";
+import { fireEvent, render, screen } from "@testing-library/react";
 import { expect, it, vi } from "vitest";
 
+const navigate = vi.fn();
 vi.mock("@tanstack/react-router", () => ({
 	getRouteApi: () => ({ useSearch: () => ({ disclaimerModal: true }) }),
-	useNavigate: () => vi.fn(),
+	useNavigate: () => navigate,
 }));
 
 import { DisclaimerModal } from "~/components/DisclaimerModal";
-import { sources } from "~/data/types";
 
-it("links every published source the map uses", () => {
+it("opens the feedback form in place of the explanation", () => {
 	render(<DisclaimerModal />);
-	const published = Object.values(sources).filter((s) => s.url);
-	expect(published).toHaveLength(13);
-	for (const { shortName, url } of published)
-		expect(screen.getByRole("link", { name: shortName })).toHaveAttribute("href", url);
+	fireEvent.click(screen.getByRole("button", { name: "Send me feedback here" }));
+	const { search } = navigate.mock.calls[0][0];
+	expect(search({ disclaimerModal: true })).toEqual({ disclaimerModal: false, feedbackModal: true });
 });
