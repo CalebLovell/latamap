@@ -8,7 +8,7 @@ import { formatDateParam, parseDateParam } from "~/utils/date";
 const route = getRouteApi("/{-$locale}/");
 
 export const EventList = () => {
-	const { timeline } = route.useSearch();
+	const { menu, timeline } = route.useSearch();
 
 	return (
 		<Transition show={timeline}>
@@ -22,7 +22,13 @@ export const EventList = () => {
 					leaveFrom="translate-x-0"
 					leaveTo="translate-x-full"
 				>
-					<div className="pointer-events-auto h-0 w-[calc(100vw-2.5rem)] max-w-xl pl-2">
+					<div
+						className={clsx(
+							// Leaves room for the open menu.
+							menu && `md:w-[calc(100vw-20rem)]`,
+							`pointer-events-auto h-0 w-[calc(100vw-2.5rem)] max-w-xl pl-2`,
+						)}
+					>
 						<div className="mt-12 h-0.5 w-full" />
 						<div className="h-slideover flex w-full flex-col bg-white min-[1920px]:bg-transparent">
 							<SlideoverContent />

@@ -5,7 +5,7 @@ test.describe("Feedback Modal", () => {
 		await page.goto("/?menu=true");
 		await page.waitForLoadState("networkidle");
 		await page
-			.getByRole("dialog")
+			.getByRole("complementary", { name: "Menu" })
 			.getByRole("button", { name: "Send Feedback" })
 			.click();
 
