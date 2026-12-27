@@ -398,6 +398,7 @@ type FieldRefInputType<Model, FieldType> = Model extends never ? never : FieldRe
 
 export const ModelName = {
   Country: 'Country',
+  RegimePeriod: 'RegimePeriod',
   Leader: 'Leader'
 } as const
 
@@ -414,7 +415,7 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
     omit: GlobalOmitOptions
   }
   meta: {
-    modelProps: "country" | "leader"
+    modelProps: "country" | "regimePeriod" | "leader"
     txIsolationLevel: TransactionIsolationLevel
   }
   model: {
@@ -489,6 +490,80 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
         count: {
           args: Prisma.CountryCountArgs<ExtArgs>
           result: runtime.Types.Utils.Optional<Prisma.CountryCountAggregateOutputType> | number
+        }
+      }
+    }
+    RegimePeriod: {
+      payload: Prisma.$RegimePeriodPayload<ExtArgs>
+      fields: Prisma.RegimePeriodFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.RegimePeriodFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RegimePeriodPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.RegimePeriodFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RegimePeriodPayload>
+        }
+        findFirst: {
+          args: Prisma.RegimePeriodFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RegimePeriodPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.RegimePeriodFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RegimePeriodPayload>
+        }
+        findMany: {
+          args: Prisma.RegimePeriodFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RegimePeriodPayload>[]
+        }
+        create: {
+          args: Prisma.RegimePeriodCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RegimePeriodPayload>
+        }
+        createMany: {
+          args: Prisma.RegimePeriodCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.RegimePeriodCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RegimePeriodPayload>[]
+        }
+        delete: {
+          args: Prisma.RegimePeriodDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RegimePeriodPayload>
+        }
+        update: {
+          args: Prisma.RegimePeriodUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RegimePeriodPayload>
+        }
+        deleteMany: {
+          args: Prisma.RegimePeriodDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.RegimePeriodUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.RegimePeriodUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RegimePeriodPayload>[]
+        }
+        upsert: {
+          args: Prisma.RegimePeriodUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RegimePeriodPayload>
+        }
+        aggregate: {
+          args: Prisma.RegimePeriodAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateRegimePeriod>
+        }
+        groupBy: {
+          args: Prisma.RegimePeriodGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.RegimePeriodGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.RegimePeriodCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.RegimePeriodCountAggregateOutputType> | number
         }
       }
     }
@@ -614,12 +689,28 @@ export const CountryScalarFieldEnum = {
 export type CountryScalarFieldEnum = (typeof CountryScalarFieldEnum)[keyof typeof CountryScalarFieldEnum]
 
 
+export const RegimePeriodScalarFieldEnum = {
+  id: 'id',
+  countryId: 'countryId',
+  regime: 'regime',
+  startYear: 'startYear',
+  endYear: 'endYear',
+  source: 'source',
+  sourceUrl: 'sourceUrl'
+} as const
+
+export type RegimePeriodScalarFieldEnum = (typeof RegimePeriodScalarFieldEnum)[keyof typeof RegimePeriodScalarFieldEnum]
+
+
 export const LeaderScalarFieldEnum = {
   id: 'id',
   countryId: 'countryId',
   name: 'name',
   party: 'party',
   leaning: 'leaning',
+  leaningSource: 'leaningSource',
+  leaningSourceUrl: 'leaningSourceUrl',
+  rulerType: 'rulerType',
   tookOffice: 'tookOffice',
   leftOffice: 'leftOffice',
   createdAt: 'createdAt'
@@ -865,6 +956,7 @@ export interface PrismaClientOptionsWithAdapter extends PrismaClientBaseOptions 
 export type PrismaClientOptions = PrismaClientOptionsWithAccelerateUrl | PrismaClientOptionsWithAdapter
 export type GlobalOmitConfig = {
   country?: Prisma.CountryOmit
+  regimePeriod?: Prisma.RegimePeriodOmit
   leader?: Prisma.LeaderOmit
 }
 

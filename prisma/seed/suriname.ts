@@ -13,7 +13,9 @@ export const suriname: LeaderSeed[] = [
 		tookOffice: `15 December 1954`,
 		leftOffice: `25 November 1975`,
 		party: `Kingdom of the Netherlands`,
-		leaning: leanings.MONARCHY,
+		leaning: leanings.UNRATED,
+		leaningSource: `none`,
+		leaningSourceUrl: null,
 	},
 	{
 		id: 23001,
@@ -23,6 +25,8 @@ export const suriname: LeaderSeed[] = [
 		leftOffice: `15 August 1980`,
 		party: `National Party of Suriname`,
 		leaning: leanings.CENTER_LEFT,
+		leaningSource: `latamap`,
+		leaningSourceUrl: source,
 	},
 	{
 		id: 23002,
@@ -32,6 +36,8 @@ export const suriname: LeaderSeed[] = [
 		leftOffice: `8 February 1982`,
 		party: `Nationalist Republican Party`,
 		leaning: leanings.CENTER_LEFT,
+		leaningSource: `latamap`,
+		leaningSourceUrl: source,
 	},
 	{
 		id: 23003,
@@ -41,6 +47,8 @@ export const suriname: LeaderSeed[] = [
 		leftOffice: `25 January 1988`,
 		party: `Independent`,
 		leaning: leanings.CENTRIST,
+		leaningSource: `latamap`,
+		leaningSourceUrl: source,
 	},
 	{
 		id: 23004,
@@ -50,6 +58,8 @@ export const suriname: LeaderSeed[] = [
 		leftOffice: `29 December 1990`,
 		party: `Progressive Reform Party`,
 		leaning: leanings.CENTER_LEFT,
+		leaningSource: `latamap`,
+		leaningSourceUrl: source,
 	},
 	{
 		id: 23005,
@@ -59,6 +69,8 @@ export const suriname: LeaderSeed[] = [
 		leftOffice: `16 September 1991`,
 		party: `National Party of Suriname`,
 		leaning: leanings.CENTER_LEFT,
+		leaningSource: `latamap`,
+		leaningSourceUrl: source,
 	},
 	{
 		id: 23006,
@@ -68,6 +80,8 @@ export const suriname: LeaderSeed[] = [
 		leftOffice: `15 September 1996`,
 		party: `National Party of Suriname`,
 		leaning: leanings.CENTER_LEFT,
+		leaningSource: `latamap`,
+		leaningSourceUrl: source,
 	},
 	{
 		id: 23007,
@@ -77,6 +91,8 @@ export const suriname: LeaderSeed[] = [
 		leftOffice: `12 August 2000`,
 		party: `National Democratic Party`,
 		leaning: leanings.LEFT,
+		leaningSource: `latamap`,
+		leaningSourceUrl: source,
 	},
 	{
 		id: 23008,
@@ -86,6 +102,8 @@ export const suriname: LeaderSeed[] = [
 		leftOffice: `12 August 2010`,
 		party: `National Party of Suriname`,
 		leaning: leanings.CENTER_LEFT,
+		leaningSource: `latamap`,
+		leaningSourceUrl: source,
 	},
 	{
 		id: 23009,
@@ -95,6 +113,8 @@ export const suriname: LeaderSeed[] = [
 		leftOffice: `16 July 2020`,
 		party: `National Democratic Party`,
 		leaning: leanings.LEFT,
+		leaningSource: `latamap`,
+		leaningSourceUrl: source,
 	},
 	{
 		id: 23010,
@@ -104,6 +124,8 @@ export const suriname: LeaderSeed[] = [
 		leftOffice: `16 July 2025`,
 		party: `Progressive Reform Party`,
 		leaning: leanings.CENTER_LEFT,
+		leaningSource: `latamap`,
+		leaningSourceUrl: source,
 	},
 	{
 		id: 23011,
@@ -113,5 +135,7 @@ export const suriname: LeaderSeed[] = [
 		leftOffice: null,
 		party: `National Democratic Party`,
 		leaning: leanings.LEFT,
+		leaningSource: `latamap`,
+		leaningSourceUrl: source,
 	}
 ];

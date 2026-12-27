@@ -8,22 +8,45 @@ datasource db {
 }
 
 model Country {
-   id        Int      @id @default(autoincrement())
-   name      String
-   leader    Leader[]
-   createdAt DateTime @default(now())
+   id           Int            @id @default(autoincrement())
+   name         String
+   leader       Leader[]
+   regimePeriod RegimePeriod[]
+   createdAt    DateTime       @default(now())
+}
+
+/// A run of years a country held one regime type (LIED, coded per year).
+model RegimePeriod {
+   id        Int     @id @default(autoincrement())
+   countryId Int
+   /// LIED category 0-7, least to most democratic: `regimes` in src/data/types.ts
+   regime    Int
+   startYear Int
+   /// null = still current as of the latest data release
+   endYear   Int?
+   /// Who coded `regime`: a key of `sources` in src/data/types.ts
+   source    String
+   sourceUrl String?
+   Country   Country @relation(fields: [countryId], references: [id])
+
+   @@index([countryId])
 }
 
 model Leader {
-   id         Int       @id @default(autoincrement())
-   countryId  Int
-   name       String
-   party      String
-   leaning    Int
-   tookOffice DateTime
-   leftOffice DateTime?
-   Country    Country   @relation(fields: [countryId], references: [id])
-   createdAt  DateTime  @default(now())
+   id               Int       @id @default(autoincrement())
+   countryId        Int
+   name             String
+   party            String
+   leaning          Int
+   /// Who coded `leaning`: a key of `sources` in src/data/types.ts (herre, latamap, ...)
+   leaningSource    String    @default("latamap")
+   leaningSourceUrl String?
+   /// Form of government during this term, from V-Dem: a key of `rulerTypes` in src/data/types.ts. null = none recorded
+   rulerType        String?
+   tookOffice       DateTime
+   leftOffice       DateTime?
+   Country          Country   @relation(fields: [countryId], references: [id])
+   createdAt        DateTime  @default(now())
 
    @@index([countryId])
    @@index([createdAt])

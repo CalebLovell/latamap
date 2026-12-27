@@ -62,12 +62,12 @@ test.describe("Sidebar Menu", () => {
 	test("Toggle Map Key hides and re-shows the legend", async ({ page }) => {
 		await page.goto("/?menu=true");
 		await page.waitForLoadState("networkidle");
-		await expect(page.getByText("Monarchy")).toBeVisible();
+		await expect(page.getByText("Closed Autocracy")).toBeVisible();
 
 		await page
 			.getByRole("dialog")
 			.getByRole("button", { name: "Toggle Map Key" })
 			.click();
-		await expect(page.getByText("Monarchy")).not.toBeVisible();
+		await expect(page.getByText("Closed Autocracy")).not.toBeVisible();
 	});
 });

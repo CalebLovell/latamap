@@ -1,0 +1,132 @@
+country,id,name,party,took_office,original_label
+Mexico,18000,Viceroyalty of New Spain,Kingdom of Spain,18 August 1521,MONARCHY
+Mexico,18001,First Regency,First Mexican Empire,28 September 1821,MONARCHY
+Mexico,18002,Second Regency,Second Mexican Empire,11 April 1822,MONARCHY
+Mexico,18003,Agustín I,Royal House of Agustín de Iturbide I,19 May 1822,MONARCHY
+Guatemala,13000,Captaincy General of Guatemala,Kingdom of Spain,1 January 1609,MONARCHY
+Guatemala,13001,Gabino Gaínza,Military / Central American Independence,15 September 1821,MILITARY
+Guatemala,13002,Agustín de Iturbide,First Mexican Empire,5 January 1822,MONARCHY
+El Salvador,12000,Captaincy General of Guatemala,Kingdom of Spain,1 January 1609,MONARCHY
+El Salvador,12001,Gabino Gaínza,Military / Central American Independence,15 September 1821,MILITARY
+El Salvador,12002,Agustín de Iturbide,First Mexican Empire,5 January 1822,MONARCHY
+Honduras,16000,Captaincy General of Guatemala,Kingdom of Spain,1 January 1609,MONARCHY
+Honduras,16001,Gabino Gaínza,Military / Central American Independence,15 September 1821,MILITARY
+Honduras,16002,Agustín de Iturbide,First Mexican Empire,5 January 1822,MONARCHY
+Nicaragua,19000,Captaincy General of Guatemala,Kingdom of Spain,1 January 1609,MONARCHY
+Nicaragua,19001,Gabino Gaínza,Military / Central American Independence,15 September 1821,MILITARY
+Nicaragua,19002,Agustín de Iturbide,First Mexican Empire,5 January 1822,MONARCHY
+Costa Rica,8000,Captaincy General of Guatemala,Kingdom of Spain,1 January 1609,MONARCHY
+Costa Rica,8001,Gabino Gaínza,Military / Central American Independence,15 September 1821,MILITARY
+Costa Rica,8002,Agustín de Iturbide,First Mexican Empire,5 January 1822,MONARCHY
+Costa Rica,8027,Jesús Jiménez Zamora,Military,1 November 1868,MILITARY
+Panama,20000,Viceroyalty of New Granada,Kingdom of Spain,27 May 1717,MONARCHY
+Panama,20001,First Republic of New Granada,First Republic of New Granada,22 May 1810,MILITARY
+Panama,20002,Viceroyalty of New Granada,Kingdom of Spain,6 May 1816,MONARCHY
+Panama,20003,Simón Bolívar - Gran Colombia,Military,15 February 1819,MILITARY
+Panama,20004,Joaquín de Mosquera y Arboleda - Gran Colombia,Military,4 May 1830,MILITARY
+Panama,20005,Rafael Urdaneta y Faría - Gran Colombia,Military,4 September 1830,MILITARY
+Panama,20006,Domingo Caycedo y Sanz de Santamaría - Gran Colombia,Military,30 April 1831,MILITARY
+Panama,20007,José María Obando del Campo - Gran Colombia,Military,21 November 1831,MILITARY
+Panama,20008,Francisco de Paula Santander y Omaña - Republic of New Granada,Military,10 March 1832,MILITARY
+Panama,20009,José Ignacio de Márquez Barreto - Republic of New Granada,Military,1 April 1837,MILITARY
+Panama,20010,Pedro Alcántara Herrán Martínez - Republic of New Granada,Military,1 April 1841,MILITARY
+Panama,20011,Tomás Cipriano de Mosquera y Arboleda - Republic of New Granada,Military,1 April 1845,MILITARY
+Panama,20075,Omar Torrijos,National Guard of Panama,11 October 1968,MILITARY
+Panama,20076,Rubén Darío Paredes,National Guard of Panama,31 July 1981,MILITARY
+Panama,20077,Manuel Noriega,National Guard of Panama,12 August 1983,MILITARY
+Colombia,7000,Viceroyalty of New Granada,Kingdom of Spain,27 May 1717,MONARCHY
+Colombia,7001,First Republic of New Granada,First Republic of New Granada,22 May 1810,MILITARY
+Colombia,7002,Viceroyalty of New Granada,Kingdom of Spain,6 May 1816,MONARCHY
+Colombia,7003,Simón Bolívar - Gran Colombia,Military,15 February 1819,MILITARY
+Colombia,7004,Joaquín de Mosquera y Arboleda - Gran Colombia,Military,4 May 1830,MILITARY
+Colombia,7005,Rafael Urdaneta y Faría - Gran Colombia,Military,4 September 1830,MILITARY
+Colombia,7006,Domingo Caycedo y Sanz de Santamaría - Gran Colombia,Military,30 April 1831,MILITARY
+Colombia,7007,José María Obando del Campo - Gran Colombia,Military,21 November 1831,MILITARY
+Colombia,7008,Francisco de Paula Santander y Omaña - Republic of New Granada,Military,10 March 1832,MILITARY
+Colombia,7009,José Ignacio de Márquez Barreto - Republic of New Granada,Military,1 April 1837,MILITARY
+Colombia,7010,Pedro Alcántara Herrán Martínez - Republic of New Granada,Military,1 April 1841,MILITARY
+Colombia,7011,Tomás Cipriano de Mosquera y Arboleda - Republic of New Granada,Military,1 April 1845,MILITARY
+Venezuela,27000,Viceroyalty of New Granada,Kingdom of Spain,27 May 1717,MONARCHY
+Venezuela,27001,Cristóbal Mendoza,First Republic of Venezuela,5 July 1811,MILITARY
+Venezuela,27002,Francisco Espejo,First Republic of Venezuela,3 April 1812,MILITARY
+Venezuela,27003,Various Military Leaders,Venezuelan War of Independence,25 July 1812,MILITARY
+Venezuela,27004,Simón Bolívar - Gran Colombia,Military,15 February 1819,MILITARY
+Venezuela,27019,Julián Castro,Military,18 March 1858,MILITARY
+Venezuela,27023,José Antonio Páez,Military,29 August 1861,MILITARY
+Venezuela,27024,Juan Crisóstomo Falcón,Military,15 June 1863,MILITARY
+Ecuador,11000,Viceroyalty of New Granada,Kingdom of Spain,27 May 1717,MONARCHY
+Ecuador,11001,Simón Bolívar - Gran Colombia,Military,24 May 1822,MILITARY
+Ecuador,11002,Juan José Flores,Military,3 May 1830,MILITARY
+Ecuador,11003,Vicente Rocafuerte,Military,10 September 1834,MILITARY
+Ecuador,11004,Juan José Flores,Military,1 February 1839,MILITARY
+Ecuador,11005,José Joaquín de Olmedo,Military,7 March 1845,MILITARY
+Ecuador,11006,Vicente Ramón Roca,Military,8 December 1845,MILITARY
+Ecuador,11007,Manuel de Ascásubi,Military,15 October 1849,MILITARY
+Ecuador,11008,Diego Noboa,Military,8 December 1850,MILITARY
+Ecuador,11009,José María Urvina,Military,24 July 1851,MILITARY
+Ecuador,11010,Francisco Robles,Military,16 October 1856,MILITARY
+Ecuador,11023,Ignacio de Veintemilla,Military,8 September 1876,MILITARY
+Peru,22000,Viceroyalty of Peru,Kingdom of Spain,1 January 1542,MONARCHY
+Peru,22001,José de San Martín,Military,3 August 1821,MILITARY
+Peru,22003,José de la Riva Agüero,Military,28 February 1823,MILITARY
+Peru,22004,José Bernardo de Tagle,Military,23 June 1823,MILITARY
+Peru,22005,Simón Bolívar,Military,10 February 1824,MILITARY
+Peru,22006,José de La Mar,Military,10 June 1827,MILITARY
+Peru,22007,Agustín Gamarra,Military,7 June 1829,MILITARY
+Peru,22008,Luis José de Orbegoso,Military,21 December 1833,MILITARY
+Peru,22009,Felipe Salaverry,Military,25 February 1835,MILITARY
+Peru,22011,Agustín Gamarra,Military,20 January 1839,MILITARY
+Peru,22013,Juan Crisóstomo Torrico,Military,16 August 1842,MILITARY
+Peru,22014,Juan Francisco de Vidal,Military,20 October 1842,MILITARY
+Peru,22015,Manuel Ignacio de Vivanco,Military,27 March 1843,MILITARY
+Peru,22018,José Rufino Echenique,Military,20 April 1851,MILITARY
+Peru,22020,Miguel de San Román,Military,24 October 1862,MILITARY
+Peru,22021,Pedro Diez Canseco,Military,3 April 1863,MILITARY
+Peru,22022,Juan Antonio Pezet,Military,5 August 1863,MILITARY
+Peru,22023,Pedro Diez Canseco,Military,8 November 1865,MILITARY
+Peru,22024,Mariano Ignacio Prado,Military,28 November 1865,MILITARY
+Peru,22025,Mariano Ignacio Prado,Military,15 February 1867,MILITARY
+Peru,22026,Mariano Ignacio Prado,Military,31 August 1867,MILITARY
+Peru,22027,Mariano Ignacio Prado,Military,7 January 1868,MILITARY
+Peru,22028,José Balta,Military,2 August 1868,MILITARY
+Peru,22029,Tomás Gutiérrez,Military,22 July 1872,MILITARY
+Peru,22033,Luis La Puerta,Military,18 December 1879,MILITARY
+Peru,22037,Miguel Iglesias,Military,30 December 1882,MILITARY
+Bolivia,3000,Viceroyalty of the Río de la Plata,Kingdom of Spain,1 August 1776,MONARCHY
+Bolivia,3011,José Miguel de Velasco,Military,22 February 1839,MILITARY
+Bolivia,3012,Sebastián Ágreda,Military,10 June 1841,MILITARY
+Bolivia,3013,Mariano Enrique Calvo,Military,9 July 1841,MILITARY
+Bolivia,3014,José Ballivián,Military,27 September 1841,MILITARY
+Bolivia,3016,José Miguel de Velasco,Military,18 January 1848,MILITARY
+Bolivia,3020,"Government Junta - José María de Achá, Manuel Antonio Sánchez, Ruperto Fernández",Armed Forces of Bolivia,14 January 1861,MILITARY
+Brazil,4000,Colonial Brazil,Portuguese Empire,1 April 1500,MONARCHY
+Brazil,4001,Dom Pedro I,Empire of Brazil,12 October 1822,MONARCHY
+Brazil,4002,Dom Pedro II,Empire of Brazil,7 April 1831,MONARCHY
+Argentina,1000,Viceroyalty of the Río de la Plata - United Provinces of the Rio de la Plata,Kingdom of Spain,1 August 1776,MONARCHY
+Chile,6000,Viceroyalty of Peru,Kingdom of Spain,1 January 1541,MONARCHY
+Chile,6047,Manuel Baquedano,Military,29 August 1891,MILITARY
+Chile,6048,Jorge Montt,Military,31 August 1891,MILITARY
+Chile,6070,Arturo Puga,Military,4 June 1932,MILITARY
+Chile,6072,Bartolomé Blanche,Military,13 September 1932,MILITARY
+Paraguay,21000,Viceroyalty of the Río de la Plata,Kingdom of Spain,1 August 1776,MONARCHY
+Uruguay,25000,Viceroyalty of the Río de la Plata,Kingdom of Spain,1 August 1776,MONARCHY
+Cuba,9000,Captaincy General of Cuba,Kingdom of Spain,1 January 1607,MONARCHY
+Cuba,9009,Alberto Herrera Franchi,Military,12 August 1933,MILITARY
+Haiti,15000,French Saint-Domingue,French Empire,1 January 1625,MONARCHY
+Haiti,15001,Toussaint Louverture,Independent / Military,1 January 1791,MILITARY
+Haiti,15002,Vacant Presidency,French Invasion - Total War,6 May 1802,MILITARY
+Haiti,15004,Jacques I,First Empire of Haiti,22 September 1804,MONARCHY
+Haiti,15006,Henry I,Kingdom of Haiti,28 March 1811,MONARCHY
+Haiti,15014,Faustin I,Second Empire of Haiti,26 August 1849,MONARCHY
+Haiti,15030,Pierre Nord Alexis,Military,21 December 1902,MILITARY
+Haiti,15035,Oreste Zamor,Military,8 February 1914,MILITARY
+Haiti,15036,Joseph Davilmar Théodore,Military,7 November 1914,MILITARY
+Haiti,15037,Vilbrun Guillaume Sam,Military,25 February 1915,MILITARY
+Haiti,15043,Franck Lavaud,Military,11 January 1946,MILITARY
+Haiti,15045,Franck Lavaud,Military,10 May 1950,MILITARY
+Haiti,15051,Antonio Thrasybule Kébreau,Military,14 June 1957,MILITARY
+Dominican Republic,10000,Captaincy General of Santo Domingo,Kingdom of Spain,1 January 1535,MONARCHY
+Dominican Republic,10001,French Santo Domingo,French Empire,22 July 1795,MONARCHY
+Dominican Republic,10002,España Boba,Kingdom of Spain,9 July 1809,MONARCHY
+Dominican Republic,10004,Haitian Occupation of Santo Domingo,Republic of Haiti,9 February 1822,MILITARY
+Puerto Rico,26047,Captain General of Puerto Rico,Kingdom of Spain,1 January 1580,MONARCHY

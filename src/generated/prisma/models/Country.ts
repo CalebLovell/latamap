@@ -201,6 +201,7 @@ export type CountryWhereInput = {
   name?: Prisma.StringFilter<"Country"> | string
   createdAt?: Prisma.DateTimeFilter<"Country"> | Date | string
   leader?: Prisma.LeaderListRelationFilter
+  regimePeriod?: Prisma.RegimePeriodListRelationFilter
 }
 
 export type CountryOrderByWithRelationInput = {
@@ -208,6 +209,7 @@ export type CountryOrderByWithRelationInput = {
   name?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   leader?: Prisma.LeaderOrderByRelationAggregateInput
+  regimePeriod?: Prisma.RegimePeriodOrderByRelationAggregateInput
 }
 
 export type CountryWhereUniqueInput = Prisma.AtLeast<{
@@ -218,6 +220,7 @@ export type CountryWhereUniqueInput = Prisma.AtLeast<{
   name?: Prisma.StringFilter<"Country"> | string
   createdAt?: Prisma.DateTimeFilter<"Country"> | Date | string
   leader?: Prisma.LeaderListRelationFilter
+  regimePeriod?: Prisma.RegimePeriodListRelationFilter
 }, "id">
 
 export type CountryOrderByWithAggregationInput = {
@@ -244,6 +247,7 @@ export type CountryCreateInput = {
   name: string
   createdAt?: Date | string
   leader?: Prisma.LeaderCreateNestedManyWithoutCountryInput
+  regimePeriod?: Prisma.RegimePeriodCreateNestedManyWithoutCountryInput
 }
 
 export type CountryUncheckedCreateInput = {
@@ -251,12 +255,14 @@ export type CountryUncheckedCreateInput = {
   name: string
   createdAt?: Date | string
   leader?: Prisma.LeaderUncheckedCreateNestedManyWithoutCountryInput
+  regimePeriod?: Prisma.RegimePeriodUncheckedCreateNestedManyWithoutCountryInput
 }
 
 export type CountryUpdateInput = {
   name?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   leader?: Prisma.LeaderUpdateManyWithoutCountryNestedInput
+  regimePeriod?: Prisma.RegimePeriodUpdateManyWithoutCountryNestedInput
 }
 
 export type CountryUncheckedUpdateInput = {
@@ -264,6 +270,7 @@ export type CountryUncheckedUpdateInput = {
   name?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   leader?: Prisma.LeaderUncheckedUpdateManyWithoutCountryNestedInput
+  regimePeriod?: Prisma.RegimePeriodUncheckedUpdateManyWithoutCountryNestedInput
 }
 
 export type CountryCreateManyInput = {
@@ -330,6 +337,20 @@ export type IntFieldUpdateOperationsInput = {
   divide?: number
 }
 
+export type CountryCreateNestedOneWithoutRegimePeriodInput = {
+  create?: Prisma.XOR<Prisma.CountryCreateWithoutRegimePeriodInput, Prisma.CountryUncheckedCreateWithoutRegimePeriodInput>
+  connectOrCreate?: Prisma.CountryCreateOrConnectWithoutRegimePeriodInput
+  connect?: Prisma.CountryWhereUniqueInput
+}
+
+export type CountryUpdateOneRequiredWithoutRegimePeriodNestedInput = {
+  create?: Prisma.XOR<Prisma.CountryCreateWithoutRegimePeriodInput, Prisma.CountryUncheckedCreateWithoutRegimePeriodInput>
+  connectOrCreate?: Prisma.CountryCreateOrConnectWithoutRegimePeriodInput
+  upsert?: Prisma.CountryUpsertWithoutRegimePeriodInput
+  connect?: Prisma.CountryWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.CountryUpdateToOneWithWhereWithoutRegimePeriodInput, Prisma.CountryUpdateWithoutRegimePeriodInput>, Prisma.CountryUncheckedUpdateWithoutRegimePeriodInput>
+}
+
 export type CountryCreateNestedOneWithoutLeaderInput = {
   create?: Prisma.XOR<Prisma.CountryCreateWithoutLeaderInput, Prisma.CountryUncheckedCreateWithoutLeaderInput>
   connectOrCreate?: Prisma.CountryCreateOrConnectWithoutLeaderInput
@@ -344,15 +365,59 @@ export type CountryUpdateOneRequiredWithoutLeaderNestedInput = {
   update?: Prisma.XOR<Prisma.XOR<Prisma.CountryUpdateToOneWithWhereWithoutLeaderInput, Prisma.CountryUpdateWithoutLeaderInput>, Prisma.CountryUncheckedUpdateWithoutLeaderInput>
 }
 
+export type CountryCreateWithoutRegimePeriodInput = {
+  name: string
+  createdAt?: Date | string
+  leader?: Prisma.LeaderCreateNestedManyWithoutCountryInput
+}
+
+export type CountryUncheckedCreateWithoutRegimePeriodInput = {
+  id?: number
+  name: string
+  createdAt?: Date | string
+  leader?: Prisma.LeaderUncheckedCreateNestedManyWithoutCountryInput
+}
+
+export type CountryCreateOrConnectWithoutRegimePeriodInput = {
+  where: Prisma.CountryWhereUniqueInput
+  create: Prisma.XOR<Prisma.CountryCreateWithoutRegimePeriodInput, Prisma.CountryUncheckedCreateWithoutRegimePeriodInput>
+}
+
+export type CountryUpsertWithoutRegimePeriodInput = {
+  update: Prisma.XOR<Prisma.CountryUpdateWithoutRegimePeriodInput, Prisma.CountryUncheckedUpdateWithoutRegimePeriodInput>
+  create: Prisma.XOR<Prisma.CountryCreateWithoutRegimePeriodInput, Prisma.CountryUncheckedCreateWithoutRegimePeriodInput>
+  where?: Prisma.CountryWhereInput
+}
+
+export type CountryUpdateToOneWithWhereWithoutRegimePeriodInput = {
+  where?: Prisma.CountryWhereInput
+  data: Prisma.XOR<Prisma.CountryUpdateWithoutRegimePeriodInput, Prisma.CountryUncheckedUpdateWithoutRegimePeriodInput>
+}
+
+export type CountryUpdateWithoutRegimePeriodInput = {
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  leader?: Prisma.LeaderUpdateManyWithoutCountryNestedInput
+}
+
+export type CountryUncheckedUpdateWithoutRegimePeriodInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  leader?: Prisma.LeaderUncheckedUpdateManyWithoutCountryNestedInput
+}
+
 export type CountryCreateWithoutLeaderInput = {
   name: string
   createdAt?: Date | string
+  regimePeriod?: Prisma.RegimePeriodCreateNestedManyWithoutCountryInput
 }
 
 export type CountryUncheckedCreateWithoutLeaderInput = {
   id?: number
   name: string
   createdAt?: Date | string
+  regimePeriod?: Prisma.RegimePeriodUncheckedCreateNestedManyWithoutCountryInput
 }
 
 export type CountryCreateOrConnectWithoutLeaderInput = {
@@ -374,12 +439,14 @@ export type CountryUpdateToOneWithWhereWithoutLeaderInput = {
 export type CountryUpdateWithoutLeaderInput = {
   name?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  regimePeriod?: Prisma.RegimePeriodUpdateManyWithoutCountryNestedInput
 }
 
 export type CountryUncheckedUpdateWithoutLeaderInput = {
   id?: Prisma.IntFieldUpdateOperationsInput | number
   name?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  regimePeriod?: Prisma.RegimePeriodUncheckedUpdateManyWithoutCountryNestedInput
 }
 
 
@@ -389,10 +456,12 @@ export type CountryUncheckedUpdateWithoutLeaderInput = {
 
 export type CountryCountOutputType = {
   leader: number
+  regimePeriod: number
 }
 
 export type CountryCountOutputTypeSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   leader?: boolean | CountryCountOutputTypeCountLeaderArgs
+  regimePeriod?: boolean | CountryCountOutputTypeCountRegimePeriodArgs
 }
 
 /**
@@ -412,12 +481,20 @@ export type CountryCountOutputTypeCountLeaderArgs<ExtArgs extends runtime.Types.
   where?: Prisma.LeaderWhereInput
 }
 
+/**
+ * CountryCountOutputType without action
+ */
+export type CountryCountOutputTypeCountRegimePeriodArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.RegimePeriodWhereInput
+}
+
 
 export type CountrySelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
   name?: boolean
   createdAt?: boolean
   leader?: boolean | Prisma.Country$leaderArgs<ExtArgs>
+  regimePeriod?: boolean | Prisma.Country$regimePeriodArgs<ExtArgs>
   _count?: boolean | Prisma.CountryCountOutputTypeDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["country"]>
 
@@ -442,6 +519,7 @@ export type CountrySelectScalar = {
 export type CountryOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "name" | "createdAt", ExtArgs["result"]["country"]>
 export type CountryInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   leader?: boolean | Prisma.Country$leaderArgs<ExtArgs>
+  regimePeriod?: boolean | Prisma.Country$regimePeriodArgs<ExtArgs>
   _count?: boolean | Prisma.CountryCountOutputTypeDefaultArgs<ExtArgs>
 }
 export type CountryIncludeCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {}
@@ -451,6 +529,7 @@ export type $CountryPayload<ExtArgs extends runtime.Types.Extensions.InternalArg
   name: "Country"
   objects: {
     leader: Prisma.$LeaderPayload<ExtArgs>[]
+    regimePeriod: Prisma.$RegimePeriodPayload<ExtArgs>[]
   }
   scalars: runtime.Types.Extensions.GetPayloadResult<{
     id: number
@@ -851,6 +930,7 @@ readonly fields: CountryFieldRefs;
 export interface Prisma__CountryClient<T, Null = never, ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs, GlobalOmitOptions = {}> extends Prisma.PrismaPromise<T> {
   readonly [Symbol.toStringTag]: "PrismaPromise"
   leader<T extends Prisma.Country$leaderArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Country$leaderArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$LeaderPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  regimePeriod<T extends Prisma.Country$regimePeriodArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Country$regimePeriodArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$RegimePeriodPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   /**
    * Attaches callbacks for the resolution and/or rejection of the Promise.
    * @param onfulfilled The callback to execute when the Promise is resolved.
@@ -1297,6 +1377,30 @@ export type Country$leaderArgs<ExtArgs extends runtime.Types.Extensions.Internal
   take?: number
   skip?: number
   distinct?: Prisma.LeaderScalarFieldEnum | Prisma.LeaderScalarFieldEnum[]
+}
+
+/**
+ * Country.regimePeriod
+ */
+export type Country$regimePeriodArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the RegimePeriod
+   */
+  select?: Prisma.RegimePeriodSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the RegimePeriod
+   */
+  omit?: Prisma.RegimePeriodOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.RegimePeriodInclude<ExtArgs> | null
+  where?: Prisma.RegimePeriodWhereInput
+  orderBy?: Prisma.RegimePeriodOrderByWithRelationInput | Prisma.RegimePeriodOrderByWithRelationInput[]
+  cursor?: Prisma.RegimePeriodWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.RegimePeriodScalarFieldEnum | Prisma.RegimePeriodScalarFieldEnum[]
 }
 
 /**

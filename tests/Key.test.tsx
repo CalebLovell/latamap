@@ -1,10 +1,12 @@
 import { cleanup, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 
-let searchValue: { key: boolean; scheme: "default" | "inverted" } = {
-	key: true,
-	scheme: "default",
-};
+const date = "2002-01-01";
+let searchValue: {
+	key: boolean;
+	scheme: "default" | "inverted";
+	date: string;
+} = { key: true, scheme: "default", date };
 
 vi.mock("@tanstack/react-router", () => ({
 	getRouteApi: () => ({
@@ -13,43 +15,76 @@ vi.mock("@tanstack/react-router", () => ({
 }));
 
 import { Key } from "~/components/Key";
-import { leaningLabels } from "~/data/types";
+import { leaningLabels, leanings } from "~/data/types";
 
 afterEach(() => {
 	cleanup();
-	searchValue = { key: true, scheme: "default" };
+	searchValue = { key: true, scheme: "default", date };
 });
 
 describe("Key", () => {
 	it("renders nothing when the key search param is false", () => {
-		searchValue = { key: false, scheme: "default" };
+		searchValue = { key: false, scheme: "default", date };
 		const { container } = render(<Key />);
 		expect(container).toBeEmptyDOMElement();
 	});
 
-	it("renders a label for every leaning, with 'None' moved to the end", () => {
+	it("separates leaning colors from government patterns", () => {
 		render(<Key />);
-		const labels = screen.getAllByText(
-			new RegExp(Object.values(leaningLabels).join("|")),
-		);
-		expect(labels).toHaveLength(Object.keys(leaningLabels).length);
-		expect(labels[labels.length - 1]).toHaveTextContent(leaningLabels[0]);
-		expect(labels[0]).not.toHaveTextContent(leaningLabels[0]);
+		expect(screen.getByText("Leaning")).toBeInTheDocument();
+		expect(screen.getByText("Government")).toBeInTheDocument();
 	});
 
-	it("uses the default color scheme's Far Left color when scheme is 'default'", () => {
-		searchValue = { key: true, scheme: "default" };
-		render(<Key />);
-		const farLeft = screen.getByText(leaningLabels[1]);
-		const swatch = farLeft.previousElementSibling as HTMLElement;
-		expect(swatch.style.backgroundColor).toBe("rgb(157, 0, 0)");
+	it("lists every option, in the same order, on every date", () => {
+		const rows = () => {
+			const { container, unmount } = render(<Key />);
+			const text = [...container.querySelectorAll("p")].map(
+				(p) => p.textContent,
+			);
+			unmount();
+			return text;
+		};
+		for (const day of ["1800-01-01", "1900-01-01", "2002-01-01"]) {
+			searchValue = { key: true, scheme: "default", date: day };
+			expect(rows()).toEqual([
+				"Leaning",
+				"Left",
+				"Center",
+				"Right",
+				"Colonial",
+				"No Data",
+				"Government",
+				"Democracy",
+				"Autocracy",
+				"Closed Autocracy",
+				"Foreign Rule",
+			]);
+		}
 	});
 
-	it("uses the inverted color scheme's Far Left color when scheme is 'inverted'", () => {
-		searchValue = { key: true, scheme: "inverted" };
+	it("renders every government type, with democracies unpatterned", () => {
 		render(<Key />);
-		const farLeft = screen.getByText(leaningLabels[1]);
-		const swatch = farLeft.previousElementSibling as HTMLElement;
-		expect(swatch.style.backgroundColor).toBe("rgb(0, 96, 147)");
+		for (const label of ["Democracy", "Autocracy", "Closed Autocracy"])
+			expect(screen.getByText(label)).toBeInTheDocument();
+		expect(screen.getByText("No Data")).toBeInTheDocument();
+		const rects = (id: string) =>
+			screen.getByTestId(`government-swatch-${id}`).querySelectorAll("rect");
+		expect(rects("democracy")).toHaveLength(1);
+		expect(rects("closedAutocracy")).toHaveLength(2);
+	});
+
+	it("uses the default color scheme's Left color when scheme is 'default'", () => {
+		render(<Key />);
+		const left = screen.getByText(leaningLabels[leanings.LEFT]);
+		const swatch = left.previousElementSibling as HTMLElement;
+		expect(swatch.style.backgroundColor).toBe("rgb(215, 17, 27)");
+	});
+
+	it("uses the inverted color scheme's Left color when scheme is 'inverted'", () => {
+		searchValue = { key: true, scheme: "inverted", date };
+		render(<Key />);
+		const left = screen.getByText(leaningLabels[leanings.LEFT]);
+		const swatch = left.previousElementSibling as HTMLElement;
+		expect(swatch.style.backgroundColor).toBe("rgb(28, 133, 196)");
 	});
 });

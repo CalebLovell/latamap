@@ -52,6 +52,7 @@ export const AnyNull = runtime.AnyNull
 
 export const ModelName = {
   Country: 'Country',
+  RegimePeriod: 'RegimePeriod',
   Leader: 'Leader'
 } as const
 
@@ -80,12 +81,28 @@ export const CountryScalarFieldEnum = {
 export type CountryScalarFieldEnum = (typeof CountryScalarFieldEnum)[keyof typeof CountryScalarFieldEnum]
 
 
+export const RegimePeriodScalarFieldEnum = {
+  id: 'id',
+  countryId: 'countryId',
+  regime: 'regime',
+  startYear: 'startYear',
+  endYear: 'endYear',
+  source: 'source',
+  sourceUrl: 'sourceUrl'
+} as const
+
+export type RegimePeriodScalarFieldEnum = (typeof RegimePeriodScalarFieldEnum)[keyof typeof RegimePeriodScalarFieldEnum]
+
+
 export const LeaderScalarFieldEnum = {
   id: 'id',
   countryId: 'countryId',
   name: 'name',
   party: 'party',
   leaning: 'leaning',
+  leaningSource: 'leaningSource',
+  leaningSourceUrl: 'leaningSourceUrl',
+  rulerType: 'rulerType',
   tookOffice: 'tookOffice',
   leftOffice: 'leftOffice',
   createdAt: 'createdAt'

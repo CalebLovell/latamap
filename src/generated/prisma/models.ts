@@ -9,5 +9,6 @@
  * 🟢 You can import this file directly.
  */
 export type * from './models/Country.ts'
+export type * from './models/RegimePeriod.ts'
 export type * from './models/Leader.ts'
 export type * from './commonInputTypes.ts'

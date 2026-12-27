@@ -12,8 +12,45 @@ import {
 	LightBulbIcon,
 } from "@heroicons/react/24/solid";
 import { getRouteApi, useNavigate } from "@tanstack/react-router";
+import { Fragment } from "react";
+import { sources } from "~/data/types";
 
 const route = getRouteApi("/");
+
+const leaningSources = [
+	sources.huberStephens,
+	sources.wiesehomeier,
+	sources.kas,
+	sources.herre,
+	sources.brambor,
+	sources.dpi,
+	sources.bti,
+	sources.cidob,
+	sources.encyclopedia,
+	sources.newWorld,
+	sources.wikipedia,
+];
+const governmentSources = [sources.lied, sources.vdem];
+
+const SourceLinks = ({
+	items,
+}: {
+	items: readonly { name: string; shortName: string; url: string }[];
+}) =>
+	items.map(({ name, shortName, url }, i) => (
+		<Fragment key={url}>
+			{i > 0 ? ", " : null}
+			<a
+				className="font-medium text-blue-900 underline hover:text-blue-700"
+				href={url}
+				title={name}
+				target="_blank"
+				rel="noreferrer"
+			>
+				{shortName}
+			</a>
+		</Fragment>
+	));
 
 export const DisclaimerModal = () => {
 	const { disclaimerModal } = route.useSearch();
@@ -72,11 +109,18 @@ export const DisclaimerModal = () => {
 								and highly subjective.
 							</Description>
 							<Description className="mb-2">
-								All the data comes from Wikipedia, relying mostly on its
-								&#34;Ideology&#34; and &#34;Political Position&#34; metrics.
-								When those were not available, I tried my best to approximate
-								the closest position based on their policies, stated ideology,
-								and political affiliations.
+								Leaders&#39; names, parties and dates come mostly from
+								Wikipedia. Their political leanings come from published datasets
+								where possible, and otherwise from Wikipedia and other reference
+								pages. Government types come mostly from the LIED and V-Dem
+								datasets. When no source gave a clear answer, I tried my best to
+								approximate the closest position based on their policies, stated
+								ideology, and political affiliations. The link icons in the data
+								panel open the source behind each rating.
+							</Description>
+							<Description className="mb-2">
+								Political leaning: <SourceLinks items={leaningSources} />.
+								Government type: <SourceLinks items={governmentSources} />.
 							</Description>
 							<div className="mb-2 flex items-center">
 								<LightBulbIcon className="mr-2 h-5 w-5 text-orange-400" />
@@ -84,6 +128,11 @@ export const DisclaimerModal = () => {
 									Methodology
 								</DialogTitle>
 							</div>
+							<Description className="mb-2">
+								&#34;Colonial&#34; means the country was a colony with no leader
+								of its own to rate. &#34;No Data&#34; means I found nothing
+								reliable enough to base a rating on.
+							</Description>
 							<Description className="mb-2">
 								To be clear, this gets harder and more absurd the farther back
 								in time you go. The oldest political parties have often switched
@@ -109,7 +158,7 @@ export const DisclaimerModal = () => {
 								have a comment, I would love to hear from you! You can contact
 								me{` `}
 								<a
-									className="font-medium text-red-600 hover:underline"
+									className="font-medium text-blue-900 underline hover:text-blue-700"
 									href="https://www.caleblovell.com/contact"
 									target="_blank"
 									rel="noreferrer"
@@ -128,7 +177,7 @@ export const DisclaimerModal = () => {
 										search: (prev) => ({ ...prev, disclaimerModal: false }),
 									})
 								}
-								className="flex items-center rounded bg-gray-800 px-6 py-2.5 text-xs leading-tight font-medium text-white uppercase transition duration-150 ease-in-out hover:scale-105 hover:bg-gray-900 focus:border-gray-800 focus:ring-2 focus:ring-gray-800 focus:ring-offset-2 focus:outline-none active:bg-gray-800"
+								className="flex items-center rounded bg-blue-900 px-6 py-2.5 text-xs leading-tight font-medium text-white uppercase transition duration-150 ease-in-out hover:scale-105 hover:bg-blue-800 focus:border-blue-900 focus:ring-2 focus:ring-blue-900 focus:ring-offset-2 focus:outline-none active:bg-blue-950"
 							>
 								Close
 							</button>

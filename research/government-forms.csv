@@ -1,0 +1,315 @@
+country,id,name,party,took_office,left_office,form,v_dem_basis
+Mexico,18000,Viceroyalty of New Spain,Kingdom of Spain,1521-08-18,1821-09-28,spanishColony,
+Mexico,18001,First Regency,First Mexican Empire,1821-09-28,1822-04-11,monarchy,title: Emperor or regent
+Mexico,18002,Second Regency,Second Mexican Empire,1822-04-11,1822-05-19,monarchy,title: Emperor or regent
+Mexico,18003,Agustín I,Royal House of Agustín de Iturbide I,1822-05-19,1823-04-01,monarchy,title: Emperor or regent
+Mexico,18006,Vicente Guerrero,Liberal Party,1829-04-01,1829-12-17,military,military index up to 1.00
+Mexico,18009,Anastasio Bustamante,Conservative Party,1830-01-01,1832-08-14,military,military index up to 1.00
+Mexico,18027,Antonio López de Santa Anna,Conservative Party,1841-10-10,1842-10-26,military,military index up to 1.00
+Mexico,18035,Mariano Paredes,Conservative Party,1845-12-31,1846-07-28,military,military index up to 1.00 (leader not listed by V-Dem)
+Mexico,18037,José Mariano Salas,Conservative Party,1846-08-05,1846-12-23,military,military index up to 1.00
+Mexico,18042,Manuel de la Peña y Peña,Liberal Party,1847-09-16,1847-11-13,usOccupation,United States occupation
+Mexico,18043,Pedro María de Anaya,Liberal Party,1847-11-13,1848-01-08,usOccupation,United States occupation
+Mexico,18044,Manuel de la Peña y Peña,Liberal Party,1848-01-08,1848-06-03,usOccupation,United States occupation
+Mexico,18052,Juan Álvarez,Liberal Party,1855-10-04,1855-12-11,military,military index up to 1.00
+Mexico,18065,Victoriano Huerta,Independent,1913-02-19,1914-07-15,military,military index up to 0.88
+Mexico,18067,Venustiano Carranza,Liberal Constitutionalist Party,1914-08-13,1920-05-21,military,military index up to 0.88
+Guatemala,13000,Captaincy General of Guatemala,Kingdom of Spain,1609-01-01,1821-09-15,spanishColony,Captaincy-General of Guatemala
+Guatemala,13002,Agustín de Iturbide,First Mexican Empire,1822-01-05,1823-07-01,monarchy,title: Emperor or regent
+Guatemala,13024,Miguel García Granados,Liberal Party,1871-06-29,1873-06-04,military,military index up to 1.00
+Guatemala,13039,Carlos Enrique Díaz de León,Armed Forces of Guatemala,1954-06-27,1954-06-29,military,military index up to 0.80 (leader not listed by V-Dem)
+Guatemala,13040,Elfego Hernán Monzón Aguirre,Armed Forces of Guatemala,1954-06-29,1954-07-08,military,military index up to 0.80 (leader not listed by V-Dem)
+Guatemala,13041,Carlos Castillo Armas,National Liberation Movement,1954-07-08,1957-07-27,military,head of state appointed by the military
+Guatemala,13046,Enrique Peralta Azurdia,Institutional Democratic Party,1963-03-31,1966-07-01,military,military index up to 0.80
+Guatemala,13047,Julio César Méndez Montenegro,Revolutionary Party,1966-07-01,1970-07-01,military,Civilian and military hybrid government
+Guatemala,13048,Carlos Arana Osorio,Armed Forces of Guatemala / Institutional Democratic Party,1970-07-01,1974-07-01,military,Military rule reinstated
+Guatemala,13049,Kjell Eugenio Laugerud García,National Liberation Movement / Institutional Democratic Party,1974-07-01,1978-07-01,military,Military rule reinstated
+Guatemala,13050,Fernando Romeo Lucas Garcia,Institutional Democratic Party / Revolutionary Party,1978-07-01,1982-03-23,military,Military rule reinstated
+Guatemala,13051,Efraín Ríos Montt,Armed Forces of Guatemala,1982-03-23,1983-08-08,military,head of state appointed by the military
+Guatemala,13052,Óscar Humberto Mejía Victores,Armed Forces of Guatemala,1983-08-08,1986-01-14,military,military index up to 0.80
+El Salvador,12000,Captaincy General of Guatemala,Kingdom of Spain,1609-01-01,1821-09-15,spanishColony,
+El Salvador,12002,Agustín de Iturbide,First Mexican Empire,1822-01-05,1823-07-01,monarchy,title: Emperor or regent
+El Salvador,12074,Carlos Basilio Ezeta y León,Armed Forces of El Salvador - Liberal Party,1890-06-22,1894-06-10,military,military index up to 1.00
+El Salvador,12088,Maximiliano Hernández Martínez,National Pro Patria Party,1931-12-04,1934-08-29,military,Martinez military rule
+El Salvador,12089,Andrés Ignacio Menéndez,Armed Forces of El Salvador / National Pro-Patria Party,1934-08-29,1935-03-01,military,Martinez military rule
+El Salvador,12090,Maximiliano Hernández Martínez,National Pro Patria Party,1935-03-01,1944-05-09,military,Martinez military rule
+El Salvador,12091,Andrés Ignacio Menéndez,Armed Forces of El Salvador / National Pro-Patria Party,1944-05-09,1944-10-21,military,Aguirre and Castro military rule
+El Salvador,12092,Osmín Aguirre y Salinas,Armed Forces of El Salvador,1944-10-21,1945-03-01,military,Aguirre and Castro military rule
+El Salvador,12093,Salvador Castaneda Castro,Armed Forces of El Salvador / Unification Social Democratic Party,1945-03-01,1948-12-15,military,Aguirre and Castro military rule
+El Salvador,12094,Revolutionary Council of Government,Revolutionary Council of Government,1948-12-15,1950-09-14,military,military index up to 0.90 (leader not listed by V-Dem)
+El Salvador,12097,Junta of Government,Junta of Government,1960-10-26,1961-01-25,military,Brief military-civic council
+El Salvador,12098,Civic-Military Directory,Civic-Military Directory,1961-01-25,1962-01-25,military,military index up to 0.90 (leader not listed by V-Dem)
+El Salvador,12104,Revolutionary Government Junta,Armed Forces of El Salvador,1979-10-15,1982-05-02,military,military index up to 0.90 (leader not listed by V-Dem)
+Honduras,16000,Captaincy General of Guatemala,Kingdom of Spain,1609-01-01,1821-09-15,spanishColony,
+Honduras,16002,Agustín de Iturbide,First Mexican Empire,1822-01-05,1823-07-01,monarchy,title: Emperor or regent
+Honduras,16036,José María Medina,Conservative Party,1863-09-07,1863-12-31,military,military index up to 1.00
+Honduras,16040,Ponciano Leiva,Conservative Party,1874-01-13,1876-06-08,military,military index up to 1.00
+Honduras,16054,Miguel R. Dávila,Liberal Party of Honduras,1907-04-18,1911-03-28,military,head of state appointed by the military
+Honduras,16069,Julio Lozano Díaz,National Party of Honduras,1954-12-05,1956-10-21,military,military index up to 0.88
+Honduras,16070,Military Government Council,Armed Forces of Honduras,1956-10-21,1957-12-21,military,Military junta
+Honduras,16072,Oswaldo López Arellano,National Party of Honduras,1963-10-03,1971-06-07,military,Lopez military rule
+Honduras,16074,Oswaldo López Arellano,National Party of Honduras,1972-12-04,1975-04-22,military,military index up to 1.00
+Honduras,16075,Juan Alberto Melgar,Armed Forces of Honduras,1975-04-22,1978-08-07,military,Melgar military rule
+Honduras,16076,Policarpo Paz García,Armed Forces of Honduras,1978-08-07,1982-01-27,military,Paz Garcia Military Junta
+Nicaragua,19000,Captaincy General of Guatemala,Kingdom of Spain,1609-01-01,1821-09-15,spanishColony,
+Nicaragua,19002,Agustín de Iturbide,First Mexican Empire,1822-01-05,1823-07-01,monarchy,title: Emperor or regent
+Nicaragua,19012,Francisco Morazán - Federal Republic of Central America,Liberal,1835-02-14,1838-04-30,military,military index up to 1.00 (leader not listed by V-Dem)
+Nicaragua,19013,José Núñez,Legitimist Party,1838-04-30,1839-01-01,military,military index up to 1.00
+Nicaragua,19037,Fruto Chamorro,Legitimist Party,1853-04-01,1854-04-30,military,military index up to 1.00
+Nicaragua,19038,Fruto Chamorro,Conservative Party,1854-04-30,1855-03-12,military,military index up to 1.00
+Nicaragua,19040,Patricio Rivas,Democratic Party,1855-10-30,1857-06-24,military,head of state appointed by the military
+Nicaragua,19057,Adolfo Díaz,Conservative Party,1911-05-09,1917-01-01,usOccupation,US Occupation of Nicaragua
+Nicaragua,19058,Emiliano Chamorro Vargas,Conservative Party,1917-01-01,1921-01-01,usOccupation,US Occupation of Nicaragua
+Nicaragua,19059,Diego Manuel Chamorro,Conservative Party,1921-01-01,1923-10-12,usOccupation,US Occupation of Nicaragua
+Nicaragua,19060,Rosendo Chamorro,Conservative Party,1923-10-12,1923-10-27,usOccupation,US Occupation of Nicaragua
+Nicaragua,19061,Bartolomé Martínez,Conservative Party,1923-10-27,1925-01-01,usOccupation,US Occupation of Nicaragua
+Nicaragua,19062,Carlos José Solórzano,Conservative Party,1925-01-01,1926-03-14,usOccupation,US Occupation of Nicaragua
+Nicaragua,19064,Adolfo Díaz,Conservative Party,1926-11-14,1929-01-01,usOccupation,US Occupation of Nicaragua
+Nicaragua,19065,Jose Maria Moncada Tapia,Liberal Party,1929-01-01,1933-01-01,usOccupation,US Occupation of Nicaragua
+Nicaragua,19080,Junta of National Reconstruction,Sandinista National Liberation Front,1979-07-18,1985-01-10,military,military index up to 0.70 (leader not listed by V-Dem)
+Costa Rica,8000,Captaincy General of Guatemala,Kingdom of Spain,1609-01-01,1821-09-15,spanishColony,
+Costa Rica,8002,Agustín de Iturbide,First Mexican Empire,1822-01-05,1823-07-01,monarchy,title: Emperor or regent
+Costa Rica,8012,Francisco Morazán - Federal Republic of Central America,Liberal,1835-02-14,1838-05-28,military,military index up to 1.00 (leader not listed by V-Dem)
+Costa Rica,8013,Braulio Carrillo Colina,Liberal Party,1838-05-28,1842-04-01,military,military index up to 1.00
+Costa Rica,8019,José María Alfaro Zamora,Liberal Party,1846-01-01,1847-01-01,military,military index up to 1.00
+Costa Rica,8020,José Castro Madriz,Liberal Party,1847-01-01,1848-08-31,military,military index up to 1.00
+Costa Rica,8021,José María Castro Madriz,Non-partisan Liberal,1848-08-31,1849-11-16,military,military index up to 1.00
+Costa Rica,8022,Miguel Mora Porras,Non-partisan Liberal,1849-11-16,1849-11-26,military,military index up to 1.00
+Costa Rica,8027,Jesús Jiménez Zamora,Military,1868-11-01,1870-04-27,military,military index up to 1.00
+Costa Rica,8031,Vicente Herrera Zeledón,Non-partisan Conservative,1876-07-30,1877-09-11,military,military index up to 1.00
+Costa Rica,8053,José Figueres Ferrer,National Liberation Party,1948-05-08,1949-11-08,military,military index up to 0.80
+Panama,20000,Viceroyalty of New Granada,Kingdom of Spain,1717-05-27,1810-05-22,spanishColony,Viceroyalty of New Granada
+Panama,20001,First Republic of New Granada,First Republic of New Granada,1810-05-22,1816-05-06,military,military index up to 1.00 (leader not listed by V-Dem)
+Panama,20002,Viceroyalty of New Granada,Kingdom of Spain,1816-05-06,1819-02-15,spanishColony,Spanish re-conquest of New Granada
+Panama,20004,Joaquín de Mosquera y Arboleda - Gran Colombia,Military,1830-05-04,1830-09-04,military,military index up to 1.00 (leader not listed by V-Dem)
+Panama,20005,Rafael Urdaneta y Faría - Gran Colombia,Military,1830-09-04,1831-04-30,military,head of state appointed by the military
+Panama,20067,Alcibíades Arosemena,Authentic Revolutionary Party,1951-05-09,1952-10-01,military,military index up to 1.00
+Panama,20075,Omar Torrijos,National Guard of Panama,1968-10-11,1981-07-31,military,military index up to 0.75 (leader not listed by V-Dem)
+Panama,20076,Rubén Darío Paredes,National Guard of Panama,1981-07-31,1983-08-12,military,military index up to 0.75 (leader not listed by V-Dem)
+Panama,20077,Manuel Noriega,National Guard of Panama,1983-08-12,1989-12-20,military,military index up to 0.75 (leader not listed by V-Dem)
+Colombia,7000,Viceroyalty of New Granada,Kingdom of Spain,1717-05-27,1810-05-22,spanishColony,Viceroyalty of New Granada
+Colombia,7001,First Republic of New Granada,First Republic of New Granada,1810-05-22,1816-05-06,military,military index up to 1.00 (leader not listed by V-Dem)
+Colombia,7002,Viceroyalty of New Granada,Kingdom of Spain,1816-05-06,1819-02-15,spanishColony,Spanish re-conquest of New Granada
+Colombia,7004,Joaquín de Mosquera y Arboleda - Gran Colombia,Military,1830-05-04,1830-09-04,military,military index up to 1.00 (leader not listed by V-Dem)
+Colombia,7005,Rafael Urdaneta y Faría - Gran Colombia,Military,1830-09-04,1831-04-30,military,head of state appointed by the military
+Colombia,7053,Gustavo Rojas Pinilla,National Popular Alliance,1953-06-13,1957-05-10,military,military index up to 0.83
+Colombia,7054,Military Junta,Military,1957-05-10,1958-08-07,military,military index up to 0.73 (leader not listed by V-Dem)
+Venezuela,27000,Viceroyalty of New Granada,Kingdom of Spain,1717-05-27,1811-07-05,spanishColony,
+Venezuela,27001,Cristóbal Mendoza,First Republic of Venezuela,1811-07-05,1812-04-03,military,military index up to 1.00 (leader not listed by V-Dem)
+Venezuela,27003,Various Military Leaders,Venezuelan War of Independence,1812-07-25,1819-02-15,military,military index up to 1.00 (leader not listed by V-Dem)
+Venezuela,27004,Simón Bolívar - Gran Colombia,Military,1819-02-15,1830-01-13,military,military index up to 1.00
+Venezuela,27019,Julián Castro,Military,1858-03-18,1859-08-02,military,military index up to 1.00
+Venezuela,27023,José Antonio Páez,Military,1861-08-29,1863-06-15,military,military index up to 1.00
+Venezuela,27024,Juan Crisóstomo Falcón,Military,1863-06-15,1868-04-25,military,military index up to 1.00
+Venezuela,27026,Guillermo Tell Villegas,Great Liberal Party of Venezuela,1868-06-28,1869-02-20,military,military index up to 1.00
+Venezuela,27029,Antonio Guzmán Blanco,Great Liberal Party of Venezuela,1870-04-27,1877-02-27,military,military index up to 1.00
+Venezuela,27032,Antonio Guzmán Blanco,Great Liberal Party of Venezuela,1879-02-26,1884-04-26,military,military index up to 1.00
+Venezuela,27042,Cipriano Castro,Armed Forces of Venezuela,1899-10-20,1908-12-19,military,military index up to 1.00
+Venezuela,27043,Juan Vicente Gómez,Armed Forces of Venezuela,1908-12-19,1913-08-05,military,military index up to 0.81
+Venezuela,27044,José Gil Fortoul,Independent,1913-08-05,1914-04-19,military,military index up to 0.75 (leader not listed by V-Dem)
+Venezuela,27045,Victorino Márquez,Independent,1914-04-19,1922-06-24,military,military index up to 0.75 (leader not listed by V-Dem)
+Venezuela,27046,Juan Vicente Gómez,Armed Forces of Venezuela,1922-06-24,1929-05-30,military,military index up to 0.75
+Venezuela,27047,Juan Bautista Pérez,Independent,1929-05-30,1931-06-13,military,military index up to 0.75 (leader not listed by V-Dem)
+Venezuela,27048,Juan Vicente Gómez,Armed Forces of Venezuela,1931-06-13,1935-12-18,military,military index up to 0.75
+Venezuela,27049,Eleazar López Contreras,Independent,1935-12-18,1941-05-05,military,head of state appointed by the military
+Venezuela,27050,Isaías Medina Angarita,Venezuelan Democratic Party,1941-05-05,1945-10-19,military,head of state appointed by the military
+Venezuela,27051,Rómulo Betancourt,Democratic Action,1945-10-19,1948-02-17,military,Civil-military junta
+Venezuela,27053,Carlos Delgado Chalbaud,Armed Forces of Venezuela,1948-11-24,1950-11-27,military,military index up to 0.92
+Venezuela,27054,Germán Suárez Flamerich,Independent,1950-11-27,1952-12-02,military,head of state appointed by the military
+Venezuela,27055,Marcos Pérez Jiménez,Armed Forces of Venezuela,1952-12-02,1958-01-23,military,head of state appointed by the military
+Venezuela,27056,Wolfgang Larrazábal,Independent,1958-01-23,1958-11-14,military,military index up to 0.93
+Ecuador,11000,Viceroyalty of New Granada,Kingdom of Spain,1717-05-27,1822-05-24,spanishColony,
+Ecuador,11001,Simón Bolívar - Gran Colombia,Military,1822-05-24,1830-05-03,military,military index up to 0.75 (leader not listed by V-Dem)
+Ecuador,11002,Juan José Flores,Military,1830-05-03,1834-09-10,military,military index up to 0.75
+Ecuador,11023,Ignacio de Veintemilla,Military,1876-09-08,1883-01-14,military,head of state appointed by the military
+Ecuador,11030,Eloy Alfaro,Ecuadorian Radical Liberal Party,1895-06-05,1901-09-01,military,military index up to 0.88
+Ecuador,11033,Eloy Alfaro,Ecuadorian Radical Liberal Party,1906-01-16,1911-08-11,military,head of state appointed by the military
+Ecuador,11043,First Provisional Government,First Provisional Government,1925-07-10,1926-01-10,military,military index up to 1.00 (leader not listed by V-Dem)
+Ecuador,11054,Federico Páez Chiriboga,Ecuadorian Socialist Party,1935-09-26,1937-10-23,military,head of state appointed by the military
+Ecuador,11055,Alberto Enríquez Gallo,Ecuadorian Socialist Party,1937-10-23,1938-08-10,military,head of state appointed by the military
+Ecuador,11063,José María Velasco Ibarra,Conservative Party,1944-06-01,1947-08-23,military,military index up to 1.00
+Ecuador,11072,Military Junta,Ecuadorian Armed Forces,1963-07-11,1966-03-30,military,Military junta 1963 - 1966
+Ecuador,11073,Clemente Yerovi,Independent,1966-03-30,1966-11-16,military,military index up to 1.00 (leader not listed by V-Dem)
+Ecuador,11074,Otto Arosemena,Democratic Institutionalist Coalition,1966-11-16,1968-09-01,military,head of state appointed by the military
+Ecuador,11076,Guillermo Rodríguez,Ecuadorian Armed Forces,1972-02-15,1976-01-11,military,Military junta 1972-1979
+Ecuador,11077,Supreme Government Council,Ecuadorian Armed Forces,1976-01-11,1979-08-10,military,Military junta 1972-1979
+Peru,22000,Viceroyalty of Peru,Kingdom of Spain,1542-01-01,1821-08-03,spanishColony,
+Peru,22002,"Supreme Governing Junta - José de La Mar, Felipe Antonio Alvarado, Manuel Salazar y Baquíjano",Constituent Congress,1822-09-20,1823-02-28,military,military index up to 1.00 (leader not listed by V-Dem)
+Peru,22005,Simón Bolívar,Military,1824-02-10,1827-06-10,military,military index up to 1.00
+Peru,22010,Andrés de Santa Cruz,Peru–Bolivian Confederation,1836-02-07,1839-01-20,military,military index up to 1.00 (leader not listed by V-Dem)
+Peru,22011,Agustín Gamarra,Military,1839-01-20,1841-11-18,military,military index up to 1.00
+Peru,22012,Manuel Menéndez,Independent,1841-11-18,1842-08-16,military,military index up to 1.00
+Peru,22013,Juan Crisóstomo Torrico,Military,1842-08-16,1842-10-20,military,military index up to 1.00 (leader not listed by V-Dem)
+Peru,22014,Juan Francisco de Vidal,Military,1842-10-20,1843-03-27,military,military index up to 1.00
+Peru,22015,Manuel Ignacio de Vivanco,Military,1843-03-27,1844-06-17,military,military index up to 1.00
+Peru,22016,Manuel Menéndez,Independent,1844-06-17,1845-04-20,military,military index up to 1.00
+Peru,22033,Luis La Puerta,Military,1879-12-18,1879-12-23,military,military index up to 1.00 (leader not listed by V-Dem)
+Peru,22034,Nicolás de Piérola,Independent,1879-12-23,1881-03-12,military,military index up to 1.00
+Peru,22035,Francisco García Calderón,Independent,1881-03-12,1881-11-06,foreignOccupation,Chilean occupation
+Peru,22036,Lizardo Montero,Civilista Party,1881-11-06,1882-12-30,foreignOccupation,Chilean occupation
+Peru,22037,Miguel Iglesias,Military,1882-12-30,1885-12-03,foreignOccupation,Chilean occupation
+Peru,22051,Óscar R. Benavides,Peruvian Armed Forces,1914-02-04,1915-08-18,military,military index up to 0.88
+Peru,22054,Manuel María Ponce Brousset,Peruvian Armed Forces,1930-08-25,1930-08-27,military,Post-1930 coup military government
+Peru,22055,Luis Miguel Sánchez Cerro,Revolutionary Union,1930-08-27,1931-03-01,military,Post-1930 coup military government
+Peru,22056,Ricardo Leoncio Elías Arias,Peruvian Armed Forces,1931-03-01,1931-03-05,military,Post-1930 coup military government
+Peru,22057,Gustavo Jiménez,Peruvian Armed Forces,1931-03-05,1931-03-11,military,Post-1930 coup military government
+Peru,22058,David Samanez Ocampo,Democratic Party of Peru,1931-03-11,1931-12-08,military,Post-1930 coup military government
+Peru,22059,Luis Miguel Sánchez Cerro,Revolutionary Union,1931-12-08,1933-04-30,military,Post-1930 coup military government
+Peru,22063,Manuel A. Odría,Unión Nacional Odriista,1948-10-29,1950-06-01,military,military index up to 0.83
+Peru,22067,Ricardo Pérez Godoy,Peruvian Armed Forces - Independent,1962-07-18,1963-03-03,military,Perez' military junta
+Peru,22070,Juan Velasco Alvarado,Peruvian Armed Forces,1968-10-03,1975-08-30,military,Velasco's military junta
+Peru,22071,Francisco Morales Bermúdez,Peruvian Armed Forces,1975-08-30,1980-07-28,military,Morales' military junta
+Bolivia,3000,Viceroyalty of the Río de la Plata,Kingdom of Spain,1776-08-01,1825-08-06,spanishColony,
+Bolivia,3017,Manuel Isidoro Belzu,Military,1848-12-06,1855-08-15,military,military index up to 1.00
+Bolivia,3019,José María Linares,Independent,1857-09-09,1861-01-14,military,military index up to 1.00
+Bolivia,3020,"Government Junta - José María de Achá, Manuel Antonio Sánchez, Ruperto Fernández",Armed Forces of Bolivia,1861-01-14,1861-05-04,military,military index up to 1.00
+Bolivia,3022,Mariano Melgarejo,Military,1864-12-28,1871-01-15,military,military index up to 1.00
+Bolivia,3023,Agustín Morales,Military,1871-01-15,1872-11-28,military,military index up to 1.00
+Bolivia,3027,Hilarión Daza,Military,1876-05-04,1880-01-19,military,military index up to 1.00
+Bolivia,3039,"Military Junta - Bautista Saavedra, José María Escalier, José Manuel Ramírez",Armed Forces of Bolivia,1920-07-13,1920-07-16,military,military index up to 0.75 (leader not listed by V-Dem)
+Bolivia,3045,Carlos Blanco Galindo,Armed Forces of Bolivia,1930-06-28,1931-03-05,military,head of state appointed by the military
+Bolivia,3047,José Luis Tejada Sorzano,Liberal Party,1934-11-28,1936-05-17,military,head of state appointed by the military
+Bolivia,3048,Germán Busch,Armed Forces of Bolivia - Socialist,1936-05-17,1936-05-22,military,Military rule
+Bolivia,3049,David Toro,Armed Forces of Bolivia - Socialist,1936-05-22,1937-07-13,military,Military rule
+Bolivia,3050,Germán Busch,Armed Forces of Bolivia - Socialist,1937-07-13,1939-08-23,military,military index up to 0.79
+Bolivia,3051,Carlos Quintanilla,Armed Forces of Bolivia,1939-08-23,1940-04-15,military,"""Concordance"" military rule"
+Bolivia,3052,Enrique Peñaranda,Concordance Party,1940-04-15,1943-12-20,military,"""Concordance"" military rule"
+Bolivia,3053,Gualberto Villarroel,Armed Forces of Bolivia,1943-12-20,1946-07-21,military,military index up to 0.86
+Bolivia,3054,Dámaso Arenas,Armed Forces of Bolivia,1946-07-21,1946-07-21,military,military index up to 0.79 (leader not listed by V-Dem)
+Bolivia,3056,Tomás Monje,Independent,1946-08-17,1947-03-10,military,head of state appointed by the military
+Bolivia,3059,Hugo Ballivián,Armed Forces of Bolivia,1951-05-16,1952-04-11,military,Military junta under Ballivian
+Bolivia,3065,René Barrientos,Armed Forces of Bolivia,1964-11-05,1966-01-02,military,Barrientos/Siles military rule
+Bolivia,3066,Alfredo Ovando Candía,Armed Forces of Bolivia,1966-01-02,1966-08-06,military,Barrientos/Siles military rule
+Bolivia,3067,René Barrientos,Armed Forces of Bolivia - Popular Christian,1966-08-06,1969-04-27,military,Barrientos/Siles military rule
+Bolivia,3068,Luis Adolfo Siles Salinas,Social Democratic Party,1969-04-27,1969-09-26,military,Barrientos/Siles military rule
+Bolivia,3069,Alfredo Ovando Candía,Armed Forces of Bolivia - Nationalist,1969-09-26,1970-10-06,military,Ovando military rule
+Bolivia,3070,Rogelio Miranda,Armed Forces of Bolivia - Nationalist,1970-10-06,1970-10-06,military,Ovando military rule
+Bolivia,3071,"Military Junta - Efraín Guachalla, Alberto Albarracín, Fernando Sattori",Armed Forces of Bolivia - Nationalist,1970-10-06,1970-10-07,military,Ovando military rule
+Bolivia,3072,Juan José Torres,Armed Forces of Bolivia - Nationalist,1970-10-07,1971-08-21,military,Torres military rule
+Bolivia,3073,"Military Junta - Hugo Banzer, Andrés Selich Chop, Jaime Florentino Mendieta",Armed Forces of Bolivia,1971-08-21,1971-08-22,military,Torres military rule
+Bolivia,3074,Hugo Banzer I,Armed Forces of Bolivia,1971-08-22,1978-07-21,military,Banzer constitutional military rule
+Bolivia,3075,"Military Junta - Víctor González Fuentes, Gutenberg Barroso, Alfonso Villalpando",Armed Forces of Bolivia,1978-07-21,1978-07-22,military,Banzer constitutional military rule
+Bolivia,3076,Juan Pereda,Armed Forces of Bolivia,1978-07-22,1978-11-24,military,military index up to 0.86 (leader not listed by V-Dem)
+Bolivia,3077,David Padilla,Armed Forces of Bolivia,1978-11-24,1979-08-08,military,head of state appointed by the military
+Bolivia,3081,"Military Junta - Luis García Meza, Ramiro Terrazas Rodríguez, Waldo Bernal Pereira",Armed Forces of Bolivia,1980-07-17,1980-07-18,military,military index up to 0.93
+Bolivia,3082,Luis García Meza,Armed Forces of Bolivia,1980-07-18,1981-08-04,military,Garcia Meza-Torrelio-Vildoso military rule
+Bolivia,3083,"Military Junta - Celso Torrelio, Óscar Pammo Rodríguez, Waldo Bernal Pereira",Armed Forces of Bolivia,1981-08-04,1981-09-04,military,Garcia Meza-Torrelio-Vildoso military rule
+Bolivia,3084,Celso Torrelio,Armed Forces of Bolivia,1981-09-04,1982-07-19,military,Garcia Meza-Torrelio-Vildoso military rule
+Bolivia,3085,"Military Junta - Ángel Mariscal, Natalio Morales, Óscar Pammo Rodríguez",Armed Forces of Bolivia,1982-07-19,1982-07-21,military,Garcia Meza-Torrelio-Vildoso military rule
+Bolivia,3086,Guido Vildoso,Armed Forces of Bolivia,1982-07-21,1982-10-10,military,Garcia Meza-Torrelio-Vildoso military rule
+Brazil,4000,Colonial Brazil,Portuguese Empire,1500-04-01,1822-10-12,portugueseColony,
+Brazil,4001,Dom Pedro I,Empire of Brazil,1822-10-12,1831-04-07,monarchy,title: Emperor or regent
+Brazil,4002,Dom Pedro II,Empire of Brazil,1831-04-07,1889-11-15,monarchy,title: Emperor or regent
+Brazil,4016,"Augusto Tasso Fragoso, Isaías de Noronha, João de Deus Mena Barreto",Brazilian Military Junta of 1930,1930-10-24,1930-11-03,military,military index up to 0.71 (leader not listed by V-Dem)
+Brazil,4017,Getúlio Vargas,Independent,1930-11-03,1937-11-10,military,military index up to 0.75
+Brazil,4018,Getúlio Vargas,Estado Novo,1937-11-10,1945-10-29,military,military index up to 0.81
+Brazil,4030,Alencar Castelo Branco,National Renewal Alliance,1964-04-15,1967-03-15,military,head of state appointed by the military
+Brazil,4031,Artur da Costa e Silva,National Renewal Alliance,1967-03-15,1969-08-31,military,"Branco,Costa e Silva, Medici, and Geisel military dictatorship"
+Brazil,4032,"Augusto Hamann Rademaker Grünewald, Aurélio de Lira Tavares, Márcio Melo",Brazilian Military Junta of 1969,1969-08-31,1969-10-30,military,"Branco,Costa e Silva, Medici, and Geisel military dictatorship"
+Brazil,4033,Emílio Garrastazu Médici,National Renewal Alliance,1969-10-30,1974-03-15,military,"Branco,Costa e Silva, Medici, and Geisel military dictatorship"
+Brazil,4034,Ernesto Geisel,National Renewal Alliance,1974-03-15,1979-03-15,military,"Branco,Costa e Silva, Medici, and Geisel military dictatorship"
+Brazil,4035,João Figueiredo,Democratic Social Party,1979-03-15,1985-03-15,military,"Branco,Costa e Silva, Medici, and Geisel military dictatorship"
+Argentina,1000,Viceroyalty of the Río de la Plata - United Provinces of the Rio de la Plata,Kingdom of Spain,1776-08-01,1810-05-25,spanishColony,Viceroyalty of River Plate
+Argentina,1001,Cornelio Saavedra - United Provinces of the Rio de la Plata,Junta President - United Provinces of the Rio de la Plata,1810-05-25,1811-08-26,military,military index up to 1.00
+Argentina,1028,Juan Lavalle - United Provinces of the Rio de la Plata,Unitarian Party,1828-12-01,1829-06-26,military,military index up to 1.00
+Argentina,1033,Juan José Viamonte,Federalist Party,1833-11-04,1834-06-27,military,military index up to 1.00
+Argentina,1037,Justo José de Urquiza,Federalist Party,1852-04-06,1852-05-31,military,military index up to 1.00
+Argentina,1038,Justo José de Urquiza,Federalist Party,1852-05-31,1854-03-05,military,military index up to 1.00
+Argentina,1058,José Félix Uriburu,Argentine Armed Forces,1930-09-06,1932-02-20,military,military index up to 0.90
+Argentina,1062,Arturo Franklin Rawson,Argentine Armed Forces,1943-06-04,1943-06-07,military,Transitional military government
+Argentina,1063,Pedro Pablo Ramírez,Argentine Armed Forces,1943-06-07,1944-03-09,military,Transitional military government
+Argentina,1064,Edelmiro Julián Farrell,Argentine Armed Forces,1944-03-09,1946-06-04,military,military index up to 0.90
+Argentina,1066,Eduardo Lonardi,Argentine Armed Forces,1955-09-19,1955-11-13,military,military index up to 0.80 (leader not listed by V-Dem)
+Argentina,1067,Pedro Eugenio Aramburu,Argentine Armed Forces,1955-11-13,1958-05-01,military,military index up to 0.90
+Argentina,1069,José María Guido,Intransigent Radical Civic Union,1962-03-29,1963-10-12,military,military index up to 0.80
+Argentina,1071,"Junta of Commanders of the Armed Forces - Pascual Pistarini, Benigno Ignacio Varela, Adolfo Teodoro Álvarez",Argentine Armed Forces,1966-06-28,1966-06-29,military,military index up to 0.90 (leader not listed by V-Dem)
+Argentina,1072,Juan Carlos Onganía,Argentine Armed Forces,1966-06-29,1970-06-08,military,military index up to 0.90
+Argentina,1073,"Junta of Commanders of the Armed Forces - Pedro Alberto José Gnavi, Alejandro Agustín Lanusse, Carlos Alberto Rey",Argentine Armed Forces,1970-06-08,1970-06-18,military,military index up to 0.90 (leader not listed by V-Dem)
+Argentina,1074,Roberto M. Levingston,Argentine Armed Forces,1970-06-18,1971-03-23,military,military index up to 0.90
+Argentina,1075,"Junta of Commanders of the Armed Forces - Alejandro Agustín Lanusse, Pedro Alberto José Gnavi, Carlos Alberto Rey",Argentine Armed Forces,1971-03-23,1971-03-26,military,military index up to 0.90
+Argentina,1076,Alejandro Agustín Lanusse,Argentine Armed Forces,1971-03-26,1973-05-25,military,military index up to 0.90
+Argentina,1081,"Military Junta - Jorge Rafael Videla, Emilio Eduardo Massera, Orlando Ramón Agosti",Argentine Armed Forces,1976-03-24,1976-03-29,military,"Military rule (Videla, Ciola, Galtieri)"
+Argentina,1082,Jorge Rafael Videla,Argentine Armed Forces,1976-03-29,1981-03-29,military,"Military rule (Videla, Ciola, Galtieri)"
+Argentina,1083,Roberto Eduardo Viola,Argentine Armed Forces,1981-03-29,1981-11-21,military,"Military rule (Videla, Ciola, Galtieri)"
+Argentina,1084,Horacio Tomás Liendo,Argentine Armed Forces,1981-11-21,1981-12-11,military,"Military rule (Videla, Ciola, Galtieri)"
+Argentina,1085,Carlos Lacoste,Argentine Armed Forces,1981-12-11,1981-12-22,military,"Military rule (Videla, Ciola, Galtieri)"
+Argentina,1086,Leopoldo Galtieri,Argentine Armed Forces,1981-12-22,1982-06-18,military,"Military rule (Videla, Ciola, Galtieri)"
+Argentina,1087,Alfredo Oscar Saint Jean,Argentine Armed Forces,1982-06-18,1982-07-01,military,"Military rule (Videla, Ciola, Galtieri)"
+Argentina,1088,Reynaldo Bignone,Argentine Armed Forces,1982-07-01,1983-12-10,military,"Military rule (Videla, Ciola, Galtieri)"
+Chile,6000,Viceroyalty of Peru,Kingdom of Spain,1541-01-01,1810-09-18,spanishColony,
+Chile,6032,José Tomás Ovalle y Bezanilla,Pelucones,1829-12-24,1830-02-18,military,Military junta
+Chile,6059,Luis Altamirano,Military,1924-09-12,1925-01-23,military,head of state appointed by the military
+Chile,6087,Augusto Pinochet,Military,1973-09-11,1990-03-11,military,military index up to 0.80
+Paraguay,21000,Viceroyalty of the Río de la Plata,Kingdom of Spain,1776-08-01,1811-05-14,spanishColony,
+Paraguay,21002,Fulgencio Yegros,President of the Superior Governing Junta,1811-06-17,1813-10-12,military,military index up to 0.75
+Paraguay,21012,Cirilo Antonio Rivarola,Brazilian Provisional Government,1870-03-01,1870-08-31,foreignOccupation,Occupied Paraguay
+Paraguay,21013,Facundo Machaín,Independent,1870-08-31,1870-09-01,foreignOccupation,Occupied Paraguay
+Paraguay,21014,Cirilo Antonio Rivarola,Independent,1870-09-01,1871-12-18,foreignOccupation,Occupied Paraguay
+Paraguay,21015,Salvador Jovellanos,Independent,1871-12-18,1874-11-25,foreignOccupation,Occupied Paraguay
+Paraguay,21016,Juan Bautista Gill,Independent,1874-11-25,1877-04-12,foreignOccupation,Occupied Paraguay
+Paraguay,21046,Rafael Franco Ojeda,Revolutionary Febrerista Party,1936-02-17,1937-08-15,military,military index up to 1.00
+Uruguay,25000,Viceroyalty of the Río de la Plata,Kingdom of Spain,1776-08-01,1814-07-09,spanishColony,
+Uruguay,25037,Lorenzo Latorre,Colorado Party,1876-03-10,1879-03-01,military,Military rule
+Uruguay,25038,Lorenzo Latorre,Colorado Party,1879-03-01,1880-03-15,military,Military rule
+Uruguay,25039,Francisco Antonino Vidal,Colorado Party,1880-03-15,1882-03-01,military,Military rule
+Uruguay,25040,Máximo Santos,Colorado Party,1882-03-01,1886-03-01,military,Military rule
+Uruguay,25041,Francisco Antonino Vidal,Colorado Party,1886-03-01,1886-05-24,military,Military rule
+Uruguay,25042,Máximo Santos,Colorado Party,1886-05-24,1886-11-18,military,Military rule
+Uruguay,25043,Máximo Tajes,Colorado Party,1886-11-18,1890-03-01,military,Military rule
+Uruguay,25066,Juan María Bordaberry,Colorado Party / Civic-Military Dictatorship,1972-03-01,1976-06-12,military,Military regime
+Uruguay,25067,Alberto Demicheli,Colorado Party / Civic-Military Dictatorship,1976-06-12,1976-09-01,military,Military regime
+Uruguay,25068,Aparicio Méndez,National Party / White Party / Civic-Military Dictatorship,1976-09-01,1981-09-01,military,Military regime
+Uruguay,25069,Gregorio Álvarez,Independent - Armed Forces of Uruguay,1981-09-01,1985-02-12,military,Military regime
+Uruguay,25070,Rafael Addiego,Civic Union Party,1985-02-12,1985-03-01,military,Military regime
+Cuba,9000,Captaincy General of Cuba,Kingdom of Spain,1607-01-01,1899-01-01,spanishColony,
+Cuba,9001,United States Occupation,John R. Brooke,1899-01-01,1902-05-20,usOccupation,US Occupation of Cuba I
+Cuba,9003,William H. Taft,United States Government,1906-09-28,1906-10-13,usOccupation,US Occupation of Cuba I
+Cuba,9004,Charles Edward Magoon,United States Government,1906-10-13,1909-01-28,usOccupation,US Occupation of Cuba I
+Cuba,9009,Alberto Herrera Franchi,Military,1933-08-12,1933-08-13,military,military index up to 0.88 (leader not listed by V-Dem)
+Cuba,9012,Ramón Grau,Authentic Party,1933-09-10,1934-01-15,military,head of state appointed by the military
+Cuba,9015,Carlos Mendieta,National Union,1934-01-18,1935-12-11,military,head of state appointed by the military
+Cuba,9016,José Agripino Barnet,National Union,1935-12-11,1936-05-20,military,head of state appointed by the military
+Cuba,9022,Fulgencio Batista,Progressive Action Party,1952-03-10,1954-08-14,military,military index up to 0.75
+Cuba,9023,Andrés Domingo del Castillo,Progressive Action Party,1954-08-14,1955-02-24,military,military index up to 0.75
+Haiti,15000,French Saint-Domingue,French Empire,1625-01-01,1791-01-01,frenchColony,French Colony of Sainte Domingue
+Haiti,15001,Toussaint Louverture,Independent / Military,1791-01-01,1802-05-06,frenchColony,French Colony of Sainte Domingue
+Haiti,15002,Vacant Presidency,French Invasion - Total War,1802-05-06,1804-01-01,frenchColony,French Colony of Sainte Domingue
+Haiti,15003,Jean-Jacques Dessalines,Independent,1804-01-01,1804-09-22,military,military index up to 1.00 (leader not listed by V-Dem)
+Haiti,15004,Jacques I,First Empire of Haiti,1804-09-22,1806-10-17,monarchy,title: Emperor or regent
+Haiti,15007,Jean-Pierre Boyer,Independent,1820-10-18,1843-02-13,military,military index up to 1.00
+Haiti,15009,Charles Rivière-Hérard,Independent,1843-04-04,1844-05-03,military,military index up to 1.00
+Haiti,15010,Philippe Guerrier,Independent,1844-05-03,1845-04-16,military,military index up to 1.00
+Haiti,15012,Jean-Baptiste Riché,Independent,1846-03-24,1847-03-02,military,military index up to 1.00
+Haiti,15014,Faustin I,Second Empire of Haiti,1849-08-26,1859-01-22,monarchy,title: Emperor or regent
+Haiti,15015,Fabre Geffrard,Independent,1859-01-22,1867-03-20,military,military index up to 1.00
+Haiti,15017,Sylvain Salnave,Independent,1867-05-04,1869-12-27,military,military index up to 1.00
+Haiti,15030,Pierre Nord Alexis,Military,1902-12-21,1908-12-06,military,military index up to 0.90
+Haiti,15031,François C. Antoine Simon,Liberal Party,1908-12-06,1911-08-15,military,military index up to 0.90
+Haiti,15032,Cincinnatus Leconte,National Party,1911-08-15,1912-08-08,military,military index up to 0.90
+Haiti,15038,Philippe Sudré Dartiguenave,Independent,1915-08-12,1922-05-15,usOccupation,US Occupation of Haiti
+Haiti,15039,Louis Borno,Independent,1922-05-15,1930-05-15,usOccupation,US Occupation of Haiti
+Haiti,15040,Louis Eugène Roy,Independent,1930-05-15,1930-11-18,usOccupation,US Occupation of Haiti
+Haiti,15043,Franck Lavaud,Military,1946-01-11,1946-08-16,military,Military junta led by Lavaud
+Haiti,15044,Dumarsais Estimé,Independent,1946-08-16,1950-05-10,military,Military junta led by Lavaud
+Haiti,15054,Henri Namphy,Armed Forces of Haiti,1986-02-07,1988-02-07,military,Interim Military Administration 86-88
+Haiti,15055,Leslie Manigat,Rally of Progressive National Democrats,1988-02-07,1988-06-20,military,Interim Military Administration 86-88
+Haiti,15057,Prosper Avril,Armed Forces of Haiti,1988-09-17,1990-03-10,military,military index up to 0.75
+Haiti,15058,Hérard Abraham,Armed Forces of Haiti,1990-03-10,1990-03-13,military,military index up to 0.75 (leader not listed by V-Dem)
+Haiti,15059,Ertha Pascal-Trouillot,Independent,1990-03-13,1991-02-07,military,head of state appointed by the military
+Haiti,15063,Council of Ministers & Prime Minister Marc Bazin,Movement for the Instauration of Democracy in Haiti,1992-06-19,1993-06-15,military,head of state appointed by the military
+Dominican Republic,10000,Captaincy General of Santo Domingo,Kingdom of Spain,1535-01-01,1795-07-22,spanishColony,
+Dominican Republic,10001,French Santo Domingo,French Empire,1795-07-22,1809-07-09,frenchColony,French Colony of Santo Domingo
+Dominican Republic,10002,España Boba,Kingdom of Spain,1809-07-09,1821-12-01,spanishColony,Spanish Colony of Santo Domingo
+Dominican Republic,10004,Haitian Occupation of Santo Domingo,Republic of Haiti,1822-02-09,1844-02-27,haitianRule,Commanders of Haitian Forces
+Dominican Republic,10019,Pedro Santana,Independent,1861-03-18,1862-07-20,spanishColony,Spanish Colony of Santo Domingo
+Dominican Republic,10020,Felipe Ribero y Lemoine,Independent,1862-07-20,1863-09-14,spanishColony,Spanish Colony of Santo Domingo
+Dominican Republic,10043,Buenaventura Báez,Red Party,1876-12-27,1878-03-01,military,military index up to 1.00
+Dominican Republic,10064,Horacio Vásquez,Red Party,1902-05-02,1903-04-23,military,military index up to 0.75
+Dominican Republic,10075,United States Occupation of the Dominican Republic,Independent,1916-05-04,1924-07-24,usOccupation,US occupation of the Dominican Republic
+Dominican Republic,10079,Civic-Military Council,Independent,1962-01-01,1962-01-18,military,military index up to 0.70 (leader not listed by V-Dem)
+Dominican Republic,10080,Rafael Bonnelly,Dominican Revolutionary Party,1962-01-18,1963-02-27,military,head of state appointed by the military
+Dominican Republic,10083,Triumvirate,Independent,1963-09-26,1965-04-25,military,Military government under de los Santos
+Dominican Republic,10084,José Rafael Molina Ureña,Independent,1965-04-25,1965-05-07,usOccupation,US (and OAS) occupation/intervention
+Dominican Republic,10085,Antonio Imbert,Independent,1965-05-07,1965-09-03,usOccupation,US (and OAS) occupation/intervention
+Dominican Republic,10086,Héctor Rafael García-Godoy Cáceres,Independent,1965-09-03,1966-07-01,usOccupation,US (and OAS) occupation/intervention
+Puerto Rico,26047,Captain General of Puerto Rico,Kingdom of Spain,1580-01-01,1898-10-18,spanishColony,

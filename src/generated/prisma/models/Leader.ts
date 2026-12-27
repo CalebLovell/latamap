@@ -44,6 +44,9 @@ export type LeaderMinAggregateOutputType = {
   name: string | null
   party: string | null
   leaning: number | null
+  leaningSource: string | null
+  leaningSourceUrl: string | null
+  rulerType: string | null
   tookOffice: Date | null
   leftOffice: Date | null
   createdAt: Date | null
@@ -55,6 +58,9 @@ export type LeaderMaxAggregateOutputType = {
   name: string | null
   party: string | null
   leaning: number | null
+  leaningSource: string | null
+  leaningSourceUrl: string | null
+  rulerType: string | null
   tookOffice: Date | null
   leftOffice: Date | null
   createdAt: Date | null
@@ -66,6 +72,9 @@ export type LeaderCountAggregateOutputType = {
   name: number
   party: number
   leaning: number
+  leaningSource: number
+  leaningSourceUrl: number
+  rulerType: number
   tookOffice: number
   leftOffice: number
   createdAt: number
@@ -91,6 +100,9 @@ export type LeaderMinAggregateInputType = {
   name?: true
   party?: true
   leaning?: true
+  leaningSource?: true
+  leaningSourceUrl?: true
+  rulerType?: true
   tookOffice?: true
   leftOffice?: true
   createdAt?: true
@@ -102,6 +114,9 @@ export type LeaderMaxAggregateInputType = {
   name?: true
   party?: true
   leaning?: true
+  leaningSource?: true
+  leaningSourceUrl?: true
+  rulerType?: true
   tookOffice?: true
   leftOffice?: true
   createdAt?: true
@@ -113,6 +128,9 @@ export type LeaderCountAggregateInputType = {
   name?: true
   party?: true
   leaning?: true
+  leaningSource?: true
+  leaningSourceUrl?: true
+  rulerType?: true
   tookOffice?: true
   leftOffice?: true
   createdAt?: true
@@ -211,6 +229,9 @@ export type LeaderGroupByOutputType = {
   name: string
   party: string
   leaning: number
+  leaningSource: string
+  leaningSourceUrl: string | null
+  rulerType: string | null
   tookOffice: Date
   leftOffice: Date | null
   createdAt: Date
@@ -245,6 +266,9 @@ export type LeaderWhereInput = {
   name?: Prisma.StringFilter<"Leader"> | string
   party?: Prisma.StringFilter<"Leader"> | string
   leaning?: Prisma.IntFilter<"Leader"> | number
+  leaningSource?: Prisma.StringFilter<"Leader"> | string
+  leaningSourceUrl?: Prisma.StringNullableFilter<"Leader"> | string | null
+  rulerType?: Prisma.StringNullableFilter<"Leader"> | string | null
   tookOffice?: Prisma.DateTimeFilter<"Leader"> | Date | string
   leftOffice?: Prisma.DateTimeNullableFilter<"Leader"> | Date | string | null
   createdAt?: Prisma.DateTimeFilter<"Leader"> | Date | string
@@ -257,6 +281,9 @@ export type LeaderOrderByWithRelationInput = {
   name?: Prisma.SortOrder
   party?: Prisma.SortOrder
   leaning?: Prisma.SortOrder
+  leaningSource?: Prisma.SortOrder
+  leaningSourceUrl?: Prisma.SortOrderInput | Prisma.SortOrder
+  rulerType?: Prisma.SortOrderInput | Prisma.SortOrder
   tookOffice?: Prisma.SortOrder
   leftOffice?: Prisma.SortOrderInput | Prisma.SortOrder
   createdAt?: Prisma.SortOrder
@@ -272,6 +299,9 @@ export type LeaderWhereUniqueInput = Prisma.AtLeast<{
   name?: Prisma.StringFilter<"Leader"> | string
   party?: Prisma.StringFilter<"Leader"> | string
   leaning?: Prisma.IntFilter<"Leader"> | number
+  leaningSource?: Prisma.StringFilter<"Leader"> | string
+  leaningSourceUrl?: Prisma.StringNullableFilter<"Leader"> | string | null
+  rulerType?: Prisma.StringNullableFilter<"Leader"> | string | null
   tookOffice?: Prisma.DateTimeFilter<"Leader"> | Date | string
   leftOffice?: Prisma.DateTimeNullableFilter<"Leader"> | Date | string | null
   createdAt?: Prisma.DateTimeFilter<"Leader"> | Date | string
@@ -284,6 +314,9 @@ export type LeaderOrderByWithAggregationInput = {
   name?: Prisma.SortOrder
   party?: Prisma.SortOrder
   leaning?: Prisma.SortOrder
+  leaningSource?: Prisma.SortOrder
+  leaningSourceUrl?: Prisma.SortOrderInput | Prisma.SortOrder
+  rulerType?: Prisma.SortOrderInput | Prisma.SortOrder
   tookOffice?: Prisma.SortOrder
   leftOffice?: Prisma.SortOrderInput | Prisma.SortOrder
   createdAt?: Prisma.SortOrder
@@ -303,6 +336,9 @@ export type LeaderScalarWhereWithAggregatesInput = {
   name?: Prisma.StringWithAggregatesFilter<"Leader"> | string
   party?: Prisma.StringWithAggregatesFilter<"Leader"> | string
   leaning?: Prisma.IntWithAggregatesFilter<"Leader"> | number
+  leaningSource?: Prisma.StringWithAggregatesFilter<"Leader"> | string
+  leaningSourceUrl?: Prisma.StringNullableWithAggregatesFilter<"Leader"> | string | null
+  rulerType?: Prisma.StringNullableWithAggregatesFilter<"Leader"> | string | null
   tookOffice?: Prisma.DateTimeWithAggregatesFilter<"Leader"> | Date | string
   leftOffice?: Prisma.DateTimeNullableWithAggregatesFilter<"Leader"> | Date | string | null
   createdAt?: Prisma.DateTimeWithAggregatesFilter<"Leader"> | Date | string
@@ -312,6 +348,9 @@ export type LeaderCreateInput = {
   name: string
   party: string
   leaning: number
+  leaningSource?: string
+  leaningSourceUrl?: string | null
+  rulerType?: string | null
   tookOffice: Date | string
   leftOffice?: Date | string | null
   createdAt?: Date | string
@@ -324,6 +363,9 @@ export type LeaderUncheckedCreateInput = {
   name: string
   party: string
   leaning: number
+  leaningSource?: string
+  leaningSourceUrl?: string | null
+  rulerType?: string | null
   tookOffice: Date | string
   leftOffice?: Date | string | null
   createdAt?: Date | string
@@ -333,6 +375,9 @@ export type LeaderUpdateInput = {
   name?: Prisma.StringFieldUpdateOperationsInput | string
   party?: Prisma.StringFieldUpdateOperationsInput | string
   leaning?: Prisma.IntFieldUpdateOperationsInput | number
+  leaningSource?: Prisma.StringFieldUpdateOperationsInput | string
+  leaningSourceUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rulerType?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   tookOffice?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   leftOffice?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -345,6 +390,9 @@ export type LeaderUncheckedUpdateInput = {
   name?: Prisma.StringFieldUpdateOperationsInput | string
   party?: Prisma.StringFieldUpdateOperationsInput | string
   leaning?: Prisma.IntFieldUpdateOperationsInput | number
+  leaningSource?: Prisma.StringFieldUpdateOperationsInput | string
+  leaningSourceUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rulerType?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   tookOffice?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   leftOffice?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -356,6 +404,9 @@ export type LeaderCreateManyInput = {
   name: string
   party: string
   leaning: number
+  leaningSource?: string
+  leaningSourceUrl?: string | null
+  rulerType?: string | null
   tookOffice: Date | string
   leftOffice?: Date | string | null
   createdAt?: Date | string
@@ -365,6 +416,9 @@ export type LeaderUpdateManyMutationInput = {
   name?: Prisma.StringFieldUpdateOperationsInput | string
   party?: Prisma.StringFieldUpdateOperationsInput | string
   leaning?: Prisma.IntFieldUpdateOperationsInput | number
+  leaningSource?: Prisma.StringFieldUpdateOperationsInput | string
+  leaningSourceUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rulerType?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   tookOffice?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   leftOffice?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -376,6 +430,9 @@ export type LeaderUncheckedUpdateManyInput = {
   name?: Prisma.StringFieldUpdateOperationsInput | string
   party?: Prisma.StringFieldUpdateOperationsInput | string
   leaning?: Prisma.IntFieldUpdateOperationsInput | number
+  leaningSource?: Prisma.StringFieldUpdateOperationsInput | string
+  leaningSourceUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rulerType?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   tookOffice?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   leftOffice?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -397,6 +454,9 @@ export type LeaderCountOrderByAggregateInput = {
   name?: Prisma.SortOrder
   party?: Prisma.SortOrder
   leaning?: Prisma.SortOrder
+  leaningSource?: Prisma.SortOrder
+  leaningSourceUrl?: Prisma.SortOrder
+  rulerType?: Prisma.SortOrder
   tookOffice?: Prisma.SortOrder
   leftOffice?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
@@ -414,6 +474,9 @@ export type LeaderMaxOrderByAggregateInput = {
   name?: Prisma.SortOrder
   party?: Prisma.SortOrder
   leaning?: Prisma.SortOrder
+  leaningSource?: Prisma.SortOrder
+  leaningSourceUrl?: Prisma.SortOrder
+  rulerType?: Prisma.SortOrder
   tookOffice?: Prisma.SortOrder
   leftOffice?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
@@ -425,6 +488,9 @@ export type LeaderMinOrderByAggregateInput = {
   name?: Prisma.SortOrder
   party?: Prisma.SortOrder
   leaning?: Prisma.SortOrder
+  leaningSource?: Prisma.SortOrder
+  leaningSourceUrl?: Prisma.SortOrder
+  rulerType?: Prisma.SortOrder
   tookOffice?: Prisma.SortOrder
   leftOffice?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
@@ -486,6 +552,9 @@ export type LeaderCreateWithoutCountryInput = {
   name: string
   party: string
   leaning: number
+  leaningSource?: string
+  leaningSourceUrl?: string | null
+  rulerType?: string | null
   tookOffice: Date | string
   leftOffice?: Date | string | null
   createdAt?: Date | string
@@ -496,6 +565,9 @@ export type LeaderUncheckedCreateWithoutCountryInput = {
   name: string
   party: string
   leaning: number
+  leaningSource?: string
+  leaningSourceUrl?: string | null
+  rulerType?: string | null
   tookOffice: Date | string
   leftOffice?: Date | string | null
   createdAt?: Date | string
@@ -536,6 +608,9 @@ export type LeaderScalarWhereInput = {
   name?: Prisma.StringFilter<"Leader"> | string
   party?: Prisma.StringFilter<"Leader"> | string
   leaning?: Prisma.IntFilter<"Leader"> | number
+  leaningSource?: Prisma.StringFilter<"Leader"> | string
+  leaningSourceUrl?: Prisma.StringNullableFilter<"Leader"> | string | null
+  rulerType?: Prisma.StringNullableFilter<"Leader"> | string | null
   tookOffice?: Prisma.DateTimeFilter<"Leader"> | Date | string
   leftOffice?: Prisma.DateTimeNullableFilter<"Leader"> | Date | string | null
   createdAt?: Prisma.DateTimeFilter<"Leader"> | Date | string
@@ -546,6 +621,9 @@ export type LeaderCreateManyCountryInput = {
   name: string
   party: string
   leaning: number
+  leaningSource?: string
+  leaningSourceUrl?: string | null
+  rulerType?: string | null
   tookOffice: Date | string
   leftOffice?: Date | string | null
   createdAt?: Date | string
@@ -555,6 +633,9 @@ export type LeaderUpdateWithoutCountryInput = {
   name?: Prisma.StringFieldUpdateOperationsInput | string
   party?: Prisma.StringFieldUpdateOperationsInput | string
   leaning?: Prisma.IntFieldUpdateOperationsInput | number
+  leaningSource?: Prisma.StringFieldUpdateOperationsInput | string
+  leaningSourceUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rulerType?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   tookOffice?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   leftOffice?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -565,6 +646,9 @@ export type LeaderUncheckedUpdateWithoutCountryInput = {
   name?: Prisma.StringFieldUpdateOperationsInput | string
   party?: Prisma.StringFieldUpdateOperationsInput | string
   leaning?: Prisma.IntFieldUpdateOperationsInput | number
+  leaningSource?: Prisma.StringFieldUpdateOperationsInput | string
+  leaningSourceUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rulerType?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   tookOffice?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   leftOffice?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -575,6 +659,9 @@ export type LeaderUncheckedUpdateManyWithoutCountryInput = {
   name?: Prisma.StringFieldUpdateOperationsInput | string
   party?: Prisma.StringFieldUpdateOperationsInput | string
   leaning?: Prisma.IntFieldUpdateOperationsInput | number
+  leaningSource?: Prisma.StringFieldUpdateOperationsInput | string
+  leaningSourceUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rulerType?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   tookOffice?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   leftOffice?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -588,6 +675,9 @@ export type LeaderSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs =
   name?: boolean
   party?: boolean
   leaning?: boolean
+  leaningSource?: boolean
+  leaningSourceUrl?: boolean
+  rulerType?: boolean
   tookOffice?: boolean
   leftOffice?: boolean
   createdAt?: boolean
@@ -600,6 +690,9 @@ export type LeaderSelectCreateManyAndReturn<ExtArgs extends runtime.Types.Extens
   name?: boolean
   party?: boolean
   leaning?: boolean
+  leaningSource?: boolean
+  leaningSourceUrl?: boolean
+  rulerType?: boolean
   tookOffice?: boolean
   leftOffice?: boolean
   createdAt?: boolean
@@ -612,6 +705,9 @@ export type LeaderSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Extens
   name?: boolean
   party?: boolean
   leaning?: boolean
+  leaningSource?: boolean
+  leaningSourceUrl?: boolean
+  rulerType?: boolean
   tookOffice?: boolean
   leftOffice?: boolean
   createdAt?: boolean
@@ -624,12 +720,15 @@ export type LeaderSelectScalar = {
   name?: boolean
   party?: boolean
   leaning?: boolean
+  leaningSource?: boolean
+  leaningSourceUrl?: boolean
+  rulerType?: boolean
   tookOffice?: boolean
   leftOffice?: boolean
   createdAt?: boolean
 }
 
-export type LeaderOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "countryId" | "name" | "party" | "leaning" | "tookOffice" | "leftOffice" | "createdAt", ExtArgs["result"]["leader"]>
+export type LeaderOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "countryId" | "name" | "party" | "leaning" | "leaningSource" | "leaningSourceUrl" | "rulerType" | "tookOffice" | "leftOffice" | "createdAt", ExtArgs["result"]["leader"]>
 export type LeaderInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   Country?: boolean | Prisma.CountryDefaultArgs<ExtArgs>
 }
@@ -651,6 +750,15 @@ export type $LeaderPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs
     name: string
     party: string
     leaning: number
+    /**
+     * Who coded `leaning`: a key of `sources` in src/data/types.ts (herre, latamap, ...)
+     */
+    leaningSource: string
+    leaningSourceUrl: string | null
+    /**
+     * Form of government during this term, from V-Dem: a key of `rulerTypes` in src/data/types.ts. null = none recorded
+     */
+    rulerType: string | null
     tookOffice: Date
     leftOffice: Date | null
     createdAt: Date
@@ -1083,6 +1191,9 @@ export interface LeaderFieldRefs {
   readonly name: Prisma.FieldRef<"Leader", 'String'>
   readonly party: Prisma.FieldRef<"Leader", 'String'>
   readonly leaning: Prisma.FieldRef<"Leader", 'Int'>
+  readonly leaningSource: Prisma.FieldRef<"Leader", 'String'>
+  readonly leaningSourceUrl: Prisma.FieldRef<"Leader", 'String'>
+  readonly rulerType: Prisma.FieldRef<"Leader", 'String'>
   readonly tookOffice: Prisma.FieldRef<"Leader", 'DateTime'>
   readonly leftOffice: Prisma.FieldRef<"Leader", 'DateTime'>
   readonly createdAt: Prisma.FieldRef<"Leader", 'DateTime'>

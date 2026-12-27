@@ -102,7 +102,7 @@ export const FeedbackModal = () => {
 									rows={5}
 									required
 									disabled={mutation.isPending}
-									className="w-full resize-none rounded border border-gray-300 bg-white p-3 text-sm placeholder:text-gray-400 focus:border-blue-700 focus:ring-1 focus:ring-blue-700 focus:outline-none disabled:opacity-50"
+									className="w-full resize-none rounded border border-gray-300 bg-white p-3 text-sm placeholder:text-gray-400 focus:border-blue-900 focus:ring-1 focus:ring-blue-900 focus:outline-none disabled:opacity-50"
 								/>
 								<input
 									type="email"
@@ -110,21 +110,21 @@ export const FeedbackModal = () => {
 									onChange={(e) => setEmail(e.target.value)}
 									placeholder="Your email (optional)"
 									disabled={mutation.isPending}
-									className="mt-3 w-full rounded border border-gray-300 bg-white p-3 text-sm placeholder:text-gray-400 focus:border-blue-700 focus:ring-1 focus:ring-blue-700 focus:outline-none disabled:opacity-50"
+									className="mt-3 w-full rounded border border-gray-300 bg-white p-3 text-sm placeholder:text-gray-400 focus:border-blue-900 focus:ring-1 focus:ring-blue-900 focus:outline-none disabled:opacity-50"
 								/>
 							</div>
 							<div className="flex shrink-0 flex-wrap items-center justify-end gap-2 rounded-b border-t border-gray-300 p-4">
 								<button
 									type="button"
 									onClick={handleClose}
-									className="flex items-center rounded bg-gray-800 px-6 py-2.5 text-xs leading-tight font-medium text-white uppercase transition duration-150 ease-in-out hover:scale-105 hover:bg-gray-900 focus:border-gray-800 focus:ring-2 focus:ring-gray-800 focus:ring-offset-2 focus:outline-none active:bg-gray-800"
+									className="flex items-center rounded bg-white px-6 py-2.5 text-xs leading-tight font-medium text-blue-900 uppercase ring-1 ring-gray-300 transition duration-150 ease-in-out ring-inset hover:scale-105 hover:bg-gray-50 focus:ring-2 focus:ring-blue-900 focus:outline-none active:bg-gray-200"
 								>
 									Close
 								</button>
 								<button
 									type="submit"
 									disabled={mutation.isPending}
-									className="flex items-center rounded bg-blue-800 px-6 py-2.5 text-xs leading-tight font-medium text-white uppercase transition duration-150 ease-in-out hover:scale-105 hover:bg-blue-700 focus:border-blue-800 focus:ring-2 focus:ring-blue-800 focus:ring-offset-2 focus:outline-none active:bg-blue-600"
+									className="flex items-center rounded bg-blue-900 px-6 py-2.5 text-xs leading-tight font-medium text-white uppercase transition duration-150 ease-in-out hover:scale-105 hover:bg-blue-800 focus:border-blue-900 focus:ring-2 focus:ring-blue-900 focus:ring-offset-2 focus:outline-none active:bg-blue-950"
 								>
 									{mutation.isPending ? "Submitting..." : "Submit"}
 									{mutation.isPending && <LoadingSpinner />}
