@@ -4,9 +4,10 @@ import clsx from "clsx";
 import * as React from "react";
 import { getTrackBackground, Range } from "react-range";
 import { PlaybackBar } from "~/components/PlaybackBar";
-import { formatDateParam, parseDateParam } from "~/routes/index";
+import { useI18n } from "~/i18n";
+import { formatDateParam, parseDateParam } from "~/utils/date";
 
-const route = getRouteApi("/");
+const route = getRouteApi("/{-$locale}/");
 
 export const timelineConfig = {
 	step: 1,
@@ -25,7 +26,7 @@ export const Timeline = () => {
 		(year: number) => {
 			const newDate = new Date(year, date.getMonth(), date.getDate());
 			navigate({
-				from: "/",
+				from: "/{-$locale}/",
 				search: (prev) => ({ ...prev, date: formatDateParam(newDate) }),
 			});
 		},
@@ -53,6 +54,7 @@ type Props = {
 };
 
 const Slider = ({ selectedYear, setSelectedYear }: Props) => {
+	const { m } = useI18n();
 	const [mounted, setMounted] = React.useState(false);
 	React.useEffect(() => setMounted(true), []);
 	const { step, min, max, background, accent } = timelineConfig;
@@ -86,7 +88,7 @@ const Slider = ({ selectedYear, setSelectedYear }: Props) => {
 		<>
 			<button
 				type="button"
-				title="Previous Year"
+				title={m.previousYear}
 				onClick={decrement}
 				className="flex h-8 w-8 items-center justify-center rounded-md border-2 border-gray-800 bg-white focus:ring-2 focus:ring-gray-800 focus:ring-offset-2 focus:outline-none active:scale-95"
 			>
@@ -150,7 +152,7 @@ const Slider = ({ selectedYear, setSelectedYear }: Props) => {
 			/>
 			<button
 				type="button"
-				title="Next Year"
+				title={m.nextYear}
 				onClick={increment}
 				className="flex h-8 w-8 items-center justify-center rounded-md border-2 border-gray-800 bg-white focus:ring-2 focus:ring-gray-800 focus:ring-offset-2 focus:outline-none active:scale-95"
 			>

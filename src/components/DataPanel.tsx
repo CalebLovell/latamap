@@ -7,7 +7,6 @@ import {
 	UserGroupIcon,
 } from "@heroicons/react/24/solid";
 import { getRouteApi, useNavigate } from "@tanstack/react-router";
-import { format } from "date-fns";
 import {
 	type ComponentProps,
 	type ComponentType,
@@ -19,13 +18,17 @@ import {
 	getGovernment,
 	getLeadersByDate,
 	getSource,
-	leaningLabels,
 	leanings,
 } from "~/data/types";
-import { formatDateParam, parseDateParam } from "~/routes/index";
-import { toCalendarDate, toDateKey } from "~/utils/date";
+import { useI18n } from "~/i18n";
+import {
+	formatDateParam,
+	parseDateParam,
+	toCalendarDate,
+	toDateKey,
+} from "~/utils/date";
 
-const route = getRouteApi("/");
+const route = getRouteApi("/{-$locale}/");
 
 /** Icon link to where a value comes from. Renders nothing for values without a source page. */
 const SourceLink = ({
@@ -35,17 +38,18 @@ const SourceLink = ({
 	source: string;
 	url: string | null;
 }) => {
+	const { m } = useI18n();
 	const { shortName, url: fallbackUrl } = getSource(source);
 	const href = url ?? fallbackUrl;
 	if (!href) return null;
-	const label = `Source: ${shortName}`;
+	const label = m.source(shortName);
 	return (
 		<a
 			href={href}
 			target="_blank"
 			rel="noreferrer"
 			title={label}
-			aria-label={`${label}, opens in a new tab`}
+			aria-label={`${label}, ${m.opensInNewTab}`}
 			className="relative flex h-4 flex-none items-center text-gray-600 before:absolute before:-inset-x-2 before:-inset-y-1 hover:text-blue-900 md:h-5"
 		>
 			<ArrowTopRightOnSquareIcon className="h-3.5 w-3.5" aria-hidden="true" />
@@ -81,10 +85,9 @@ const Row = ({
 	</div>
 );
 
-const formatDate = (date: Date | null | undefined) =>
-	date ? format(toCalendarDate(date), `MMM d, yyyy`) : undefined;
-
 export const DataPanel = () => {
+	const i18n = useI18n();
+	const { m } = i18n;
 	const nodeRef = useRef<HTMLDivElement>(null);
 	const {
 		panel,
@@ -112,19 +115,23 @@ export const DataPanel = () => {
 					url: leader.leaningSourceUrl,
 				};
 
-	const country = selectedCountry ? selectedCountry : `Select a Country`;
-	const name = leader?.name ? leader?.name : `-`;
-	const party = leader?.party ? leader?.party : `-`;
+	const formatDate = (day: Date | null | undefined) =>
+		day ? i18n.date(toCalendarDate(day), `short`) : undefined;
+	const country = selectedCountry
+		? i18n.data(selectedCountry)
+		: m.chooseCountry;
+	const name = leader?.name ? i18n.data(leader.name) : `-`;
+	const party = leader?.party ? i18n.data(leader.party) : `-`;
 	const leaning =
 		leader?.leaning != null
-			? leaningLabels[leader.leaning as keyof typeof leaningLabels]
+			? m.leanings[leader.leaning as keyof typeof m.leanings]
 			: `-`;
 	const endOfTerm =
-		leader?.leftOffice === null ? `Current` : formatDate(leader?.leftOffice);
+		leader?.leftOffice === null ? m.current : formatDate(leader?.leftOffice);
 
 	const clearData = () => {
 		navigate({
-			from: "/",
+			from: "/{-$locale}/",
 			search: (prev) => ({
 				...prev,
 				country: "United States of America",
@@ -158,14 +165,14 @@ export const DataPanel = () => {
 							<div className="space-y-1.5 border-y border-gray-300 p-1.5 md:p-2">
 								<Row
 									icon={UserCircleIcon}
-									label="Leader"
+									label={m.leader}
 									className="font-medium text-gray-900"
 								>
 									{name}
 								</Row>
 								<Row
 									icon={CalendarDaysIcon}
-									label="Time in Office"
+									label={m.timeInOffice}
 									className="text-gray-500 italic"
 								>
 									<time
@@ -182,22 +189,22 @@ export const DataPanel = () => {
 										<span className="whitespace-nowrap">{endOfTerm}</span>
 									</time>
 								</Row>
-								<Row icon={UserGroupIcon} label="Political Party">
+								<Row icon={UserGroupIcon} label={m.politicalParty}>
 									{party}
 								</Row>
 								<Row
 									icon={ScaleIcon}
-									label="Political Leaning"
+									label={m.politicalLeaning}
 									source={leaningSource}
 								>
 									{leaning}
 								</Row>
 								<Row
 									icon={BuildingLibraryIcon}
-									label="Regime Type"
+									label={m.regimeType}
 									source={government.source}
 								>
-									{government.label}
+									{government.type ? m.governments[government.type] : m.noData}
 								</Row>
 							</div>
 
@@ -207,7 +214,7 @@ export const DataPanel = () => {
 									onClick={clearData}
 									className="w-full rounded-md bg-white px-2.5 py-1 text-xs font-semibold text-gray-900 shadow-sm ring-1 ring-gray-300 ring-inset hover:bg-gray-50 active:scale-95"
 								>
-									Clear
+									{m.clear}
 								</button>
 							</div>
 						</>

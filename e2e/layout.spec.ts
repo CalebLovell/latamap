@@ -10,11 +10,18 @@ const overlaps = (a: Box, b: Box) =>
 	a.x < b.right && b.x < a.right && a.y < b.bottom && b.y < a.bottom;
 
 // Paraguay wraps two rows; Argentina has the longest leader name in the data.
-for (const viewport of [{ width: 360, height: 600 }, { width: 411, height: 764 }]) {
-	for (const country of ["Paraguay", "Argentina"]) {
-		test(`nothing overlaps on a ${viewport.width}px phone showing ${country}`, async ({ page }) => {
+const languages = [
+	{ path: "/", feedback: "Feedback", foreignRule: "Foreign Rule", event: "American Revolution" },
+	{ path: "/es", feedback: "Comentar", foreignRule: "Dominio extranjero", event: "Revolución estadounidense" },
+	{ path: "/pt", feedback: "Comentar", foreignRule: "Domínio estrangeiro", event: "Revolução Americana" },
+];
+const cases = [{ width: 360, height: 600 }, { width: 411, height: 764 }].flatMap((viewport) =>
+	["Paraguay", "Argentina"].flatMap((country) => languages.map((language) => ({ viewport, country, language }))),
+);
+for (const { viewport, country, language } of cases) {
+		test(`nothing overlaps on a ${viewport.width}px phone showing ${country} at ${language.path}`, async ({ page }) => {
 			await page.setViewportSize(viewport);
-			await page.goto(`/?country=${country}&date=1812-12-26`);
+			await page.goto(`${language.path}?country=${country}&date=1812-12-26`);
 			const rows = page.locator("dl dd");
 			await expect(rows).toHaveCount(5, { timeout: 15000 });
 
@@ -26,19 +33,23 @@ for (const viewport of [{ width: 360, height: 600 }, { width: 411, height: 764 }
 			});
 
 			const panel = await box(page.locator("dl"));
-			const feedback = await box(page.getByRole("button", { name: "Feedback", exact: true }));
+			const feedback = await box(page.getByRole("button", { name: language.feedback, exact: true }));
 			expect(overlaps(panel, feedback), "feedback tab covers the panel").toBe(false);
-			const key = await box(page.getByText("Foreign Rule").last());
+			const key = await box(page.getByText(language.foreignRule).last());
 			const year = await box(page.getByRole("slider").first().getByText("1812"));
 			expect(overlaps(key, year), "year covers the key").toBe(false);
 		});
-	}
 }
 
-test("the timeline fits on a phone", async ({ page }) => {
-	await page.setViewportSize({ width: 360, height: 600 });
-	await page.goto("/?timeline=true");
-	const list = page.getByRole("list").filter({ hasText: "American Revolution" });
-	await expect(list).toBeVisible({ timeout: 15000 });
-	await expect.poll(async () => (await box(list)).right).toBeLessThanOrEqual(360);
-});
+for (const { path, event } of languages) {
+	test(`the header and the timeline fit on a phone at ${path}`, async ({ page }) => {
+		await page.setViewportSize({ width: 360, height: 600 });
+		// The longest month in Spanish and Portuguese
+		await page.goto(`${path}?timeline=true&date=2000-09-27`);
+		const list = page.getByRole("list").filter({ hasText: event });
+		await expect(list).toBeVisible({ timeout: 15000 });
+		await expect.poll(async () => (await box(list)).right).toBeLessThanOrEqual(360);
+		expect((await box(page.getByRole("banner"))).height).toBe(48);
+		expect((await box(page.getByRole("heading", { level: 1 }))).height, "date is on one line").toBeLessThan(30);
+	});
+}

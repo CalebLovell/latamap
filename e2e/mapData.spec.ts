@@ -6,7 +6,7 @@ const cases = [
 	{ country: "Haiti", date: "1815-01-01", leader: "Alexandre Pétion", leaning: "Left", government: "Closed Autocracy" },
 	{ country: "Mexico", date: "1866-01-01", leader: "Maximilian I", leaning: "Center", government: "Closed Autocracy" },
 	{ country: "Venezuela", date: "1816-01-01", leader: "Captaincy General of Venezuela", leaning: "Colonial", government: "Foreign Rule" },
-	{ country: "Cuba", date: "1906-10-01", leader: "William H. Taft", leaning: "Center", government: "Foreign Rule" },
+	{ country: "Cuba", date: "1906-10-01", leader: "William Howard Taft", leaning: "Center", government: "Foreign Rule" },
 	{ country: "Brazil", date: "2000-01-01", leader: "Fernando Henrique Cardoso", leaning: "Left", government: "Democracy" },
 ];
 

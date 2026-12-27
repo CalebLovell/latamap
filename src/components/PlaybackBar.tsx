@@ -6,6 +6,7 @@ import {
 } from "@heroicons/react/24/solid";
 import * as React from "react";
 import { timelineConfig } from "~/components/Timeline";
+import { useI18n } from "~/i18n";
 
 type Props = {
 	selectedYear: number;
@@ -13,6 +14,7 @@ type Props = {
 };
 
 export const PlaybackBar = ({ selectedYear, setSelectedYear }: Props) => {
+	const { m } = useI18n();
 	const { min, max } = timelineConfig;
 
 	const [isPlaying, setIsPlaying] = React.useState(false);
@@ -59,9 +61,9 @@ export const PlaybackBar = ({ selectedYear, setSelectedYear }: Props) => {
 
 	return (
 		<div className="relative flex items-center gap-4">
-			<p className="absolute -left-19 text-sm font-bold">Speed</p>
+			<p className="absolute -left-19 text-sm font-bold">{m.speed}</p>
 			<button
-				title="Decrease Timeline Speed"
+				title={m.decreaseSpeed}
 				type="button"
 				className="flex rounded-full p-1.5 text-gray-900 duration-150 ease-in-out hover:bg-blue-100 active:scale-95"
 				onClick={decreaseSpeed}
@@ -69,7 +71,7 @@ export const PlaybackBar = ({ selectedYear, setSelectedYear }: Props) => {
 				<BackwardIcon className="h-8 w-8" />
 			</button>
 			<button
-				title={isPlaying ? `Pause Timeline` : `Autoplay Timeline`}
+				title={isPlaying ? m.pauseTimeline : m.playTimeline}
 				type="button"
 				className="rounded-full p-1.5 text-gray-900 duration-150 ease-in-out hover:bg-blue-100 active:scale-95"
 				onClick={() => setIsPlaying(!isPlaying)}
@@ -81,7 +83,7 @@ export const PlaybackBar = ({ selectedYear, setSelectedYear }: Props) => {
 				)}
 			</button>
 			<button
-				title="Increase Timeline Speed"
+				title={m.increaseSpeed}
 				type="button"
 				className="rounded-full p-1.5 text-gray-900 duration-150 ease-in-out hover:bg-blue-100 active:scale-95"
 				onClick={increaseSpeed}

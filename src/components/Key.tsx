@@ -6,11 +6,11 @@ import {
 	type GovernmentType,
 	getLeaningColors,
 	governmentTypes,
-	leaningLabels,
 	leanings,
 } from "~/data/types";
+import { useI18n } from "~/i18n";
 
-const route = getRouteApi("/");
+const route = getRouteApi("/{-$locale}/");
 
 /** The legend is the same on every date, so it lists every color and pattern the map can show. */
 export const keyLeanings = [
@@ -51,6 +51,7 @@ const ColorRow = ({ color, label }: { color: string; label: string }) => (
 );
 
 export const Key = () => {
+	const { m } = useI18n();
 	const nodeRef = useRef<HTMLDivElement>(null);
 	const { key, scheme } = route.useSearch();
 
@@ -69,24 +70,24 @@ export const Key = () => {
 				ref={nodeRef}
 				className="absolute bottom-8 left-0.5 rounded-lg p-2 md:bottom-16"
 			>
-				<KeyHeading>Leaning</KeyHeading>
+				<KeyHeading>{m.leaning}</KeyHeading>
 				{keyLeanings.map((leaning) => (
 					<ColorRow
 						key={leaning}
 						color={colors[leaning]}
-						label={leaningLabels[leaning]}
+						label={m.leanings[leaning]}
 					/>
 				))}
-				<KeyHeading>Government Type</KeyHeading>
+				<KeyHeading>{m.governmentType}</KeyHeading>
 				<svg className="absolute h-0 w-0" aria-hidden="true">
 					<RegimePatterns idSuffix="-key" />
 				</svg>
 				{keyGovernments.map((type) => {
-					const { label, pattern } = governmentTypes[type];
+					const { pattern } = governmentTypes[type];
 					return (
 						<KeyRow
-							key={label}
-							label={label}
+							key={type}
+							label={m.governments[type]}
 							swatch={
 								<svg
 									className={swatchClass}

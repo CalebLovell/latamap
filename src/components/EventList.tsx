@@ -1,11 +1,11 @@
 import { Transition, TransitionChild } from "@headlessui/react";
 import { getRouteApi, useNavigate } from "@tanstack/react-router";
 import clsx from "clsx";
-import { format } from "date-fns";
 import { events } from "~/data/events";
-import { formatDateParam, parseDateParam } from "~/routes/index";
+import { useI18n } from "~/i18n";
+import { formatDateParam, parseDateParam } from "~/utils/date";
 
-const route = getRouteApi("/");
+const route = getRouteApi("/{-$locale}/");
 
 export const EventList = () => {
 	const { timeline } = route.useSearch();
@@ -35,12 +35,10 @@ export const EventList = () => {
 };
 
 const SlideoverContent = () => {
+	const { event, date: formatDate } = useI18n();
 	const { date: dateParam } = route.useSearch();
 	const navigate = useNavigate();
 	const date = parseDateParam(dateParam);
-
-	const formatDate = (d: Date | undefined) =>
-		d ? format(new Date(d), `MMMM do, yyyy`) : undefined;
 
 	return (
 		<section className="overflow-auto pb-4">
@@ -54,7 +52,8 @@ const SlideoverContent = () => {
 					}}
 				/>
 				{events.map((x, i) => {
-					const currentDate = formatDate(x.date) === formatDate(date);
+					const currentDate = formatDateParam(x.date) === formatDateParam(date);
+					const { title, description } = event(x.title, x.description);
 					return (
 						<li
 							key={x.title}
@@ -72,7 +71,7 @@ const SlideoverContent = () => {
 								)}
 								onClick={() => {
 									navigate({
-										from: "/",
+										from: "/{-$locale}/",
 										search: (prev) => ({
 											...prev,
 											date: formatDateParam(x.date),
@@ -86,13 +85,11 @@ const SlideoverContent = () => {
 									<div className="absolute -bottom-[1.6rem] -left-[.27rem] h-2 w-2 rounded-full bg-gray-900 pt-2" />
 								)}
 								<time className="pb-1 text-xs leading-none font-semibold text-gray-500">
-									{formatDate(x.date)}
+									{formatDate(x.date, `long`)}
 								</time>
-								<h3 className="text-lg font-semibold text-gray-900">
-									{x.title}
-								</h3>
+								<h3 className="text-lg font-semibold text-gray-900">{title}</h3>
 								<p className="text-base font-normal text-gray-900">
-									{x.description}
+									{description}
 								</p>
 							</button>
 						</li>

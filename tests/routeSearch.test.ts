@@ -3,7 +3,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 vi.mock("~/env", () => ({ env: { RESEND_API_KEY: "test-key" } }));
 vi.mock("~/db", () => ({ prisma: {} }));
 
-const { Route } = await import("~/routes/index");
+const { Route } = await import("~/routes/{-$locale}/index");
 const validateSearch = Route.options.validateSearch as (
 	search: Record<string, unknown>,
 ) => Record<string, unknown>;
