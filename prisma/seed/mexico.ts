@@ -717,7 +717,7 @@ export const mexico: LeaderSeed[] = [
 		id: 18061,
 		countryId,
 		name: `Porfirio Díaz`,
-		party: `National Porfirist Party`,
+		party: `Partido Nacional Porfirista`,
 		leaning: leanings.CENTRIST,
 		leaningSource: `brambor`,
 		leaningSourceUrl: `https://heads-of-government.github.io`,
