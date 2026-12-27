@@ -42,6 +42,16 @@ for (const { viewport, country, language } of cases) {
 }
 
 for (const { path, event } of languages) {
+	test(`every menu link fits on one line at ${path}`, async ({ page }) => {
+		await page.setViewportSize({ width: 360, height: 600 });
+		await page.goto(`${path}?menu=true&date=2000-09-27`);
+		const rows = page.getByRole("dialog").locator("button.w-full, a.w-full");
+		await expect(rows).toHaveCount(8, { timeout: 15000 });
+		for (const row of await rows.all()) {
+			expect((await box(row)).height, await row.innerText()).toBeLessThan(45);
+		}
+	});
+
 	test(`the date is centered in the header at ${path}`, async ({ page }) => {
 		for (const width of [360, 390, 1000]) {
 			await page.setViewportSize({ width, height: 600 });
