@@ -1,25 +1,57 @@
-import { expect, type Page, test } from "@playwright/test";
+import { expect, test } from "@playwright/test";
 
-const open = async (page: Page, path = "/?menu=true") => {
-	await page.goto(path);
-	await page.waitForLoadState("networkidle");
-};
-
-test.describe("Menu on a computer", () => {
-	const menu = (page: Page) => page.getByRole("complementary", { name: "Menu" });
-
-	test("opens and closes from the header", async ({ page }) => {
-		await open(page, "/");
-		await expect(menu(page)).not.toBeVisible();
+test.describe("Sidebar Menu", () => {
+	test("opens from the header and lists map controls", async ({ page }) => {
+		await page.goto("/");
+		await page.waitForLoadState("networkidle");
 		await page.getByTitle("Open Menu").click();
-		await expect(menu(page)).toBeVisible();
-		await page.getByTitle("Close Menu").click();
-		await expect(menu(page)).not.toBeVisible();
+
+		const sidebar = page.getByRole("dialog");
+		await expect(
+			sidebar.getByRole("button", { name: "Select a Date" }),
+		).toBeVisible();
+		await expect(
+			sidebar.getByRole("button", { name: "Show the Left in Blue" }),
+		).toBeVisible();
+		await expect(
+			sidebar.getByRole("button", { name: "Hide Legend" }),
+		).toBeVisible();
+		await expect(
+			sidebar.getByRole("button", { name: "Hide Data Panel" }),
+		).toBeVisible();
+	});
+
+	test("closes via the Close button", async ({ page }) => {
+		await page.goto("/?menu=true");
+		await page.waitForLoadState("networkidle");
+		const sidebar = page.getByRole("dialog");
+		await expect(sidebar).toBeVisible();
+		await sidebar.getByRole("button", { name: "Close" }).click();
+		await expect(sidebar).not.toBeVisible();
+	});
+
+	test("Select a Date opens the date modal and closes the menu", async ({
+		page,
+	}) => {
+		await page.goto("/?menu=true");
+		await page.waitForLoadState("networkidle");
+		const sidebar = page
+			.getByRole("dialog")
+			.filter({ has: page.getByRole("button", { name: "Select a Date" }) });
+		await sidebar.getByRole("button", { name: "Select a Date" }).click();
+
+		const dateDialog = page
+			.getByRole("dialog")
+			.filter({ has: page.getByRole("button", { name: "Select a Year" }) });
+		await expect(dateDialog).toBeVisible();
+		await expect(sidebar).not.toBeVisible();
 	});
 
 	test("stays open while its buttons say what they will do next", async ({ page }) => {
-		await open(page);
-		const press = (name: string) => menu(page).getByRole("button", { name, exact: true }).click();
+		await page.goto("/?menu=true");
+		await page.waitForLoadState("networkidle");
+		const sidebar = page.getByRole("dialog");
+		const press = (name: string) => sidebar.getByRole("button", { name, exact: true }).click();
 
 		await press("Hide Legend");
 		await expect(page.getByText("Closed Autocracy")).not.toBeVisible();
@@ -36,52 +68,6 @@ test.describe("Menu on a computer", () => {
 		await press("Show the Left in Red");
 		await expect(page).not.toHaveURL(/scheme=inverted/);
 
-		await expect(menu(page)).toBeVisible();
-	});
-
-	test("is still there after picking a date", async ({ page }) => {
-		await open(page);
-		await menu(page).getByRole("button", { name: "Select a Date" }).click();
-		const dialog = page.getByRole("dialog");
-		await expect(dialog).toBeVisible();
-		await page.keyboard.press("Escape");
-		await expect(dialog).not.toBeVisible();
-		await expect(menu(page)).toBeVisible();
-	});
-
-	for (const width of [768, 1024, 1280, 1920]) {
-		test(`doesn't cover the map or the timeline at ${width}px`, async ({ page }) => {
-			await page.setViewportSize({ width, height: 800 });
-			await open(page, "/?menu=true&timeline=true");
-			const right = async () => {
-				const box = await menu(page).boundingBox();
-				return box ? box.x + box.width : 0;
-			};
-			const left = async (selector: string) => (await page.locator(selector).first().boundingBox())?.x ?? 0;
-			expect(await right()).toBe(320);
-			expect(await left("main")).toBeGreaterThanOrEqual(320);
-			expect(await left("section:has(ol)")).toBeGreaterThanOrEqual(320);
-		});
-	}
-});
-
-test.describe("Menu on a phone", () => {
-	test.use({ viewport: { width: 390, height: 764 } });
-
-	test("covers the page and closes with its own button", async ({ page }) => {
-		await open(page, "/");
-		await page.getByTitle("Open Menu").click();
-		const menu = page.getByRole("dialog");
-		await expect(menu.getByRole("button", { name: "Hide Legend" })).toBeVisible();
-		await menu.getByRole("button", { name: "Close" }).click();
-		await expect(menu).not.toBeVisible();
-	});
-
-	test("makes way for the date picker", async ({ page }) => {
-		await open(page);
-		const menu = page.getByRole("dialog").filter({ hasText: "Map Controls" });
-		await menu.getByRole("button", { name: "Select a Date" }).click();
-		await expect(page.getByRole("button", { name: "Select a Year" })).toBeVisible();
-		await expect(menu).not.toBeVisible();
+		await expect(sidebar).toBeVisible();
 	});
 });

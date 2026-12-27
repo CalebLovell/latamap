@@ -5,7 +5,6 @@ import {
 	stripSearchParams,
 } from "@tanstack/react-router";
 import { SpeedInsights } from "@vercel/speed-insights/react";
-import clsx from "clsx";
 import { DataPanel } from "~/components/DataPanel";
 import { DateModal } from "~/components/DateModal";
 import { DisclaimerModal } from "~/components/DisclaimerModal";
@@ -133,22 +132,13 @@ export const Route = createFileRoute("/{-$locale}/")({
 
 function App() {
 	const { lastUpdated, mostRecentLeader } = Route.useLoaderData();
-	const { menu } = Route.useSearch();
 	const locale = getLocale(Route.useParams().locale);
 
 	return (
 		<LocaleProvider value={locale}>
 			<div className="flex h-dvh flex-col items-center bg-radial-[at_bottom_right] from-red-100 via-orange-100 to-blue-100">
 				<Header />
-				<main
-					className={clsx(
-						// Centered, but never under the open menu.
-						menu
-							? `md:ml-[max(20rem,calc((100vw-48rem)/2))] md:w-[calc(100vw-20rem)]`
-							: `md:ml-[max(0rem,calc((100vw-48rem)/2))] md:w-full`,
-						`flex min-h-0 w-full max-w-3xl flex-1 flex-col items-center duration-500 ease-in-out md:self-start md:transition-[margin,width]`,
-					)}
-				>
+				<main className="flex min-h-0 w-full max-w-3xl flex-1 flex-col items-center">
 					<div className="h-content relative w-full">
 						<Latamap />
 						<DataPanel />

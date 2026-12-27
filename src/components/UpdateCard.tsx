@@ -1,6 +1,5 @@
 import { XMarkIcon } from "@heroicons/react/24/solid";
 import { getRouteApi, useNavigate } from "@tanstack/react-router";
-import clsx from "clsx";
 import * as React from "react";
 import { useI18n } from "~/i18n";
 
@@ -26,7 +25,7 @@ const rememberClosed = () => {
 
 export const UpdateCard = () => {
 	const { m } = useI18n();
-	const { menu, timeline } = route.useSearch();
+	const { timeline } = route.useSearch();
 	const navigate = useNavigate();
 	// Closed until mounted: the server can't know whether this visitor closed it.
 	const [open, setOpen] = React.useState(false);
@@ -37,11 +36,7 @@ export const UpdateCard = () => {
 	return (
 		<section
 			aria-labelledby="update-card-title"
-			className={clsx(
-				// In the corner once it fits beside the map, which the open menu can push over.
-				menu ? `min-[87.5rem]:bottom-4` : `xl:bottom-4`,
-				`fixed inset-x-2 bottom-32 z-20 rounded-lg border border-gray-300 bg-white p-3 text-sm text-gray-900 shadow-lg sm:right-4 sm:left-auto sm:w-72`,
-			)}
+			className="fixed inset-x-2 bottom-32 z-20 rounded-lg border border-gray-300 bg-white p-3 text-sm text-gray-900 shadow-lg sm:right-4 sm:left-auto sm:w-72 xl:bottom-4"
 		>
 			<div className="flex items-start justify-between gap-2">
 				<h2 id="update-card-title" className="font-semibold">

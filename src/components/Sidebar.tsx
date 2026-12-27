@@ -19,7 +19,6 @@ import {
 import { getRouteApi, useNavigate } from "@tanstack/react-router";
 import * as React from "react";
 import { useI18n } from "~/i18n";
-import { useIsPhone } from "~/utils/useIsPhone";
 
 const route = getRouteApi("/{-$locale}/");
 
@@ -34,13 +33,11 @@ type SidebarProps = {
 	} | null;
 };
 
-const MenuContent = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
+export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 	const i18n = useI18n();
 	const { m } = i18n;
-	const { key, panel, scheme } = route.useSearch();
+	const { key, menu, panel, scheme } = route.useSearch();
 	const navigate = useNavigate();
-	// On a phone the menu covers the page, so it makes way for what it opens.
-	const isPhone = useIsPhone();
 
 	const sections = [
 		{
@@ -55,7 +52,7 @@ const MenuContent = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 							search: (prev) => ({
 								...prev,
 								dateModal: true,
-								menu: !isPhone,
+								menu: false,
 							}),
 						});
 					},
@@ -114,160 +111,7 @@ const MenuContent = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 	];
 
 	return (
-		<div className="flex min-h-full flex-col justify-between p-2">
-			<div>
-				<div className="mb-2 text-xs leading-6 font-semibold text-gray-900">
-					{m.mapInformation}
-				</div>
-				<div className="flex flex-col space-y-2 text-sm text-gray-900">
-					{m.mapInformationText.map((text) => (
-						<p key={text}>{text}</p>
-					))}
-				</div>
-				{sections.map(({ title, options }) => (
-					<React.Fragment key={title}>
-						<div className="my-2 text-xs leading-6 font-semibold text-gray-900">
-							{title}
-						</div>
-						<div className="space-y-2">
-							{options.map((x) => (
-								<button
-									type="button"
-									key={x.id}
-									onClick={x.onClick}
-									className="flex w-full items-center justify-between rounded-md border border-gray-400 bg-gray-200 p-2 text-center text-sm font-medium text-gray-900 transition duration-150 ease-in-out hover:bg-gray-300 active:scale-95"
-								>
-									{x.title}
-									{x.icon}
-								</button>
-							))}
-							<button
-								type="button"
-								onClick={() => {
-									navigate({
-										from: "/{-$locale}/",
-										search: (prev) => ({
-											...prev,
-											feedbackModal: true,
-											menu: !isPhone,
-										}),
-									});
-								}}
-								className="flex w-full items-center justify-between rounded-md border border-gray-400 bg-gray-200 p-2 text-center text-sm font-medium text-gray-900 transition duration-150 ease-in-out hover:bg-gray-300 active:scale-95"
-							>
-								{m.sendFeedback}
-								<ChatBubbleLeftEllipsisIcon className="h-6 w-6 text-blue-900" />
-							</button>
-							<div className="my-2 text-xs leading-6 font-semibold text-gray-900">
-								{m.readMore}
-							</div>
-							<button
-								type="button"
-								key="Methodology Disclaimer"
-								onClick={() => {
-									navigate({
-										from: "/{-$locale}/",
-										search: (prev) => ({
-											...prev,
-											disclaimerModal: true,
-											menu: !isPhone,
-										}),
-									});
-								}}
-								className="plausible-event-name=Disclaimer flex w-full items-center justify-between rounded-md border border-gray-400 bg-gray-200 p-2 text-center text-sm font-medium text-gray-900 transition duration-150 ease-in-out hover:bg-gray-300 active:scale-95"
-							>
-								{m.methodologyDisclaimer}
-								<ExclamationTriangleIcon className="h-6 w-6 text-blue-900" />
-							</button>
-							<a
-								className="flex w-full items-center justify-between rounded-md border border-gray-400 bg-gray-200 p-2 text-center text-sm font-medium text-gray-900 transition duration-150 ease-in-out hover:bg-gray-300 active:scale-95"
-								href="https://www.caleblovell.com/blog/building-latamap-website"
-								target="_blank"
-								rel="noreferrer"
-							>
-								{m.buildingProcess}
-								<BookOpenIcon className="h-6 w-6 text-blue-900" />
-							</a>
-							<a
-								className="flex w-full items-center justify-between rounded-md border border-gray-400 bg-gray-200 p-2 text-center text-sm font-medium text-gray-900 transition duration-150 ease-in-out hover:bg-gray-300 active:scale-95"
-								href="https://www.caleblovell.com/blog/going-viral-on-twitter"
-								target="_blank"
-								rel="noreferrer"
-							>
-								{m.goingViral}
-								<svg
-									className="h-6 w-6 text-blue-900"
-									fill="currentColor"
-									viewBox="0 0 24 24"
-									aria-hidden="true"
-								>
-									<path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84" />
-								</svg>
-							</a>
-						</div>
-					</React.Fragment>
-				))}
-			</div>
-			<div>
-				<div className="mt-2 space-y-1 text-sm text-gray-900">
-					{latestData.map(({ Icon, text }) => (
-						<div key={text} className="flex items-start justify-center gap-2">
-							<Icon className="mt-0.5 h-4 w-4 shrink-0 text-gray-600" />
-							<p>{text}</p>
-						</div>
-					))}
-				</div>
-				<div className="flex items-center justify-center space-x-2 pt-2">
-					{socials.map((x) => (
-						<a
-							key={x.title}
-							href={x.href}
-							className="rounded p-2 text-blue-900 transition duration-150 ease-in-out hover:rotate-12 hover:bg-gray-200"
-							target="_blank"
-							rel="noreferrer"
-						>
-							<span className="sr-only">{x.title}</span>
-							{x.svg}
-						</a>
-					))}
-				</div>
-			</div>
-		</div>
-	);
-};
-
-export const Sidebar = (props: SidebarProps) => (
-	<>
-		<PhoneMenu {...props} />
-		<PageMenu {...props} />
-	</>
-);
-
-/** Part of the page, like the timeline: it stays open while you use the map. */
-const PageMenu = (props: SidebarProps) => {
-	const { m } = useI18n();
-	const { menu } = route.useSearch();
-
-	return (
 		<Transition show={menu}>
-			<aside
-				aria-label={m.menu}
-				className="h-slideover fixed bottom-0 left-0 w-80 overflow-auto transition duration-500 ease-in-out data-closed:-translate-x-full data-closed:opacity-0 max-md:hidden"
-			>
-				<MenuContent {...props} />
-			</aside>
-		</Transition>
-	);
-};
-
-const PhoneMenu = (props: SidebarProps) => {
-	const { m } = useI18n();
-	const { menu } = route.useSearch();
-	const navigate = useNavigate();
-	const isPhone = useIsPhone();
-
-	return (
-		<Transition show={menu && isPhone}>
 			<Dialog
 				as="div"
 				className="fixed inset-0 z-40 overflow-hidden"
@@ -324,8 +168,127 @@ const PhoneMenu = (props: SidebarProps) => {
 									</button>
 								</div>
 								<div className="h-0.5 w-full bg-linear-to-r from-blue-400 via-orange-400 to-red-400" />
-								<div className="min-h-0 w-full flex-1 overflow-auto bg-radial-[at_bottom_right] from-red-50 via-orange-50 to-blue-50">
-									<MenuContent {...props} />
+								<div className="flex h-full w-full flex-col justify-between overflow-auto bg-radial-[at_bottom_right] from-red-50 via-orange-50 to-blue-50 p-2">
+									<div>
+										<div className="mb-2 text-xs leading-6 font-semibold text-gray-900">
+											{m.mapInformation}
+										</div>
+										<div className="flex flex-col space-y-2 text-sm text-gray-900">
+											{m.mapInformationText.map((text) => (
+												<p key={text}>{text}</p>
+											))}
+										</div>
+										{sections.map(({ title, options }) => (
+											<React.Fragment key={title}>
+												<div className="my-2 text-xs leading-6 font-semibold text-gray-900">
+													{title}
+												</div>
+												<div className="space-y-2">
+													{options.map((x) => (
+														<button
+															type="button"
+															key={x.id}
+															onClick={x.onClick}
+															className="flex w-full items-center justify-between rounded-md border border-gray-400 bg-gray-200 p-2 text-center text-sm font-medium text-gray-900 transition duration-150 ease-in-out hover:bg-gray-300 active:scale-95"
+														>
+															{x.title}
+															{x.icon}
+														</button>
+													))}
+													<button
+														type="button"
+														onClick={() => {
+															navigate({
+																from: "/{-$locale}/",
+																search: (prev) => ({
+																	...prev,
+																	feedbackModal: true,
+																	menu: false,
+																}),
+															});
+														}}
+														className="flex w-full items-center justify-between rounded-md border border-gray-400 bg-gray-200 p-2 text-center text-sm font-medium text-gray-900 transition duration-150 ease-in-out hover:bg-gray-300 active:scale-95"
+													>
+														{m.sendFeedback}
+														<ChatBubbleLeftEllipsisIcon className="h-6 w-6 text-blue-900" />
+													</button>
+													<div className="my-2 text-xs leading-6 font-semibold text-gray-900">
+														{m.readMore}
+													</div>
+													<button
+														type="button"
+														key="Methodology Disclaimer"
+														onClick={() => {
+															navigate({
+																from: "/{-$locale}/",
+																search: (prev) => ({
+																	...prev,
+																	disclaimerModal: true,
+																	menu: false,
+																}),
+															});
+														}}
+														className="plausible-event-name=Disclaimer flex w-full items-center justify-between rounded-md border border-gray-400 bg-gray-200 p-2 text-center text-sm font-medium text-gray-900 transition duration-150 ease-in-out hover:bg-gray-300 active:scale-95"
+													>
+														{m.methodologyDisclaimer}
+														<ExclamationTriangleIcon className="h-6 w-6 text-blue-900" />
+													</button>
+													<a
+														className="flex w-full items-center justify-between rounded-md border border-gray-400 bg-gray-200 p-2 text-center text-sm font-medium text-gray-900 transition duration-150 ease-in-out hover:bg-gray-300 active:scale-95"
+														href="https://www.caleblovell.com/blog/building-latamap-website"
+														target="_blank"
+														rel="noreferrer"
+													>
+														{m.buildingProcess}
+														<BookOpenIcon className="h-6 w-6 text-blue-900" />
+													</a>
+													<a
+														className="flex w-full items-center justify-between rounded-md border border-gray-400 bg-gray-200 p-2 text-center text-sm font-medium text-gray-900 transition duration-150 ease-in-out hover:bg-gray-300 active:scale-95"
+														href="https://www.caleblovell.com/blog/going-viral-on-twitter"
+														target="_blank"
+														rel="noreferrer"
+													>
+														{m.goingViral}
+														<svg
+															className="h-6 w-6 text-blue-900"
+															fill="currentColor"
+															viewBox="0 0 24 24"
+															aria-hidden="true"
+														>
+															<path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84" />
+														</svg>
+													</a>
+												</div>
+											</React.Fragment>
+										))}
+									</div>
+									<div>
+										<div className="mt-2 space-y-1 text-sm text-gray-900">
+											{latestData.map(({ Icon, text }) => (
+												<div
+													key={text}
+													className="flex items-start justify-center gap-2"
+												>
+													<Icon className="mt-0.5 h-4 w-4 shrink-0 text-gray-600" />
+													<p>{text}</p>
+												</div>
+											))}
+										</div>
+										<div className="flex items-center justify-center space-x-2 pt-2">
+											{socials.map((x) => (
+												<a
+													key={x.title}
+													href={x.href}
+													className="rounded p-2 text-blue-900 transition duration-150 ease-in-out hover:rotate-12 hover:bg-gray-200"
+													target="_blank"
+													rel="noreferrer"
+												>
+													<span className="sr-only">{x.title}</span>
+													{x.svg}
+												</a>
+											))}
+										</div>
+									</div>
 								</div>
 							</div>
 						</DialogPanel>

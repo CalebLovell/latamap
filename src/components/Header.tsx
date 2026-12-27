@@ -3,7 +3,6 @@ import {
 	ArrowRightCircleIcon,
 	Bars3BottomLeftIcon,
 	CalendarIcon,
-	XMarkIcon,
 } from "@heroicons/react/24/solid";
 import { getRouteApi, useNavigate } from "@tanstack/react-router";
 import clsx from "clsx";
@@ -17,7 +16,7 @@ const route = getRouteApi("/{-$locale}/");
 export const Header = () => {
 	const i18n = useI18n();
 	const { m } = i18n;
-	const { menu, timeline, date: dateParam } = route.useSearch();
+	const { timeline, date: dateParam } = route.useSearch();
 	const navigate = useNavigate();
 	const date = parseDateParam(dateParam);
 
@@ -27,21 +26,17 @@ export const Header = () => {
 				<div className="grid w-full max-w-3xl grid-cols-[1fr_auto_1fr] items-center">
 					<div className="flex items-center md:gap-x-2">
 						<button
-							title={menu ? m.closeMenu : m.openMenu}
+							title={m.openMenu}
 							type="button"
 							className="flex transform rounded-md px-1.5 py-2 font-bold text-gray-900 duration-150 ease-in-out hover:bg-gray-200 active:scale-95 md:px-2"
 							onClick={() =>
 								navigate({
 									from: "/{-$locale}/",
-									search: (prev) => ({ ...prev, menu: !prev.menu }),
+									search: (prev) => ({ ...prev, menu: true }),
 								})
 							}
 						>
-							{menu ? (
-								<XMarkIcon className="h-6 w-6 text-blue-900" />
-							) : (
-								<Bars3BottomLeftIcon className="h-6 w-6 text-blue-900" />
-							)}
+							<Bars3BottomLeftIcon className="h-6 w-6 text-blue-900" />
 							<p className="ml-2 hidden font-semibold md:block">{m.menu}</p>
 						</button>
 						<LanguageSwitch />
