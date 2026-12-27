@@ -1,0 +1,21 @@
+country,id,name,party_in_seed,took_office,left_office,party_on_wikipedia,wording,new,source_url
+Argentina,1062,Arturo Franklin Rawson,Argentine Armed Forces,1943-06-04,1943-06-07,United Officers' Group,Center-right to far-right,RIGHT,https://en.wikipedia.org/wiki/United_Officers%27_Group
+Argentina,1063,Pedro Pablo Ramírez,Argentine Armed Forces,1943-06-07,1944-03-09,United Officers' Group,Center-right to far-right,RIGHT,https://en.wikipedia.org/wiki/United_Officers%27_Group
+Argentina,1085,Carlos Lacoste,Argentine Armed Forces,1981-12-11,1981-12-22,,"""A junta of right-wing military officers""",RIGHT,https://en.wikipedia.org/wiki/National_Reorganization_Process
+Bolivia,3033,Government Junta,Bolivian Civil War,1899-04-12,1899-10-25,Liberal Party,"Left-wing until 1899, then centre-left",LEFT,https://en.wikipedia.org/wiki/Liberal_Party_(Bolivia)
+Bolivia,3070,Rogelio Miranda,Armed Forces of Bolivia - Nationalist,1970-10-06,1970-10-06,,"""Described as a far-right conservative""",RIGHT,https://en.wikipedia.org/wiki/Rogelio_Miranda
+Bolivia,3076,Juan Pereda,Armed Forces of Bolivia,1978-07-22,1978-11-24,Nationalist Union of the People,Right-wing,RIGHT,https://en.wikipedia.org/wiki/Nationalist_Union_of_the_People
+Bolivia,3079,Alberto Natusch,Armed Forces of Bolivia,1979-11-01,1979-11-16,,"""A traditional right-wing coup""",RIGHT,https://en.wikipedia.org/wiki/Alberto_Natusch
+Cuba,9009,Alberto Herrera Franchi,Military,1933-08-12,1933-08-13,Liberal Party of Cuba,Centre to centre-right,RIGHT,https://en.wikipedia.org/wiki/Liberal_Party_of_Cuba
+Cuba,9014,Manuel Márquez Sterling,Independent,1934-01-18,1934-01-18,Liberal Party of Cuba,Centre to centre-right,RIGHT,https://en.wikipedia.org/wiki/Liberal_Party_of_Cuba
+Cuba,9015,Carlos Mendieta,National Union,1934-01-18,1935-12-11,Liberal Party of Cuba,Centre to centre-right,RIGHT,https://en.wikipedia.org/wiki/Liberal_Party_of_Cuba
+Cuba,9016,José Agripino Barnet,National Union,1935-12-11,1936-05-20,Liberal Party of Cuba,Centre to centre-right,RIGHT,https://en.wikipedia.org/wiki/Liberal_Party_of_Cuba
+Cuba,9017,Miguel Mariano Gómez,National Union,1936-05-20,1936-12-24,Liberal Party of Cuba,Centre to centre-right,RIGHT,https://en.wikipedia.org/wiki/Liberal_Party_of_Cuba
+Dominican Republic,10084,José Rafael Molina Ureña,Independent,1965-04-25,1965-05-07,Dominican Revolutionary Party,Centre to centre-left,LEFT,https://en.wikipedia.org/wiki/Dominican_Revolutionary_Party
+Guatemala,13040,Elfego Hernán Monzón Aguirre,Armed Forces of Guatemala,1954-06-29,1954-07-08,National Liberation Movement,Far-right,RIGHT,https://en.wikipedia.org/wiki/National_Liberation_Movement_(Guatemala)
+Haiti,15072,Council of Ministers & Prime Minister Evans Paul,Independent,2016-02-07,2016-02-14,Democratic Alliance Party,Centre-left,LEFT,https://en.wikipedia.org/wiki/Democratic_Alliance_Party_(Haiti)
+Haiti,15077,Transitional Presidential Council - Edgard Leblanc Fils,Struggling People's Organization,2024-04-24,2024-10-07,Struggling People's Organization,Centre to centre-left,LEFT,https://en.wikipedia.org/wiki/Struggling_People%27s_Organization
+Haiti,15078,Transitional Presidential Council - Leslie Voltaire,Fanmi Lavalas,2024-10-07,2025-03-07,Fanmi Lavalas,Centre to centre-left,LEFT,https://en.wikipedia.org/wiki/Fanmi_Lavalas
+Haiti,15079,Transitional Presidential Council - Fritz Jean,Inite,2025-03-07,2025-08-07,Inite,Centre-left,LEFT,https://en.wikipedia.org/wiki/Inite
+Mexico,18064,Pedro Lascuráin,Independent,1913-02-19,1913-02-19,Progressive Constitutionalist Party,"Centre to centre-right, 1912–1913",RIGHT,https://en.wikipedia.org/wiki/Progressive_Constitutionalist_Party_(Mexico)
+Venezuela,27035,Hermógenes López,Independent,1887-08-08,1888-07-02,Liberal Party,Centre to left-wing,LEFT,https://en.wikipedia.org/wiki/Great_Liberal_Party_of_Venezuela

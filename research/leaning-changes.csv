@@ -1,0 +1,694 @@
+country,id,name,party,took_office,left_office,old,new,reason,herre_names
+United States of America,26001,John Adams,Federalist Party,1797-03-04T00:00:00.000Z,1801-03-04T00:00:00.000Z,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+United States of America,26002,Thomas Jefferson,Democratic-Republican Party,1801-03-04T00:00:00.000Z,1809-03-04T00:00:00.000Z,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+United States of America,26003,James Madison,Democratic-Republican Party,1809-03-04T00:00:00.000Z,1817-03-04T00:00:00.000Z,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+United States of America,26004,James Monroe,Democratic-Republican Party,1817-03-04T00:00:00.000Z,1825-03-04T00:00:00.000Z,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+United States of America,26005,John Quincy Adams,Democratic-Republican Party,1825-03-04T00:00:00.000Z,1829-03-04T00:00:00.000Z,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+United States of America,26006,Andrew Jackson,Democratic Party,1829-03-04T00:00:00.000Z,1837-03-04T00:00:00.000Z,CENTER_LEFT,LEFT,pre-1945-collapsed,
+United States of America,26007,Martin Van Buren,Democratic Party,1837-03-04T00:00:00.000Z,1841-03-04T00:00:00.000Z,CENTER_LEFT,LEFT,pre-1945-collapsed,
+United States of America,26010,James K. Polk,Democratic Party,1845-03-04T00:00:00.000Z,1849-03-04T00:00:00.000Z,CENTER_LEFT,LEFT,pre-1945-collapsed,
+United States of America,26013,Franklin Pierce,Democratic Party,1853-03-04T00:00:00.000Z,1857-03-04T00:00:00.000Z,CENTER_LEFT,LEFT,pre-1945-collapsed,
+United States of America,26014,James Buchanan,Democratic Party,1857-03-04T00:00:00.000Z,1861-03-04T00:00:00.000Z,CENTER_LEFT,LEFT,pre-1945-collapsed,
+United States of America,26017,Ulysses S. Grant,Republican Party,1869-03-04T00:00:00.000Z,1877-03-04T00:00:00.000Z,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+United States of America,26018,Rutherford B. Hayes,Republican Party,1877-03-04T00:00:00.000Z,1881-03-04T00:00:00.000Z,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+United States of America,26019,James A. Garfield,Republican Party,1881-03-04T00:00:00.000Z,1881-09-19T00:00:00.000Z,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+United States of America,26020,Chester A. Arthur,Republican Party,1881-09-19T00:00:00.000Z,1885-03-04T00:00:00.000Z,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+United States of America,26021,Grover Cleveland,Democratic Party,1885-03-04T00:00:00.000Z,1889-03-04T00:00:00.000Z,CENTER_LEFT,LEFT,pre-1945-collapsed,
+United States of America,26022,Benjamin Harrison,Republican Party,1889-03-04T00:00:00.000Z,1893-03-04T00:00:00.000Z,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+United States of America,26023,Grover Cleveland,Democratic Party,1893-03-04T00:00:00.000Z,1897-03-04T00:00:00.000Z,CENTER_LEFT,LEFT,pre-1945-collapsed,
+United States of America,26024,William McKinley,Republican Party,1897-03-04T00:00:00.000Z,1901-09-14T00:00:00.000Z,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+United States of America,26025,Theodore Roosevelt,Republican Party,1901-09-14T00:00:00.000Z,1909-03-04T00:00:00.000Z,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+United States of America,26026,William Howard Taft,Republican Party,1909-03-04T00:00:00.000Z,1913-03-04T00:00:00.000Z,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+United States of America,26027,Woodrow Wilson,Democratic Party,1913-03-04T00:00:00.000Z,1921-03-04T00:00:00.000Z,CENTER_LEFT,LEFT,pre-1945-collapsed,
+United States of America,26028,Warren G. Harding,Republican Party,1921-03-04T00:00:00.000Z,1923-08-02T00:00:00.000Z,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+United States of America,26029,Calvin Coolidge,Republican Party,1923-08-02T00:00:00.000Z,1929-03-04T00:00:00.000Z,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+United States of America,26030,Herbert Hoover,Republican Party,1929-03-04T00:00:00.000Z,1933-03-04T00:00:00.000Z,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+United States of America,26031,Franklin D. Roosevelt,Democratic Party,1933-03-04T00:00:00.000Z,1945-04-12T00:00:00.000Z,CENTER_LEFT,LEFT,pre-1945-collapsed,
+United States of America,26032,Harry S. Truman,Democratic Party,1945-04-12T00:00:00.000Z,1953-01-20T00:00:00.000Z,CENTER_LEFT,CENTRIST,herre,Truman
+United States of America,26033,Dwight D. Eisenhower,Republican Party,1953-01-20T00:00:00.000Z,1961-01-20T00:00:00.000Z,CENTER_RIGHT,RIGHT,herre,Eisenhower
+United States of America,26034,John F. Kennedy,Democratic Party,1961-01-20T00:00:00.000Z,1963-11-22T00:00:00.000Z,CENTER_LEFT,CENTRIST,herre,Kennedy
+United States of America,26035,Lyndon B. Johnson,Democratic Party,1963-11-22T00:00:00.000Z,1969-01-20T00:00:00.000Z,CENTER_LEFT,CENTRIST,herre,Johnson
+United States of America,26036,Richard Nixon,Republican Party,1969-01-20T00:00:00.000Z,1974-08-09T00:00:00.000Z,CENTER_RIGHT,RIGHT,herre,Nixon
+United States of America,26037,Gerald Ford,Republican Party,1974-08-09T00:00:00.000Z,1977-01-20T00:00:00.000Z,CENTER_RIGHT,RIGHT,herre,Ford
+United States of America,26038,Jimmy Carter,Democratic Party,1977-01-20T00:00:00.000Z,1981-01-20T00:00:00.000Z,CENTER_LEFT,CENTRIST,herre,Carter
+United States of America,26040,George H. W. Bush,Republican Party,1989-01-20T00:00:00.000Z,1993-01-20T00:00:00.000Z,CENTER_RIGHT,RIGHT,herre,G.H.W. Bush
+United States of America,26041,Bill Clinton,Democratic Party,1993-01-20T00:00:00.000Z,2001-01-20T00:00:00.000Z,CENTER_LEFT,CENTRIST,herre,Clinton
+United States of America,26043,Barack Obama,Democratic Party,2009-01-20T00:00:00.000Z,2017-01-20T00:00:00.000Z,CENTER_LEFT,CENTRIST,herre,Obama
+United States of America,26044,Donald Trump,Republican Party,2017-01-20T00:00:00.000Z,2021-01-20T00:00:00.000Z,FAR_RIGHT,RIGHT,herre,Trump
+United States of America,26045,Joe Biden,Democratic Party,2021-01-20T00:00:00.000Z,2025-01-20T00:00:00.000Z,CENTER_LEFT,LEFT,post-2020-self-coded,
+United States of America,26046,Donald Trump,Republican Party,2025-01-20T00:00:00.000Z,,FAR_RIGHT,RIGHT,post-2020-self-coded,
+Mexico,18057,Porfirio Díaz,Liberal Party,28 November 1876,6 December 1876,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Mexico,18059,Porfirio Díaz,Liberal Party,17 February 1877,1 December 1880,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Mexico,18061,Porfirio Díaz,National Porfirist Party,1 December 1884,25 May 1911,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Mexico,18067,Venustiano Carranza,Liberal Constitutionalist Party,13 August 1914,21 May 1920,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Mexico,18068,Adolfo de la Huerta,Liberal Constitutionalist Party,21 May 1920,1 December 1920,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Mexico,18071,Emilio Portes Gil,Institutional Revolutionary Party,1 December 1928,5 February 1930,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Mexico,18072,Pascual Ortiz Rubio,Institutional Revolutionary Party,5 February 1930,4 September 1932,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Mexico,18073,Abelardo L. Rodríguez,Institutional Revolutionary Party,4 September 1932,1 December 1934,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Mexico,18075,Manuel Ávila Camacho,Institutional Revolutionary Party,1 December 1940,1 December 1946,CENTER_RIGHT,RIGHT,herre,Avila Camacho
+Mexico,18076,Miguel Alemán Valdés,Institutional Revolutionary Party,1 December 1946,1 December 1952,CENTER_RIGHT,CENTRIST,herre,Aleman Valdes
+Mexico,18077,Adolfo Ruiz Cortines,Institutional Revolutionary Party,1 December 1952,1 December 1958,CENTER_RIGHT,CENTRIST,herre,Ruiz Cortines
+Mexico,18078,Adolfo López Mateos,Institutional Revolutionary Party,1 December 1958,1 December 1964,CENTER_RIGHT,RIGHT,herre,Lopez Mateos
+Mexico,18079,Gustavo Díaz Ordaz,Institutional Revolutionary Party,1 December 1964,1 December 1970,CENTER_RIGHT,RIGHT,herre,Diaz Ordaz
+Mexico,18080,Luis Echeverría Álvarez,Institutional Revolutionary Party,1 December 1970,1 December 1976,CENTER_RIGHT,LEFT,herre,Echeverria Alvarez
+Mexico,18081,Lopez Portillo,Institutional Revolutionary Party,1 December 1976,1 December 1982,CENTER_RIGHT,LEFT,herre,Lopez Portillo
+Mexico,18082,Miguel de la Madrid,Institutional Revolutionary Party,1 December 1982,1 December 1988,CENTER_RIGHT,RIGHT,herre,de La Madrid
+Mexico,18083,Carlos Salinas de Gortari,Institutional Revolutionary Party,1 December 1988,1 December 1994,CENTER_RIGHT,RIGHT,herre,Salinas
+Mexico,18084,Ernesto Zedillo Ponce de Leon,Institutional Revolutionary Party,1 December 1994,1 December 2000,CENTER_RIGHT,RIGHT,herre,Zedillo
+Mexico,18085,Vicente Fox,National Action Party,1 December 2000,1 December 2006,CENTER_RIGHT,RIGHT,herre,Vicente Fox Quesada
+Mexico,18086,Felipe Calderon,National Action Party,1 December 2006,1 December 2012,CENTER_RIGHT,RIGHT,herre,Calderon
+Mexico,18087,Enrique Pena Nieto,Institutional Revolutionary Party,1 December 2012,1 December 2018,CENTER_RIGHT,RIGHT,herre,Enrique Pena Nieto
+Guatemala,13024,Miguel García Granados,Liberal Party,29 June 1871,4 June 1873,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Guatemala,13025,Justo Rufino Barrios,Liberal Party,4 June 1873,2 April 1885,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Guatemala,13026,Alejandro M. Sinibaldi,Liberal Party,2 April 1885,6 April 1885,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Guatemala,13027,Manuel Barillas,Liberal Party,6 April 1885,15 March 1892,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Guatemala,13028,José María Reina Barrios,Liberal Party,15 March 1892,8 February 1898,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Guatemala,13029,Manuel Estrada Cabrera,Liberal Party,8 February 1898,15 April 1920,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Guatemala,13030,Carlos Herrera y Luna,Unionist Party,15 April 1920,10 December 1921,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Guatemala,13031,José María Orellana Pinto,Liberal Party,10 December 1921,26 September 1926,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Guatemala,13032,Lázaro Chacón González,Unionist Party,26 September 1926,2 January 1931,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Guatemala,13033,José María Reina Andrade,Liberal Party,2 January 1931,14 February 1931,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Guatemala,13034,Jorge Ubico Castañeda,Progressive Liberal Party,14 February 1931,4 July 1944,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+Guatemala,13035,Juan Federico Ponce Vaides,Progressive Liberal Party,4 July 1944,20 October 1944,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+Guatemala,13039,Carlos Enrique Díaz de León,Armed Forces of Guatemala,27 June 1954,29 June 1954,NONE,NONE,not-in-herre-kept,
+Guatemala,13040,Elfego Hernán Monzón Aguirre,Armed Forces of Guatemala,29 June 1954,8 July 1954,NONE,NONE,not-in-herre-kept,
+Guatemala,13041,Carlos Castillo Armas,National Liberation Movement,8 July 1954,27 July 1957,FAR_RIGHT,RIGHT,herre,Castillo Armas
+Guatemala,13042,Luis Arturo González López,National Liberation Movement,27 July 1957,24 October 1957,FAR_RIGHT,RIGHT,not-in-herre-kept,
+Guatemala,13043,Óscar Mendoza Azurdia,Armed Forces of Guatemala,24 October 1957,26 October 1957,NONE,NONE,not-in-herre-kept,
+Guatemala,13044,Guillermo Flores Avendaño,Armed Forces of Guatemala,26 October 1957,2 March 1958,NONE,RIGHT,herre,Flores Avendano
+Guatemala,13045,Miguel Ydígoras Fuentes,National Democratic Reconciliation Party,2 March 1958,31 March 1963,CENTER_RIGHT,RIGHT,herre,Ydigoras Fuente
+Guatemala,13046,Enrique Peralta Azurdia,Institutional Democratic Party,31 March 1963,1 July 1966,CENTER_RIGHT,RIGHT,herre,Peralta Azurdia
+Guatemala,13047,Julio César Méndez Montenegro,Revolutionary Party,1 July 1966,1 July 1970,CENTER_LEFT,RIGHT,herre,Mendez Montenegro
+Guatemala,13048,Carlos Arana Osorio,Armed Forces of Guatemala / Institutional Democratic Party,1 July 1970,1 July 1974,CENTER_RIGHT,RIGHT,herre,Arana Osorio
+Guatemala,13049,Kjell Eugenio Laugerud García,National Liberation Movement / Institutional Democratic Party,1 July 1974,1 July 1978,CENTER_RIGHT,RIGHT,herre,Laugerud Garcia
+Guatemala,13050,Fernando Romeo Lucas Garcia,Institutional Democratic Party / Revolutionary Party,1 July 1978,23 March 1982,CENTER_RIGHT,RIGHT,herre,Lucas Garcia
+Guatemala,13051,Efraín Ríos Montt,Armed Forces of Guatemala,23 March 1982,8 August 1983,FAR_RIGHT,RIGHT,herre,Rios Montt
+Guatemala,13052,Óscar Humberto Mejía Victores,Armed Forces of Guatemala,8 August 1983,14 January 1986,FAR_RIGHT,RIGHT,herre,Mejia Victores
+Guatemala,13053,Vinicio Cerezo,Guatemalan Christian Democrats,14 January 1986,14 January 1991,CENTRIST,RIGHT,herre,Cerezo
+Guatemala,13055,Gustavo Espina,Solidarity Action Movement,1 June 1993,6 June 1993,RIGHT,RIGHT,not-in-herre-kept,
+Guatemala,13056,Ramiro de León,Independent,6 June 1993,14 January 1996,CENTRIST,RIGHT,herre,Leon Carpio
+Guatemala,13057,Álvaro Arzú,National Advancement Party / Unionist Party,14 January 1996,14 January 2000,CENTER_RIGHT,RIGHT,herre,Arzu Yrigoyen
+Guatemala,13060,Álvaro Colom,National Unity of Hope,14 January 2008,14 January 2012,CENTER_LEFT,LEFT,herre,Colom Caballeros
+Guatemala,13061,Otto Pérez Molina,Patriotic Party,14 January 2012,3 September 2015,CENTER_RIGHT,RIGHT,herre,Perez Molina
+Guatemala,13062,Alejandro Maldonado,Independent,3 September 2015,14 January 2016,CENTRIST,RIGHT,herre,Hector Alejandro Baltazar Maldonado Aguirre (hog)
+Guatemala,13065,Bernardo Arévalo,Semilla,14 January 2024,,CENTER_LEFT,LEFT,post-2020-self-coded,
+El Salvador,12087,Arturo Araujo,Labor Party,1 March 1931,4 December 1931,CENTER_LEFT,LEFT,pre-1945-collapsed,
+El Salvador,12088,Maximiliano Hernández Martínez,National Pro Patria Party,4 December 1931,29 August 1934,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+El Salvador,12089,Andrés Ignacio Menéndez,Armed Forces of El Salvador / National Pro-Patria Party,29 August 1934,1 March 1935,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+El Salvador,12090,Maximiliano Hernández Martínez,National Pro Patria Party,1 March 1935,9 May 1944,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+El Salvador,12091,Andrés Ignacio Menéndez,Armed Forces of El Salvador / National Pro-Patria Party,9 May 1944,21 October 1944,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+El Salvador,12092,Osmín Aguirre y Salinas,Armed Forces of El Salvador,21 October 1944,1 March 1945,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+El Salvador,12093,Salvador Castaneda Castro,Armed Forces of El Salvador / Unification Social Democratic Party,1 March 1945,15 December 1948,FAR_RIGHT,RIGHT,herre,Castaneda Castro
+El Salvador,12094,Revolutionary Council of Government,Revolutionary Council of Government,15 December 1948,14 September 1950,CENTRIST,CENTRIST,herre-different-leader-kept,Cordova / [Collective Body]; Oscar Bolanos / [Collective Body]
+El Salvador,12096,José María Lemus,Armed Forces of El Salvador / Revolutionary Party of Democratic Unification,14 September 1956,26 October 1960,CENTER_LEFT,RIGHT,herre,Lemus
+El Salvador,12097,Junta of Government,Junta of Government,26 October 1960,25 January 1961,NONE,NONE,herre-different-leader-kept,Castillo / [Collective Body]
+El Salvador,12098,Civic-Military Directory,Civic-Military Directory,25 January 1961,25 January 1962,NONE,NONE,herre-different-leader-kept,Portillo / [Collective Body]
+El Salvador,12099,Eusebio Rodolfo Cordón Cea,Independent,25 January 1962,1 July 1962,CENTRIST,CENTRIST,not-in-herre-kept,
+El Salvador,12100,Julio Adalberto Rivera,National Coalition Party,1 July 1962,1 July 1967,CENTER_RIGHT,RIGHT,herre,Rivera
+El Salvador,12101,Fidel Sánchez Hernández,National Coalition Party,1 July 1967,1 July 1972,CENTER_RIGHT,RIGHT,herre,Sanchez Hernandez
+El Salvador,12104,Revolutionary Government Junta,Armed Forces of El Salvador,15 October 1979,2 May 1982,FAR_RIGHT,RIGHT,herre-different-leader-kept,Duarte / Jose Napoleon Duarte Fuentes; Majano Ramos / [Collective Body]
+El Salvador,12106,José Napoleón Duarte,Christian Democratic Party,1 June 1984,1 June 1989,CENTRIST,LEFT,herre,Duarte
+El Salvador,12111,Mauricio Funes,Farabundo Martí National Liberation Front,1 June 2009,1 June 2014,FAR_LEFT,LEFT,herre,Funes
+El Salvador,12112,Salvador Sánchez Cerén,Farabundo Martí National Liberation Front,1 June 2014,1 June 2019,FAR_LEFT,LEFT,herre,Sanchez Ceren
+El Salvador,12113,Nayib Armando Bukele Ortez,Nuevas Ideas,1 June 2019,,FAR_RIGHT,RIGHT,herre,Nayib Bukele
+Honduras,16070,Military Government Council,Armed Forces of Honduras,21 October 1956,21 December 1957,RIGHT,RIGHT,herre-different-leader-kept,Hector Caraccioli / [Collective Body]
+Honduras,16071,Ramon Villeda Morales,Liberal Party of Honduras,21 December 1957,3 October 1963,CENTRIST,LEFT,herre,Villeda Morales
+Honduras,16077,Roberto Suazo Córdoba,Liberal Party of Honduras,27 January 1982,27 January 1986,CENTRIST,LEFT,herre,Suazo Cordova
+Honduras,16078,José Azcona,Liberal Party of Honduras,27 January 1986,27 January 1990,CENTRIST,LEFT,herre,Azcona Hoyo
+Honduras,16080,Carlos Roberto Reina,Liberal Party of Honduras,27 January 1994,27 January 1998,CENTRIST,LEFT,herre,Reina
+Honduras,16081,Carlos Flores,Liberal Party of Honduras,27 January 1998,27 January 2002,CENTRIST,RIGHT,herre,Flores Facusse
+Honduras,16083,Manuel Zelaya,Liberal Party of Honduras,27 January 2006,28 June 2009,CENTRIST,LEFT,herre,Zelaya
+Nicaragua,19013,José Núñez,Legitimist Party,30 April 1838,1 January 1839,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19014,Joaquín del Cossío,Legitimist Party,1 January 1839,5 January 1839,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19015,Evaristo Rocha,Legitimist Party,5 January 1839,30 June 1839,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19016,Patricio Rivas,Democratic Party,30 June 1839,27 July 1839,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Nicaragua,19017,Joaquín del Cossío,Legitimist Party,27 July 1839,20 October 1839,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19018,Hilario Ulloa,Legitimist Party,20 October 1839,7 November 1839,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19019,Tomás Valladares,Democratic Party,7 November 1839,21 September 1840,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Nicaragua,19020,Patricio Rivas,Democratic Party,21 September 1840,4 March 1841,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Nicaragua,19021,Pablo Buitrago,Legitimist Party,4 March 1841,1 April 1843,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19022,Juan de Dios Orozco,Legitimist Party,1 April 1843,31 May 1843,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19023,Manuel Pérez,Democratic Party,31 May 1843,4 November 1844,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Nicaragua,19024,Emiliano Madriz,Democratic Party,4 November 1844,16 December 1844,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Nicaragua,19025,Silvestre Selva,Legitimist Party,16 December 1844,20 January 1845,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19026,Blas Antonio Sáenz,Legitimist Party,20 January 1845,4 April 1845,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19027,José León Sandoval,Republican Party,4 April 1845,12 March 1847,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Nicaragua,19028,Miguel Ramón Morales,Legitimist Party,12 March 1847,6 April 1847,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19029,José María Guerrero,Republican Party,6 April 1847,1 January 1849,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Nicaragua,19030,Toribio Terán,Legitimist Party,1 January 1849,8 March 1849,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19031,Benito Rosales,Legitimist Party,8 March 1849,1 April 1849,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19032,Norberto Ramírez,Legitimist Party,1 April 1849,1 April 1851,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19033,Justo Abaunza,Legitimist Party,1 April 1851,5 May 1851,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19034,Laureano Pineda,Democratic Party,5 May 1851,4 August 1851,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Nicaragua,19035,Justo Abaunza,Legitimist Party,4 August 1851,11 November 1851,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19036,Laureano Pineda,Democratic Party,11 November 1851,1 April 1853,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Nicaragua,19037,Fruto Chamorro,Legitimist Party,1 April 1853,30 April 1854,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19038,Fruto Chamorro,Conservative Party,30 April 1854,12 March 1855,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19039,José María Estrada,Conservative Party,12 March 1855,30 October 1855,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19040,Patricio Rivas,Democratic Party,30 October 1855,24 June 1857,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Nicaragua,19042,Tomás Martínez,Conservative Party,15 November 1857,1 March 1867,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19043,Fernando Guzmán Solórzano,Conservative Party,1 March 1867,1 March 1871,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19044,José Vicente Cuadra,Conservative Party,1 March 1871,1 March 1875,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19045,Pedro Joaquín Chamorro Alfaro,Conservative Party,1 March 1875,1 March 1879,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19046,Joaquín Zavala,Conservative Party,1 March 1879,1 March 1883,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19047,Adán Cárdenas,Conservative Party,1 March 1883,1 March 1887,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19048,Evaristo Carazo,Conservative Party,1 March 1887,5 August 1889,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19049,Roberto Sacasa,Conservative Party,5 August 1889,1 January 1891,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19050,Ignacio Chávez,Conservative Party,1 January 1891,1 March 1891,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19051,Roberto Sacasa,Conservative Party,1 March 1891,25 July 1893,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19052,José Santos Zelaya,Liberal Party,25 July 1893,21 December 1909,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Nicaragua,19053,José Madriz,Liberal Party,21 December 1909,20 August 1910,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Nicaragua,19054,José Dolores Estrada,Conservative Party,20 August 1910,27 August 1910,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19055,Luis Mena,Conservative Party,27 August 1910,30 August 1910,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19056,Juan José Estrada,Conservative Party,30 August 1910,9 May 1911,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19057,Adolfo Díaz,Conservative Party,9 May 1911,1 January 1917,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19058,Emiliano Chamorro Vargas,Conservative Party,1 January 1917,1 January 1921,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19059,Diego Manuel Chamorro,Conservative Party,1 January 1921,12 October 1923,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19060,Rosendo Chamorro,Conservative Party,12 October 1923,27 October 1923,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19061,Bartolomé Martínez,Conservative Party,27 October 1923,1 January 1925,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19062,Carlos José Solórzano,Conservative Party,1 January 1925,14 March 1926,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19063,Emiliano Chamorro Vargas,Conservative Party,14 March 1926,14 November 1926,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19064,Adolfo Díaz,Conservative Party,14 November 1926,1 January 1929,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Nicaragua,19065,Jose Maria Moncada Tapia,Liberal Party,1 January 1929,1 January 1933,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Nicaragua,19066,Juan Bautista Sacasa,Liberal Party,1 January 1933,9 June 1936,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Nicaragua,19069,Leonardo Argüello Barreto,Nationalist Liberal Party,1 May 1947,26 May 1947,RIGHT,RIGHT,not-in-herre-kept,
+Nicaragua,19070,Benjamín Lacayo Sacasa,Nationalist Liberal Party,26 May 1947,15 August 1947,RIGHT,RIGHT,not-in-herre-kept,
+Nicaragua,19071,Víctor Manuel Román y Reyes,Nationalist Liberal Party,15 August 1947,21 May 1950,RIGHT,RIGHT,herre-different-leader-kept,Anastasio Somoza Garcia / Anastasio Somoza Garcia
+Nicaragua,19076,Anastasio Somoza DeBayle,Military / Nationalist Liberal Party,1 May 1967,1 May 1972,FAR_RIGHT,RIGHT,herre,Anastasio Somoza Debayle
+Nicaragua,19077,Liberal-Conservative Junta,Nationalist Liberal Party / Social Conservative Party,1 May 1972,1 December 1974,FAR_RIGHT,RIGHT,herre-different-leader-kept,Anastasio Somoza Debayle / Anastasio Somoza Debayle
+Nicaragua,19078,Anastasio Somoza DeBayle,Military / Nationalist Liberal Party,1 December 1974,17 July 1979,FAR_RIGHT,RIGHT,herre,Anastasio Somoza Debayle
+Nicaragua,19079,Francisco Urcuyo,Nationalist Liberal Party,17 July 1979,18 July 1979,RIGHT,RIGHT,not-in-herre-kept,
+Nicaragua,19080,Junta of National Reconstruction,Sandinista National Liberation Front,18 July 1979,10 January 1985,FAR_LEFT,LEFT,herre-different-leader-kept,Daniel Ortega / Jose Daniel Ortega Saavedra
+Nicaragua,19081,Daniel Ortega,Sandinista National Liberation Front,10 January 1985,25 April 1990,FAR_LEFT,LEFT,herre,Daniel Ortega
+Nicaragua,19082,Violeta Chamorro,Democratic Union of Liberation,25 April 1990,10 January 1997,CENTRIST,RIGHT,herre,Violeta Chamorro
+Nicaragua,19083,José Arnoldo Alemán Lacayo,Constitutionalist Liberal Party,10 January 1997,10 January 2002,CENTER_RIGHT,RIGHT,herre,Aleman
+Nicaragua,19084,Enrique Bolaños Geyer,Constitutionalist Liberal Party,10 January 2002,10 January 2007,CENTER_RIGHT,RIGHT,herre,Enrique Bolanos
+Nicaragua,19085,Daniel Ortega,Sandinista National Liberation Front,10 January 2007,18 February 2025,FAR_LEFT,LEFT,herre,Daniel Ortega
+Nicaragua,19086,Daniel Ortega & Rosario Murillo,Sandinista National Liberation Front,18 February 2025,,FAR_LEFT,LEFT,post-2020-self-coded,
+Costa Rica,8013,Braulio Carrillo Colina,Liberal Party,"May 28, 1838",1 April 1842,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Costa Rica,8014,Francisco Morazán,Liberal Party,1 April 1842,11 September 1842,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Costa Rica,8015,António Pinto Soares,Liberal Party,11 September 1842,27 September 1842,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Costa Rica,8016,José María Alfaro Zamora,Liberal Party,27 September 1842,1 November 1844,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Costa Rica,8017,Francisco María Oreamuno Bonilla,Liberal Party,1 November 1844,1 January 1845,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Costa Rica,8018,José Rafael Gallegos,Conservative Party,1 January 1845,1 January 1846,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Costa Rica,8019,José María Alfaro Zamora,Liberal Party,1 January 1846,1 January 1847,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Costa Rica,8020,José Castro Madriz,Liberal Party,1 January 1847,31 August 1848,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Costa Rica,8038,Ascensión Esquivel Ibarra,National Union Party,8 May 1902,8 May 1906,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Costa Rica,8039,Cleto González Víquez,National Union Party,8 May 1906,8 May 1910,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Costa Rica,8040,Ricardo Jiménez Oreamuno,National Republican Party,8 May 1910,8 May 1914,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Costa Rica,8041,Alfredo González,National Republican Party,8 May 1914,27 January 1917,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Costa Rica,8044,Francisco Aguilar Barquero,National Union Party,2 September 1919,8 May 1920,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Costa Rica,8046,Ricardo Jiménez Oreamuno,National Republican Party,8 May 1924,8 May 1928,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Costa Rica,8047,Cleto González Víquez,National Union Party,8 May 1928,8 May 1932,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Costa Rica,8048,Ricardo Jiménez Oreamuno,National Republican Party,8 May 1932,8 May 1936,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Costa Rica,8049,León Cortés Castro,National Republican Party,8 May 1936,8 May 1940,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Costa Rica,8050,Rafael Ángel Calderón,National Republican Party,8 May 1940,8 May 1944,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Costa Rica,8051,Teodoro Picado Michalski,National Republican Party,8 May 1944,20 April 1948,CENTER_RIGHT,LEFT,herre,Picado Michalski
+Costa Rica,8052,Santos León Herrera,National Republican Party,20 April 1948,8 May 1948,CENTER_RIGHT,RIGHT,not-in-herre-kept,
+Costa Rica,8053,José Figueres Ferrer,National Liberation Party,8 May 1948,8 November 1949,CENTER_LEFT,LEFT,herre,Figueres Ferrer
+Costa Rica,8054,Otilio Ulate Blanco,National Union Party,8 November 1949,8 May 1953,CENTER_RIGHT,RIGHT,herre,Otilia Ulate
+Costa Rica,8055,José Figueres Ferrer,National Liberation Party,8 May 1953,8 May 1958,CENTER_LEFT,LEFT,herre,Figueres Ferrer
+Costa Rica,8056,Mario Echandi Jimenéz,National Unification Party,8 May 1958,8 May 1962,CENTER_RIGHT,RIGHT,herre,Echandi Jimenez
+Costa Rica,8057,Francisco Orlich,National Liberation Party,8 May 1962,8 May 1966,CENTER_LEFT,LEFT,herre,Orlich
+Costa Rica,8058,Joaquín Trejos,National Unification Party,8 May 1966,8 May 1970,CENTER_RIGHT,RIGHT,herre,Trejos
+Costa Rica,8059,José Figueres Ferrer,National Liberation Party,8 May 1970,8 May 1974,CENTER_LEFT,LEFT,herre,Figueres Ferrer
+Costa Rica,8060,Daniel Oduber Quirós,National Liberation Party,8 May 1974,8 May 1978,CENTER_LEFT,LEFT,herre,"Quiros, Daniel"
+Costa Rica,8062,Luis Alberto Monge,National Liberation Party,8 May 1982,8 May 1986,CENTER_LEFT,LEFT,herre,Monge Alverez
+Costa Rica,8063,Óscar Arias,National Liberation Party,8 May 1986,8 May 1990,CENTER_LEFT,LEFT,herre,Arias
+Costa Rica,8064,Rafael Ángel Calderón Fournier,Social Christian Unity Party,8 May 1990,8 May 1994,CENTER_RIGHT,RIGHT,herre,Calderon Fournier
+Costa Rica,8065,José María Figueres Olsen,National Liberation Party,8 May 1994,8 May 1998,CENTER_LEFT,LEFT,herre,Figueres Olsen
+Costa Rica,8066,Miguel Ángel Rodríguez,Social Christian Unity Party,8 May 1998,8 May 2002,CENTER_RIGHT,RIGHT,herre,Rodriguez Echeverria
+Costa Rica,8067,Abel Pacheco de La Espriella,Social Christian Unity Party,8 May 2002,8 May 2006,CENTER_RIGHT,RIGHT,herre,de la Espriella
+Costa Rica,8068,Óscar Arias,National Liberation Party,8 May 2006,8 May 2010,CENTER_LEFT,LEFT,herre,Arias
+Costa Rica,8069,Laura Chinchilla,National Liberation Party,8 May 2010,8 May 2014,CENTER_LEFT,LEFT,herre,Laura Chinchilla Miranda
+Costa Rica,8070,Luis Guillermo Solís,Citizens' Action Party,8 May 2014,8 May 2018,CENTER_LEFT,LEFT,herre,Solis Rivera
+Costa Rica,8071,Carlos Alvarado Quesada,Citizens' Action Party,8 May 2018,8 May 2022,CENTER_LEFT,LEFT,herre,Carlos Alvarado Quesada
+Costa Rica,8072,Rodrigo Chaves Robles,Social Democratic Progress Party,8 May 2022,8 May 2026,CENTER_RIGHT,RIGHT,post-2020-self-coded,
+Panama,20012,José Hilario López Valdéz - Republic of New Granada,Colombian Liberal Party,1 April 1849,1 April 1853,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Panama,20013,José María Obando del Campo - Republic of New Granada,Colombian Liberal Party,1 April 1853,17 April 1854,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Panama,20014,José María Melo y Ortiz - Republic of New Granada,Colombian Liberal Party,17 April 1854,4 December 1854,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Panama,20015,Manuel María Mallarino Ibargüen - Republic of New Granada,Colombian Conservative Party,4 December 1854,1 April 1857,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Panama,20016,Mariano Ospina Rodríguez - Granadine Confederation,Colombian Conservative Party,1 April 1857,25 January 1861,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Panama,20017,Juan José Nieto Gil - Granadine Confederation,Colombian Liberal Party,25 January 1861,18 July 1861,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Panama,20018,Tomás Cipriano de Mosquera y Arboleda - Granadine Confederation,Colombian Liberal Party,18 July 1861,14 May 1863,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Panama,20019,Tomás Cipriano de Mosquera y Arboleda - United States of Colombia,Colombian Liberal Party,14 May 1863,1 April 1864,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Panama,20020,Manuel Murillo Toro - United States of Colombia,Colombian Liberal Party,1 April 1864,1 April 1866,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Panama,20021,Tomás Cipriano de Mosquera y Arboleda - United States of Colombia,Colombian Liberal Party,1 April 1866,23 May 1867,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Panama,20022,Santos Acosta Castillo - United States of Colombia,Colombian Liberal Party,23 May 1867,1 April 1868,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Panama,20023,Santos Gutiérrez Prieto - United States of Colombia,Colombian Liberal Party,1 April 1868,1 April 1870,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Panama,20024,Eustorgio Salgar Moreno - United States of Colombia,Colombian Liberal Party,1 April 1870,1 April 1872,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Panama,20025,Manuel Murillo Toro - United States of Colombia,Colombian Liberal Party,1 April 1872,1 April 1874,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Panama,20026,Santiago Pérez de Manosalbas - United States of Colombia,Colombian Liberal Party,1 April 1874,1 April 1876,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Panama,20027,Aquileo Parra Gómez - United States of Colombia,Colombian Liberal Party,1 April 1876,1 April 1878,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Panama,20028,Julián Trujillo Largacha - United States of Colombia,Colombian Liberal Party,1 April 1878,1 April 1880,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Panama,20029,Rafael Núñez Moledo - United States of Colombia,Colombian Liberal Party,1 April 1880,1 April 1882,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Panama,20030,Rafael Núñez MoledoFrancisco Javier Zaldúa y Racines - United States of Colombia,Colombian Liberal Party,1 April 1882,21 December 1882,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Panama,20031,José Eusebio Otálora Martínez - United States of Colombia,Colombian Liberal Party,21 December 1882,1 April 1884,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Panama,20032,Rafael Núñez Moledo - United States of Colombia,Colombian Liberal Party,1 April 1884,1 April 1886,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Panama,20062,Enrique Adolfo Jiménez,National Liberal Party,15 June 1945,7 August 1948,CENTRIST,RIGHT,herre,Jimenez
+Panama,20063,Domingo Díaz Arosemena,National Liberal Party,7 August 1948,28 July 1949,CENTRIST,RIGHT,herre,Diaz Arosomena
+Panama,20064,Daniel Chanis Pinzón,National Liberal Party,28 July 1949,20 November 1949,CENTRIST,CENTRIST,not-in-herre-kept,
+Panama,20065,Roberto Francisco Chiari Remón,National Liberal Party,20 November 1949,24 November 1949,CENTRIST,CENTRIST,not-in-herre-kept,
+Panama,20067,Alcibíades Arosemena,Authentic Revolutionary Party,9 May 1951,1 October 1952,CENTRIST,RIGHT,herre,Alcibiades Arosemena Quinzada (hog)
+Panama,20068,José Antonio Remón Cantera,National Patriotic Coalition,1 October 1952,2 January 1955,RIGHT,LEFT,herre,Remon Cantero
+Panama,20069,José Ramón Guizado,National Patriotic Coalition,2 January 1955,29 March 1955,RIGHT,RIGHT,not-in-herre-kept,
+Panama,20070,Ricardo Arias,National Patriotic Coalition,29 March 1955,1 October 1956,RIGHT,LEFT,herre,Arias Espinosa
+Panama,20071,Ernesto de la Guardia,National Patriotic Coalition,1 October 1956,1 October 1960,RIGHT,LEFT,herre,"Guardia Jr., E."
+Panama,20072,Roberto Francisco Chiari Remón,National Liberal Party,1 October 1960,1 October 1964,CENTRIST,RIGHT,herre,"Chiari, Roberto"
+Panama,20073,Marco Aurelio Robles,National Liberal Party,1 October 1964,1 October 1968,CENTRIST,RIGHT,herre,Robles
+Panama,20074,Arnulfo Arias,Panameñista Party,1 October 1968,11 October 1968,RIGHT,RIGHT,not-in-herre-kept,
+Panama,20075,Omar Torrijos,National Guard of Panama,11 October 1968,31 July 1981,MILITARY,LEFT,herre,Torrijos Herrera
+Panama,20076,Rubén Darío Paredes,National Guard of Panama,31 July 1981,12 August 1983,MILITARY,LEFT,herre,Dario Paredes
+Panama,20077,Manuel Noriega,National Guard of Panama,12 August 1983,20 December 1989,MILITARY,LEFT,herre,Noriega
+Panama,20079,Ernesto Pérez Balladares,Democratic Revolutionary Party,1 September 1994,1 September 1999,CENTER_LEFT,LEFT,herre,Balladares
+Panama,20081,Martín Torrijos,Democratic Revolutionary Party,1 September 2004,1 July 2009,CENTER_LEFT,LEFT,herre,Martin Torrijos
+Panama,20082,Ricardo Martinelli,Democratic Change,1 July 2009,1 July 2014,CENTER_RIGHT,RIGHT,herre,Martinelli
+Panama,20084,Laurentino Cortizo,Democratic Revolutionary Party,1 July 2019,1 July 2024,CENTER_LEFT,LEFT,herre,Laurentino Cortizo
+Colombia,7015,Manuel María Mallarino Ibargüen - Republic of New Granada,Colombian Conservative Party,4 December 1854,1 April 1857,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Colombia,7016,Mariano Ospina Rodríguez - Granadine Confederation,Colombian Conservative Party,1 April 1857,25 January 1861,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Colombia,7049,Alfonso López Pumarejo,Colombian Liberal Party,7 August 1942,7 August 1946,CENTRIST,CENTRIST,herre-different-leader-kept,Lleras Camargo / Alberto Lleras Camargo
+Colombia,7052,Roberto Urdaneta Arbeláez,Colombian Conservative Party,5 November 1951,13 June 1953,FAR_RIGHT,RIGHT,herre,Roberto Urdaneta Arbelaez
+Colombia,7053,Gustavo Rojas Pinilla,National Popular Alliance,13 June 1953,10 May 1957,CENTER_RIGHT,LEFT,herre,Rojas Pinillia
+Colombia,7054,Military Junta,Military,10 May 1957,7 August 1958,FAR_RIGHT,RIGHT,herre-different-leader-kept,Paris / Gabriel Paris Gordillo
+Colombia,7068,Iván Duque Márquez,Democratic Center,7 August 2018,7 August 2022,CENTER_RIGHT,RIGHT,herre,Ivan Duque
+Colombia,7070,Abelardo de la Espriella,Defenders of the Homeland,7 August 2026,,FAR_RIGHT,RIGHT,post-2020-self-coded,
+Venezuela,27025,Manuel Ezequiel Bruzual,Great Liberal Party of Venezuela,25 April 1868,28 June 1868,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Venezuela,27026,Guillermo Tell Villegas,Great Liberal Party of Venezuela,28 June 1868,20 February 1869,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Venezuela,27027,José Ruperto Monagas,Great Liberal Party of Venezuela,20 February 1869,16 April 1870,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Venezuela,27028,Guillermo Tell Villegas,Great Liberal Party of Venezuela,16 April 1870,27 April 1870,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Venezuela,27029,Antonio Guzmán Blanco,Great Liberal Party of Venezuela,27 April 1870,27 February 1877,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Venezuela,27030,Francisco Linares Alcántara,Great Liberal Party of Venezuela,27 February 1877,30 November 1878,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Venezuela,27031,José Gregorio Valera,Great Liberal Party of Venezuela,30 November 1878,26 February 1879,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Venezuela,27032,Antonio Guzmán Blanco,Great Liberal Party of Venezuela,26 February 1879,26 April 1884,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Venezuela,27033,Joaquín Crespo,Great Liberal Party of Venezuela,26 April 1884,15 September 1886,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Venezuela,27034,Antonio Guzmán Blanco,Great Liberal Party of Venezuela,15 September 1886,8 August 1887,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Venezuela,27036,Juan Pablo Rojas,Great Liberal Party of Venezuela,2 July 1888,19 March 1890,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Venezuela,27037,Raimundo Andueza,Great Liberal Party of Venezuela,19 March 1890,17 June 1892,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Venezuela,27038,Guillermo Tell Villegas,Great Liberal Party of Venezuela,17 June 1892,31 August 1892,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Venezuela,27039,Guillermo Tell Villegas Pulido,Great Liberal Party of Venezuela,31 August 1892,7 October 1892,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Venezuela,27040,Joaquín Crespo,Great Liberal Party of Venezuela,7 October 1892,28 February 1898,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Venezuela,27041,Ignacio Andrade,Great Liberal Party of Venezuela,28 February 1898,20 October 1899,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Venezuela,27042,Cipriano Castro,Armed Forces of Venezuela,20 October 1899,19 December 1908,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+Venezuela,27043,Juan Vicente Gómez,Armed Forces of Venezuela,19 December 1908,5 August 1913,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+Venezuela,27044,José Gil Fortoul,Independent,5 August 1913,19 April 1914,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+Venezuela,27045,Victorino Márquez,Independent,19 April 1914,24 June 1922,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+Venezuela,27046,Juan Vicente Gómez,Armed Forces of Venezuela,24 June 1922,30 May 1929,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+Venezuela,27047,Juan Bautista Pérez,Independent,30 May 1929,13 June 1931,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+Venezuela,27048,Juan Vicente Gómez,Armed Forces of Venezuela,13 June 1931,18 December 1935,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+Venezuela,27050,Isaías Medina Angarita,Venezuelan Democratic Party,5 May 1941,19 October 1945,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Venezuela,27051,Rómulo Betancourt,Democratic Action,19 October 1945,17 February 1948,CENTER_LEFT,LEFT,herre,Betancourt
+Venezuela,27052,Rómulo Gallegos,Democratic Action,17 February 1948,24 November 1948,CENTER_LEFT,LEFT,not-in-herre-kept,
+Venezuela,27053,Carlos Delgado Chalbaud,Armed Forces of Venezuela,24 November 1948,27 November 1950,CENTRIST,RIGHT,herre,Delgado Chalbaud
+Venezuela,27054,Germán Suárez Flamerich,Independent,27 November 1950,2 December 1952,CENTRIST,RIGHT,herre,German Suarez Flamerich (hog)
+Venezuela,27055,Marcos Pérez Jiménez,Armed Forces of Venezuela,2 December 1952,23 January 1958,FAR_RIGHT,RIGHT,herre,Perez Jimenez
+Venezuela,27056,Wolfgang Larrazábal,Independent,23 January 1958,14 November 1958,CENTRIST,CENTRIST,not-in-herre-kept,
+Venezuela,27058,Rómulo Betancourt,Democratic Action,13 February 1959,13 March 1964,CENTER_LEFT,LEFT,herre,Betancourt
+Venezuela,27059,Raúl Leoni,Democratic Action,13 March 1964,11 March 1969,CENTER_LEFT,LEFT,herre,Leoni
+Venezuela,27060,Rafael Caldera,Copei,11 March 1969,12 March 1974,CENTER_RIGHT,RIGHT,herre,Caldera Rodriguez
+Venezuela,27061,Carlos Andrés Pérez,Democratic Action,12 March 1974,12 March 1979,CENTER_LEFT,LEFT,herre,Andres Perez
+Venezuela,27062,Luis Herrera Campins,Copei,12 March 1979,2 February 1984,CENTER_RIGHT,RIGHT,herre,Campins
+Venezuela,27063,Jaime Lusinchi,Democratic Action,2 February 1984,2 February 1989,CENTER_LEFT,LEFT,herre,Lusinchi
+Venezuela,27064,Carlos Andrés Pérez,Democratic Action,2 February 1989,21 May 1993,CENTER_LEFT,LEFT,herre,Andres Perez
+Venezuela,27065,Octavio Lepage,Democratic Action,21 May 1993,5 June 1993,CENTER_LEFT,LEFT,not-in-herre-kept,
+Venezuela,27066,Ramón José Velásquez,Democratic Action,5 June 1993,2 February 1994,CENTER_LEFT,LEFT,herre,Velasquez
+Venezuela,27067,Rafael Caldera,National Convergence,2 February 1994,2 February 1999,CENTER_RIGHT,RIGHT,herre,Caldera Rodriguez
+Venezuela,27068,Hugo Chávez,United Socialist Party,2 February 1999,12 April 2002,FAR_LEFT,LEFT,herre,Hugo Chavez
+Venezuela,27069,Pedro Carmona,Independent,12 April 2002,13 April 2002,RIGHT,RIGHT,not-in-herre-kept,
+Venezuela,27070,Diosdado Cabello,United Socialist Party,13 April 2002,14 April 2002,FAR_LEFT,LEFT,not-in-herre-kept,
+Venezuela,27071,Hugo Chávez,United Socialist Party,14 April 2002,5 March 2013,FAR_LEFT,LEFT,herre,Hugo Chavez; Hugo Rafael Chavez Frias (hog)
+Venezuela,27072,Nicolás Maduro,United Socialist Party,5 March 2013,3 January 2026,FAR_LEFT,LEFT,herre,Maduro
+Venezuela,27073,Delcy Rodríguez,United Socialist Party,3 January 2026,,FAR_LEFT,LEFT,post-2020-self-coded,
+Ecuador,11027,Antonio Flores Jijón,Progressive Party / Republican Union Party,17 August 1888,10 June 1892,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Ecuador,11028,Luis Cordero Crespo,Progressive Party / Republican Union Party,10 June 1892,16 April 1895,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Ecuador,11064,Carlos Mancheno Cajas,Ecuadorian Armed Forces,23 August 1947,2 September 1947,CENTRIST,CENTRIST,not-in-herre-kept,
+Ecuador,11065,Mariano Suárez,Conservative Party,2 September 1947,17 September 1947,RIGHT,RIGHT,not-in-herre-kept,
+Ecuador,11066,Carlos Julio Arosemena Tola,Independent,17 September 1947,1 September 1948,CENTER_RIGHT,RIGHT,herre,Arosemana Tola
+Ecuador,11067,Galo Plaza Lasso,National Democratic Civic Movement,1 September 1948,1 September 1952,CENTRIST,RIGHT,herre,Plaza Lasso
+Ecuador,11069,Camilo Ponce Enríquez,Social Christian Party,1 September 1956,1 September 1960,CENTER_RIGHT,RIGHT,herre,Ponce Enriquez
+Ecuador,11072,Military Junta,Ecuadorian Armed Forces,11 July 1963,30 March 1966,RIGHT,RIGHT,herre-different-leader-kept,Castro / Ramon Castro Jijon
+Ecuador,11073,Clemente Yerovi,Independent,30 March 1966,16 November 1966,CENTRIST,CENTRIST,not-in-herre-kept,
+Ecuador,11076,Guillermo Rodríguez,Ecuadorian Armed Forces,15 February 1972,11 January 1976,CENTER_LEFT,LEFT,herre,Rodriguez Lara
+Ecuador,11077,Supreme Government Council,Ecuadorian Armed Forces,11 January 1976,10 August 1979,CENTRIST,CENTRIST,herre-different-leader-kept,Poveda Burbano / Alfredo Ernesto Poveda Burbano
+Ecuador,11078,Jaime Roldós Aguilera,Concentration of People's Forces,10 August 1979,24 May 1981,CENTER_LEFT,CENTRIST,herre,Roldos Aquilers
+Ecuador,11079,Osvaldo Hurtado,Popular Democracy,24 May 1981,10 August 1984,CENTER_RIGHT,LEFT,herre,Hurtado Larrea
+Ecuador,11080,León Febres-Cordero,Social Christian Party,10 August 1984,10 August 1988,CENTER_RIGHT,RIGHT,herre,Febres Cordaro
+Ecuador,11081,Rodrigo Borja Cevallos,Party of the Democratic Left,10 August 1988,10 August 1992,CENTER_LEFT,LEFT,herre,Borja Cevallos
+Ecuador,11082,Sixto Durán-Ballén,Republican Union Party,10 August 1992,10 August 1996,CENTER_RIGHT,RIGHT,herre,Duran Ballen
+Ecuador,11083,Abdalá Bucaram,Ecuadorian Roldosist Party,10 August 1996,6 February 1997,CENTRIST,LEFT,herre,Bucaram Ortiz
+Ecuador,11084,Fabián Alarcón,Alfarista Radical Front,6 February 1997,9 February 1997,CENTER_RIGHT,RIGHT,not-in-herre-kept,
+Ecuador,11085,Rosalía Arteaga,Alfarista Radical Front,9 February 1997,11 February 1997,CENTER_RIGHT,RIGHT,not-in-herre-kept,
+Ecuador,11086,Fabián Alarcón,Alfarista Radical Front,11 February 1997,10 August 1998,CENTER_RIGHT,LEFT,herre,Alarcon Fabian
+Ecuador,11087,Jamil Mahuad,Popular Democracy,10 August 1998,22 January 2000,CENTER_RIGHT,CENTRIST,herre,Mahuad
+Ecuador,11089,Lucio Gutiérrez,Patriotic Society Party,15 January 2003,20 April 2005,CENTRIST,LEFT,herre,Lucio Gutierrez
+Ecuador,11093,Guillermo Lasso,Creating Opportunities,24 May 2021,23 November 2023,CENTER_RIGHT,RIGHT,post-2020-self-coded,
+Peru,22017,Ramón Castilla,Military,20 April 1845,20 April 1851,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Peru,22019,Ramón Castilla,Military,5 January 1855,24 October 1862,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Peru,22044,Nicolás de Piérola,Democratic Party of Peru,8 September 1895,8 September 1899,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Peru,22050,Guillermo Billinghurst,Democratic Party of Peru,24 September 1912,4 February 1914,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Peru,22051,Óscar R. Benavides,Peruvian Armed Forces,4 February 1914,18 August 1915,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Peru,22053,Augusto B. Leguía,Reformist Democratic Party,4 July 1919,25 August 1930,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+Peru,22054,Manuel María Ponce Brousset,Peruvian Armed Forces,25 August 1930,27 August 1930,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+Peru,22055,Luis Miguel Sánchez Cerro,Revolutionary Union,27 August 1930,1 March 1931,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+Peru,22056,Ricardo Leoncio Elías Arias,Peruvian Armed Forces,1 March 1931,5 March 1931,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+Peru,22057,Gustavo Jiménez,Peruvian Armed Forces,5 March 1931,11 March 1931,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+Peru,22058,David Samanez Ocampo,Democratic Party of Peru,11 March 1931,8 December 1931,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Peru,22059,Luis Miguel Sánchez Cerro,Revolutionary Union,8 December 1931,30 April 1933,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+Peru,22060,Óscar R. Benavides,Peruvian Armed Forces,30 April 1933,8 December 1939,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Peru,22061,Manuel Prado,Pradist Democratic Movement,8 December 1939,28 July 1945,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Peru,22062,José Bustamante,National Democratic Front,28 July 1945,29 October 1948,CENTER_LEFT,LEFT,herre,Bustamante
+Peru,22063,Manuel A. Odría,Unión Nacional Odriista,29 October 1948,1 June 1950,FAR_RIGHT,RIGHT,herre,Odria
+Peru,22064,Zenón Noriega Agüero,Peruvian Armed Forces,1 June 1950,28 July 1950,CENTRIST,CENTRIST,not-in-herre-kept,
+Peru,22065,Manuel A. Odría,Unión Nacional Odriista,28 July 1950,28 July 1956,FAR_RIGHT,RIGHT,herre,Odria
+Peru,22066,Manuel Prado,Pradist Democratic Movement,28 July 1956,18 July 1962,CENTER_RIGHT,RIGHT,herre,Manuel Prado y Ugarteche (hog)
+Peru,22067,Ricardo Pérez Godoy,Peruvian Armed Forces - Independent,18 July 1962,3 March 1963,CENTRIST,RIGHT,herre,Perez Godoy
+Peru,22068,Nicolás Lindley,Peruvian Armed Forces - Independent,3 March 1963,28 July 1963,CENTRIST,CENTRIST,not-in-herre-kept,
+Peru,22069,Fernando Belaúnde Terry,Popular Action,28 July 1963,3 October 1968,CENTER_RIGHT,LEFT,herre,Belaunde
+Peru,22071,Francisco Morales Bermúdez,Peruvian Armed Forces,30 August 1975,28 July 1980,RIGHT,CENTRIST,herre,Morales Bermudez
+Peru,22072,Fernando Belaúnde Terry,Popular Action,28 July 1980,28 July 1985,CENTER_RIGHT,RIGHT,herre,Belaunde
+Peru,22075,Valentín Paniagua,Popular Action,22 November 2000,28 July 2001,CENTER_RIGHT,RIGHT,herre,Valentin Paniagua
+Peru,22076,Alejandro Toledo,Possible Peru,28 July 2001,28 July 2006,CENTER_LEFT,RIGHT,herre,Alejandro Toledo
+Peru,22077,Alan García,American Popular Revolutionary Alliance,28 July 2006,28 July 2011,CENTRIST,LEFT,herre,Garcia Perez
+Peru,22079,Pedro Pablo Kuczynski,Peruvians for Change,July 28 2016,March 23 2018,CENTER_RIGHT,RIGHT,herre,Pedro Pablo Kuczynski
+Peru,22080,Martín Vizcarra,Peruvians for Change,23 March 2018,10 November 2020,CENTER_RIGHT,RIGHT,herre,Martin Vizcarra Cornejo
+Peru,22081,Manuel Merino,Popular Action,10 November 2020,17 November 2020,CENTER_RIGHT,RIGHT,not-in-herre-kept,
+Peru,22083,Pedro Castillo,Free Peru,28 July 2021,7 December 2022,FAR_LEFT,LEFT,post-2020-self-coded,
+Peru,22084,Dina Boluarte,Independent,7 December 2022,10 October 2025,CENTER_RIGHT,RIGHT,post-2020-self-coded,
+Peru,22086,José María Balcázar,Free Peru,18 February 2026,28 July 2026,FAR_LEFT,LEFT,post-2020-self-coded,
+Peru,22087,Keiko Fujimori,Popular Force,28 July 2026,,FAR_RIGHT,RIGHT,post-2020-self-coded,
+Bolivia,3022,Mariano Melgarejo,Military,28 December 1864,15 January 1871,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+Bolivia,3023,Agustín Morales,Military,15 January 1871,28 November 1872,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+Bolivia,3029,Gregorio Pacheco,Conservative Party,4 September 1884,15 August 1888,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Bolivia,3030,Aniceto Arce,Conservative Party,15 August 1888,11 August 1892,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Bolivia,3031,Mariano Baptista,Conservative Party,11 August 1892,19 August 1896,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Bolivia,3032,Severo Fernández,Conservative Party,19 August 1896,12 April 1899,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Bolivia,3033,Government Junta,Bolivian Civil War,12 April 1899,25 October 1899,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Bolivia,3034,José Manuel Pando,Liberal Party,25 October 1899,14 August 1904,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Bolivia,3035,Ismael Montes,Liberal Party,14 August 1904,12 August 1909,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Bolivia,3036,Eliodoro Villazón,Liberal Party,12 August 1909,14 August 1913,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Bolivia,3037,Ismael Montes II,Liberal Party,14 August 1913,15 August 1917,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Bolivia,3038,José Gutiérrez Guerra,Liberal Party,15 August 1917,13 July 1920,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Bolivia,3047,José Luis Tejada Sorzano,Liberal Party,28 November 1934,17 May 1936,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Bolivia,3053,Gualberto Villarroel,Armed Forces of Bolivia,20 December 1943,21 July 1946,RIGHT,LEFT,herre,Villarroel
+Bolivia,3054,Dámaso Arenas,Armed Forces of Bolivia,21 July 1946,21 July 1946,RIGHT,RIGHT,not-in-herre-kept,
+Bolivia,3055,Néstor Guillén,Independent,21 July 1946,17 August 1946,CENTRIST,CENTRIST,not-in-herre-kept,
+Bolivia,3056,Tomás Monje,Independent,17 August 1946,10 March 1947,CENTRIST,LEFT,herre,Tomas Monje Gutierrez (hog)
+Bolivia,3060,Hernán Siles Zuazo,Revolutionary Nationalist Party,11 April 1952,15 April 1952,CENTER_RIGHT,RIGHT,not-in-herre-kept,
+Bolivia,3061,Víctor Paz Estenssoro I,Revolutionary Nationalist Party,15 April 1952,6 August 1956,CENTER_RIGHT,LEFT,herre,Paz Estenssoro
+Bolivia,3062,Hernán Siles Zuazo,Revolutionary Nationalist Party,6 August 1956,6 August 1960,CENTER_RIGHT,LEFT,herre,Siles Zuazo
+Bolivia,3063,Víctor Paz Estenssoro II,Revolutionary Nationalist Party,6 August 1960,4 November 1964,CENTER_RIGHT,LEFT,herre,Paz Estenssoro
+Bolivia,3064,"Military Junta - René Barrientos, Alfredo Ovando Candía",Armed Forces of Bolivia,4 November 1964,5 November 1964,RIGHT,RIGHT,not-in-herre-kept,
+Bolivia,3066,Alfredo Ovando Candía,Armed Forces of Bolivia,2 January 1966,6 August 1966,RIGHT,RIGHT,not-in-herre-kept,
+Bolivia,3068,Luis Adolfo Siles Salinas,Social Democratic Party,27 April 1969,26 September 1969,RIGHT,RIGHT,not-in-herre-kept,
+Bolivia,3070,Rogelio Miranda,Armed Forces of Bolivia - Nationalist,6 October 1970,6 October 1970,RIGHT,RIGHT,not-in-herre-kept,
+Bolivia,3071,"Military Junta - Efraín Guachalla, Alberto Albarracín, Fernando Sattori",Armed Forces of Bolivia - Nationalist,6 October 1970,7 October 1970,RIGHT,RIGHT,not-in-herre-kept,
+Bolivia,3072,Juan José Torres,Armed Forces of Bolivia - Nationalist,7 October 1970,21 August 1971,RIGHT,LEFT,herre,Torres
+Bolivia,3073,"Military Junta - Hugo Banzer, Andrés Selich Chop, Jaime Florentino Mendieta",Armed Forces of Bolivia,21 August 1971,22 August 1971,FAR_RIGHT,RIGHT,not-in-herre-kept,
+Bolivia,3074,Hugo Banzer I,Armed Forces of Bolivia,22 August 1971,21 July 1978,FAR_RIGHT,RIGHT,herre,Banzer Suarez
+Bolivia,3075,"Military Junta - Víctor González Fuentes, Gutenberg Barroso, Alfonso Villalpando",Armed Forces of Bolivia,21 July 1978,22 July 1978,FAR_RIGHT,RIGHT,not-in-herre-kept,
+Bolivia,3076,Juan Pereda,Armed Forces of Bolivia,22 July 1978,24 November 1978,FAR_RIGHT,RIGHT,not-in-herre-kept,
+Bolivia,3077,David Padilla,Armed Forces of Bolivia,24 November 1978,8 August 1979,FAR_RIGHT,LEFT,herre,Padilla Aranciba
+Bolivia,3078,Wálter Guevara,Authentic Revolutionary Party,8 August 1979,1 November 1979,FAR_RIGHT,RIGHT,not-in-herre-kept,
+Bolivia,3079,Alberto Natusch,Armed Forces of Bolivia,1 November 1979,16 November 1979,FAR_RIGHT,RIGHT,not-in-herre-kept,
+Bolivia,3081,"Military Junta - Luis García Meza, Ramiro Terrazas Rodríguez, Waldo Bernal Pereira",Armed Forces of Bolivia,17 July 1980,18 July 1980,RIGHT,RIGHT,not-in-herre-kept,
+Bolivia,3083,"Military Junta - Celso Torrelio, Óscar Pammo Rodríguez, Waldo Bernal Pereira",Armed Forces of Bolivia,4 August 1981,4 September 1981,RIGHT,RIGHT,not-in-herre-kept,
+Bolivia,3085,"Military Junta - Ángel Mariscal, Natalio Morales, Óscar Pammo Rodríguez",Armed Forces of Bolivia,19 July 1982,21 July 1982,RIGHT,RIGHT,not-in-herre-kept,
+Bolivia,3086,Guido Vildoso,Armed Forces of Bolivia,21 July 1982,10 October 1982,RIGHT,RIGHT,not-in-herre-kept,
+Bolivia,3087,Hernán Siles Zuazo,Leftwing Revolutionary Nationalist Movement,10 October 1982,6 August 1985,CENTER_LEFT,LEFT,herre,Siles Zuazo
+Bolivia,3088,Víctor Paz Estenssoro III,Revolutionary Nationalist Movement,6 August 1985,6 August 1989,CENTER_RIGHT,RIGHT,herre,Paz Estenssoro
+Bolivia,3089,Jaime Paz Zamora,Leftwing Revolutionary Nationalist Movement,6 August 1989,6 August 1993,CENTER_LEFT,LEFT,herre,Paz Zamora
+Bolivia,3090,Gonzalo Sánchez de Lozada I,Revolutionary Nationalist Movement,6 August 1993,6 August 1997,CENTER_RIGHT,RIGHT,herre,Gonzalo Sanchez de Lozada
+Bolivia,3093,Gonzalo Sánchez de Lozada II,Revolutionary Nationalist Movement,6 August 2002,17 October 2003,CENTER_RIGHT,RIGHT,herre,Gonzalo Sanchez de Lozada
+Bolivia,3096,Evo Morales,Movement for Socialism,22 January 2006,12 November 2019,FAR_LEFT,LEFT,herre,Juan Morales
+Bolivia,3097,Jeanine Áñez,Social Democratic Movement,12 November 2019,8 November 2020,CENTER_RIGHT,RIGHT,herre,Anez
+Bolivia,3098,Luis Arce,Movement for Socialism,8 November 2020,8 November 2025,FAR_LEFT,LEFT,herre,Arce
+Bolivia,3099,Rodrigo Paz Pereira,Christian Democratic Party,8 November 2025,,CENTER_RIGHT,RIGHT,post-2020-self-coded,
+Brazil,4005,Prudente de Morais,Federal Republican Party,15 November 1894,15 November 1898,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Brazil,4006,Manuel Ferraz de Campos Sales,Paulista Republican Party,15 November 1898,15 November 1902,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Brazil,4007,Francisco de Paula Rodrigues Alves,Paulista Republican Party,15 November 1902,15 November 1906,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Brazil,4008,Afonso Pena,Minas Republican Party,15 November 1906,14 June 1909,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Brazil,4009,Nilo Peçanha,Fluminense Republican Party,14 June 1909,15 November 1910,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Brazil,4011,Venceslau Brás,Minas Republican Party,15 November 1914,15 November 1918,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Brazil,4012,Delfim Moreira,Minas Republican Party,15 November 1918,28 July 1919,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Brazil,4013,Epitacio Pessoa,Minas Republican Party,28 July 1919,15 November 1922,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Brazil,4014,Artur Bernardes,Minas Republican Party,15 November 1922,15 November 1926,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Brazil,4015,Washington Luís,Paulista Republican Party,15 November 1926,24 October 1930,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Brazil,4018,Getúlio Vargas,Estado Novo,10 November 1937,29 October 1945,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+Brazil,4020,Eurico Gaspar Dutra,Social Democratic Party,31 January 1946,31 January 1951,CENTER_RIGHT,RIGHT,herre,Dutra
+Brazil,4021,Getúlio Vargas,Brazilian Labour Party,31 January 1951,24 August 1954,CENTER_RIGHT,LEFT,herre,Vargas
+Brazil,4022,João Café Filho,Social Progressive Party,24 August 1954,8 November 1955,RIGHT,LEFT,herre,Cafe Filho
+Brazil,4023,Carlos Luz,Social Democratic Party,8 November 1955,11 November 1955,CENTER_RIGHT,RIGHT,not-in-herre-kept,
+Brazil,4024,Nereu Ramos,Social Democratic Party,11 November 1955,31 January 1956,CENTER_RIGHT,RIGHT,herre,Oliveria Ramos
+Brazil,4025,Juscelino Kubitschek,Social Democratic Party,31 January 1956,31 January 1961,CENTER_RIGHT,RIGHT,herre,Kubitschek
+Brazil,4026,Jânio Quadros,National Labour Party,31 January 1961,25 August 1961,CENTER_LEFT,LEFT,not-in-herre-kept,
+Brazil,4027,Pascoal Ranieri Mazzilli,Social Democratic Party,25 August 1961,7 September 1961,CENTER_RIGHT,RIGHT,not-in-herre-kept,
+Brazil,4028,João Goulart,Brazilian Labour Party,7 September 1961,1 April 1964,CENTER_LEFT,LEFT,herre,Goulart
+Brazil,4029,Pascoal Ranieri Mazzilli,Social Democratic Party,1 April 1964,15 April 1964,CENTER_RIGHT,RIGHT,not-in-herre-kept,
+Brazil,4030,Alencar Castelo Branco,National Renewal Alliance,15 April 1964,15 March 1967,FAR_RIGHT,RIGHT,herre,Castello Branco
+Brazil,4031,Artur da Costa e Silva,National Renewal Alliance,15 March 1967,31 August 1969,FAR_RIGHT,RIGHT,herre,Costa de Silva
+Brazil,4032,"Augusto Hamann Rademaker Grünewald, Aurélio de Lira Tavares, Márcio Melo",Brazilian Military Junta of 1969,31 August 1969,30 October 1969,FAR_RIGHT,RIGHT,not-in-herre-kept,
+Brazil,4033,Emílio Garrastazu Médici,National Renewal Alliance,30 October 1969,15 March 1974,FAR_RIGHT,RIGHT,herre,Medici
+Brazil,4034,Ernesto Geisel,National Renewal Alliance,15 March 1974,15 March 1979,FAR_RIGHT,RIGHT,herre,Geisel
+Brazil,4035,João Figueiredo,Democratic Social Party,15 March 1979,15 March 1985,FAR_RIGHT,RIGHT,herre,Figueiredo
+Brazil,4036,José Sarney,Brazilian Democratic Movement,15 March 1985,15 March 1990,CENTER_LEFT,RIGHT,herre,Jose Sarney Costa (hog)
+Brazil,4038,Itamar Augusto Cautiero Franco,Brazilian Democratic Movement,2 October 1992,1 January 1995,CENTER_LEFT,CENTRIST,herre,"Franco, Itamar"
+Brazil,4042,Michel Temer,Brazilian Democratic Movement,12 May 2016,1 January 2019,CENTER_RIGHT,RIGHT,herre,Temer
+Brazil,4043,Jair Bolsonaro,"Social Liberal Party Brazil, Independent, Liberal Party",1 January 2019,1 January 2023,FAR_RIGHT,RIGHT,herre,Bolsonaro
+Argentina,1044,Nicolás Avellaneda,National Autonomist Party,12 October 1874,12 October 1880,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Argentina,1045,Alejo Julio Argentino Roca,National Autonomist Party,12 October 1880,12 October 1886,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Argentina,1046,Miguel Ángel Juárez Celman,National Autonomist Party,12 October 1886,6 August 1890,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Argentina,1047,Carlos Pellegrini,National Autonomist Party,6 August 1890,12 October 1892,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Argentina,1048,Luis Sáenz Peña,National Autonomist Party,12 October 1892,22 January 1895,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Argentina,1049,José Evaristo Uriburu,National Autonomist Party,22 January 1895,12 October 1898,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Argentina,1050,Julio Argentino Roca,National Autonomist Party,12 October 1898,12 October 1904,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Argentina,1051,Manuel Quintana,National Autonomist Party,12 October 1904,12 March 1906,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Argentina,1052,José Figueroa Alcorta,National Autonomist Party,12 March 1906,12 October 1910,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Argentina,1053,Roque Sáenz Peña,National Autonomist Party (Modernist),12 October 1910,9 August 1914,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Argentina,1054,Victorino de la Plaza,National Autonomist Party (Modernist),9 August 1914,12 October 1916,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Argentina,1055,Hipólito Yrigoyen,Radical Civic Union,12 October 1916,12 October 1922,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Argentina,1056,Marcelo Torcuato de Alvear,Radical Civic Union,12 October 1922,12 October 1928,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Argentina,1057,Hipólito Yrigoyen,Radical Civic Union,12 October 1928,6 September 1930,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Argentina,1058,José Félix Uriburu,Argentine Armed Forces,6 September 1930,20 February 1932,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+Argentina,1063,Pedro Pablo Ramírez,Argentine Armed Forces,7 June 1943,9 March 1944,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+Argentina,1064,Edelmiro Julián Farrell,Argentine Armed Forces,9 March 1944,4 June 1946,FAR_RIGHT,LEFT,herre,Farrell
+Argentina,1065,Juan Perón,Justicialist Party / Peronist,4 June 1946,19 September 1955,RIGHT,LEFT,herre,Peron
+Argentina,1066,Eduardo Lonardi,Argentine Armed Forces,19 September 1955,13 November 1955,RIGHT,RIGHT,not-in-herre-kept,
+Argentina,1067,Pedro Eugenio Aramburu,Argentine Armed Forces,13 November 1955,1 May 1958,FAR_RIGHT,RIGHT,herre,Aramburu
+Argentina,1068,Arturo Frondizi,Intransigent Radical Civic Union,1 May 1958,29 March 1962,LEFT,CENTRIST,herre,Frondizi
+Argentina,1069,José María Guido,Intransigent Radical Civic Union,29 March 1962,12 October 1963,CENTER_LEFT,CENTRIST,herre,Guido
+Argentina,1071,"Junta of Commanders of the Armed Forces - Pascual Pistarini, Benigno Ignacio Varela, Adolfo Teodoro Álvarez",Argentine Armed Forces,28 June 1966,29 June 1966,RIGHT,RIGHT,not-in-herre-kept,
+Argentina,1072,Juan Carlos Onganía,Argentine Armed Forces,29 June 1966,8 June 1970,FAR_RIGHT,RIGHT,herre,Ongania
+Argentina,1073,"Junta of Commanders of the Armed Forces - Pedro Alberto José Gnavi, Alejandro Agustín Lanusse, Carlos Alberto Rey",Argentine Armed Forces,8 June 1970,18 June 1970,FAR_RIGHT,RIGHT,not-in-herre-kept,
+Argentina,1075,"Junta of Commanders of the Armed Forces - Alejandro Agustín Lanusse, Pedro Alberto José Gnavi, Carlos Alberto Rey",Argentine Armed Forces,23 March 1971,26 March 1971,RIGHT,RIGHT,not-in-herre-kept,
+Argentina,1077,Héctor José Cámpora,Justicialist Party / Peronist,25 May 1973,13 July 1973,LEFT,LEFT,not-in-herre-kept,
+Argentina,1078,Raúl Alberto Lastiri,Justicialist Party / Peronist,13 July 1973,12 October 1973,LEFT,LEFT,not-in-herre-kept,
+Argentina,1079,Juan Perón,Justicialist Party / Peronist,12 October 1973,29 June 1974,FAR_RIGHT,LEFT,herre,Peron
+Argentina,1080,Isabel Perón,Justicialist Party / Peronist,29 June 1974,24 March 1976,FAR_RIGHT,LEFT,herre,"Peron, Isabel"
+Argentina,1081,"Military Junta - Jorge Rafael Videla, Emilio Eduardo Massera, Orlando Ramón Agosti",Argentine Armed Forces,24 March 1976,29 March 1976,FAR_RIGHT,RIGHT,not-in-herre-kept,
+Argentina,1082,Jorge Rafael Videla,Argentine Armed Forces,29 March 1976,29 March 1981,FAR_RIGHT,RIGHT,herre,Videla
+Argentina,1083,Roberto Eduardo Viola,Argentine Armed Forces,29 March 1981,21 November 1981,FAR_RIGHT,RIGHT,not-in-herre-kept,
+Argentina,1084,Horacio Tomás Liendo,Argentine Armed Forces,21 November 1981,11 December 1981,FAR_RIGHT,RIGHT,not-in-herre-kept,
+Argentina,1085,Carlos Lacoste,Argentine Armed Forces,11 December 1981,22 December 1981,FAR_RIGHT,RIGHT,not-in-herre-kept,
+Argentina,1086,Leopoldo Galtieri,Argentine Armed Forces,22 December 1981,18 June 1982,FAR_RIGHT,RIGHT,herre,Galtieri
+Argentina,1087,Alfredo Oscar Saint Jean,Argentine Armed Forces,18 June 1982,1 July 1982,FAR_RIGHT,RIGHT,not-in-herre-kept,
+Argentina,1088,Reynaldo Bignone,Argentine Armed Forces,1 July 1982,10 December 1983,FAR_RIGHT,RIGHT,herre,Bignone
+Argentina,1089,Raúl Alfonsín,Radical Civic Union,10 December 1983,8 July 1989,CENTER_LEFT,LEFT,herre,Alfonsin
+Argentina,1091,Fernando de la Rúa,"Alliance for Work, Justice and Education",10 December 1999,20 December 2001,CENTER_RIGHT,CENTRIST,herre,Fernando de la Rua Bruno (hog)
+Argentina,1092,Ramón Puerta,Justicialist Party / Peronist,20 December 2001,22 December 2001,CENTER_RIGHT,RIGHT,not-in-herre-kept,
+Argentina,1093,Adolfo Rodríguez Saá,Justicialist Party / Peronist,22 December 2001,30 December 2001,FAR_RIGHT,RIGHT,not-in-herre-kept,
+Argentina,1094,Eduardo Camaño,Justicialist Party / Peronist,30 December 2001,2 January 2002,CENTRIST,CENTRIST,herre-different-leader-kept,Adolfo Rodriguez Saa / Adolfo Rodriguez Saa Paez Montero
+Argentina,1098,Mauricio Macri,Republican Proposal,10 December 2015,10 December 2019,CENTER_RIGHT,RIGHT,herre,Mauricio Macri
+Argentina,1100,Javier Milei,Libertarian Party,10 December 2023,,FAR_RIGHT,RIGHT,post-2020-self-coded,
+Chile,6040,Manuel Montt,National Party,18 September 1856,18 September 1861,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Chile,6041,José Joaquín Pérez,National Party,18 September 1861,18 September 1871,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Chile,6042,Federico Errázuriz Zañartu,Liberal Party,18 September 1871,18 September 1876,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Chile,6043,Aníbal Pinto,Liberal Party,18 September 1876,18 September 1881,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Chile,6044,Domingo Santa María,Liberal Party,18 September 1881,18 September 1886,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Chile,6045,José Manuel Balmaceda,Liberal Party,18 September 1886,29 August 1891,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Chile,6046,Claudio Vicuña Guerrero,Liberal Party,29 August 1891,29 August 1891,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Chile,6050,Federico Errázuriz Echaurren,Liberal Party,18 September 1896,12 July 1901,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Chile,6051,Aníbal Zañartu,Liberal Party,12 July 1901,18 September 1901,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Chile,6052,Germán Riesco,Liberal Party,18 September 1901,18 September 1906,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Chile,6053,Pedro Montt,National Party,18 September 1906,16 August 1910,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Chile,6054,Elías Fernández Albano,National Party,16 August 1910,6 September 1910,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Chile,6056,Ramón Barros Luco,Liberal Party,23 December 1910,23 December 1915,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Chile,6058,Arturo Alessandri,Liberal Party,23 December 1920,12 September 1924,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Chile,6062,Arturo Alessandri,Liberal Party,12 March 1925,1 October 1925,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Chile,6063,Luis Barros Borgoño,Liberal Party,1 October 1925,23 December 1925,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Chile,6067,Juan Esteban Montero,Radical Party,27 July 1931,20 August 1931,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Chile,6068,Manuel Trucco,Radical Party,20 August 1931,15 November 1931,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Chile,6069,Juan Esteban Montero,Radical Party,15 November 1931,4 June 1932,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Chile,6074,Arturo Alessandri,Liberal Party,24 December 1932,24 December 1938,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Chile,6075,Pedro Aguirre Cerda,Radical Party,24 December 1938,25 November 1941,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Chile,6076,Jerónimo Méndez,Radical Party,25 November 1941,2 April 1942,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Chile,6077,Juan Antonio Ríos,Radical Party,2 April 1942,27 June 1946,CENTER_LEFT,LEFT,herre,Rios Morales
+Chile,6078,Alfredo Duhalde,Radical Party,27 June 1946,3 August 1946,CENTER_LEFT,LEFT,not-in-herre-kept,
+Chile,6079,Vicente Merino,Independent,3 August 1946,13 August 1946,CENTRIST,CENTRIST,not-in-herre-kept,
+Chile,6080,Alfredo Duhalde,Radical Party,13 August 1946,17 October 1946,CENTER_LEFT,LEFT,not-in-herre-kept,
+Chile,6081,Juan Antonio Iribarren,Radical Party,17 October 1946,3 November 1946,CENTER_LEFT,LEFT,not-in-herre-kept,
+Chile,6082,Gabriel González Videla,Radical Party,3 November 1946,3 November 1952,CENTER_LEFT,LEFT,herre,Gonzalez Videla
+Chile,6083,Carlos Ibáñez del Campo,Independent,3 November 1952,3 November 1958,CENTRIST,LEFT,herre,Ibanez Campo
+Chile,6084,Jorge Alessandri,Independent,3 November 1958,3 November 1964,CENTRIST,RIGHT,herre,Alessandri Rodriguez
+Chile,6085,Eduardo Frei Montalva,Christian Democratic Party,3 November 1964,3 November 1970,CENTER_LEFT,CENTRIST,herre,Frei Montalva
+Chile,6087,Augusto Pinochet,Military,11 September 1973,11 March 1990,FAR_RIGHT,RIGHT,herre,Pinochet
+Chile,6088,Patricio Aylwin,Christian Democratic Party,11 March 1990,11 March 1994,CENTER_LEFT,CENTRIST,herre,Aylwin
+Chile,6089,Eduardo Frei Ruiz-Tagle,Christian Democratic Party,11 March 1994,11 March 2000,CENTER_LEFT,LEFT,herre,Frei Ruiz-Tagle
+Chile,6090,Ricardo Lagos,Party for Democracy,11 March 2000,11 March 2006,CENTER_LEFT,LEFT,herre,Ricardo Lagos Escobar
+Chile,6091,Michelle Bachelet,Socialist Party,11 March 2006,11 March 2010,CENTER_LEFT,LEFT,herre,Michelle Bachelet
+Chile,6092,Sebastián Piñera,National Renewal,11 March 2010,11 March 2014,CENTER_RIGHT,RIGHT,herre,Sebastian Piñera
+Chile,6093,Michelle Bachelet,Socialist Party,11 March 2014,11 March 2018,CENTER_LEFT,LEFT,herre,Michelle Bachelet
+Chile,6094,Sebastián Piñera,Chile Vamos,11 March 2018,11 March 2022,CENTER_RIGHT,RIGHT,herre,Sebastian Pinera
+Chile,6096,José Antonio Kast,Republican Party,11 March 2026,,FAR_RIGHT,RIGHT,post-2020-self-coded,
+Paraguay,21010,Carlos Antonio López,Independent,13 March 1844,10 September 1862,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21011,Francisco Solano López,Independent,10 September 1862,1 March 1870,FAR_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21012,Cirilo Antonio Rivarola,Brazilian Provisional Government,1 March 1870,31 August 1870,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21014,Cirilo Antonio Rivarola,Independent,1 September 1870,18 December 1871,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21018,Cándido Bareiro,Independent,25 November 1878,4 September 1880,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21027,Juan Bautista Gaona,Liberal Party,19 December 1904,9 December 1905,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21028,Cecilio Báez,Liberal Party,9 December 1905,25 November 1906,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21029,Benigno Ferreira,Liberal Party,25 November 1906,4 July 1908,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21030,Emiliano González Navero,Liberal Party,4 July 1908,25 November 1910,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21031,Manuel Gondra,Liberal Party,25 November 1910,17 January 1911,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21032,Albino Jara,Liberal Party,17 January 1911,5 July 1911,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21033,Liberato Marcial Rojas,Liberal Party,5 July 1911,28 February 1912,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21034,Pedro Peña,Liberal Party,28 February 1912,22 March 1912,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21035,Emiliano González Navero,Liberal Party,22 March 1912,15 August 1912,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21036,Eduardo Schaerer,Liberal Party,15 August 1912,15 August 1916,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21037,Manuel Franco,Liberal Party,15 August 1916,6 June 1919,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21038,José Pedro Montero,Liberal Party,6 June 1919,15 August 1920,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21039,Manuel Gondra,Liberal Party,15 August 1920,7 November 1921,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21040,Eusebio Ayala,Liberal Party,7 November 1921,12 April 1923,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21041,José Eligio Ayala,Liberal Party,12 April 1923,17 March 1924,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21042,Luis Alberto Riart,Liberal Party,17 March 1924,15 August 1924,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21043,José Eligio Ayala,Liberal Party,15 August 1924,15 August 1928,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21044,José Patricio Guggiari,Liberal Party,15 August 1928,15 August 1932,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21045,Eusebio Ayala,Liberal Party,15 August 1932,17 February 1936,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21047,Félix Paiva,Liberal Party,15 August 1937,15 August 1939,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21048,José Félix Estigarribia,Liberal Party,15 August 1939,7 September 1940,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Paraguay,21049,Higinio Morínigo,Independent,7 September 1940,3 June 1948,FAR_RIGHT,RIGHT,herre,Higinio Morínigo
+Paraguay,21050,Juan Manuel Frutos,Colorado Party,3 June 1948,15 August 1948,RIGHT,RIGHT,not-in-herre-kept,
+Paraguay,21052,Raimundo Rolón,Colorado Party,30 January 1949,27 February 1949,RIGHT,RIGHT,not-in-herre-kept,
+Paraguay,21053,Felipe Molas López,Colorado Party,27 February 1949,10 September 1949,RIGHT,RIGHT,not-in-herre-kept,
+Paraguay,21055,Tomás Romero Pereira,Colorado Party,5 May 1954,15 August 1954,RIGHT,RIGHT,not-in-herre-kept,
+Paraguay,21056,Alfredo Stroessner,Colorado Party,15 August 1954,3 February 1989,FAR_RIGHT,RIGHT,herre,Stroessner
+Uruguay,25017,Manuel Oribe,National Party / White Party,1 March 1835,24 October 1838,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Uruguay,25021,Bernardo Prudencio Berro,National Party / White Party,15 February 1852,1 March 1852,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Uruguay,25022,Juan Francisco Giró,National Party / White Party,1 March 1852,25 September 1853,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Uruguay,25028,Bernardo Prudencio Berro,National Party / White Party,1 March 1860,1 March 1864,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Uruguay,25029,Atanasio Cruz Aguirre,National Party / White Party,1 March 1864,15 February 1865,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Uruguay,25030,Tomás Villalba,National Party / White Party,15 February 1865,20 February 1865,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Uruguay,25059,Juan José de Amézaga,Colorado Party,1 March 1943,1 March 1947,CENTRIST,LEFT,herre,Amezaga
+Uruguay,25060,Tomás Berreta,Colorado Party,1 March 1947,2 August 1947,CENTRIST,CENTRIST,not-in-herre-kept,
+Uruguay,25061,Luis Batlle Berres,Colorado Party,2 August 1947,1 March 1951,CENTRIST,LEFT,herre,Batlle Berres
+Uruguay,25062,Andres Martínez Trueba,Colorado Party,1 March 1951,1 March 1952,CENTRIST,LEFT,herre,Martinez Trueba
+Uruguay,25063,National Council of Government,National Council of Government,1 March 1952,1 March 1967,CENTRIST,CENTRIST,herre-different-leader-kept,Batlle Berres / [Collective Body]; Beltran / [Collective Body]; Crespo / [Collective Body]; Echegoyen / [Collective Body]; Fisher / [Collective Body]; Giannattasio / [Collective Body]; Haedo / [Collective Body]; Harrison / [Collective Body]; Heber Usher / [Collective Body]; Lezama / [Collective Body]; Martinez Trueba / [Collective Body]; Nardone / [Collective Body]; Zubiria / [Collective Body]
+Uruguay,25064,Óscar Diego Gestido,Colorado Party,1 March 1967,6 December 1967,CENTRIST,CENTRIST,not-in-herre-kept,
+Uruguay,25065,Jorge Pacheco,Colorado Party,6 December 1967,1 March 1972,CENTRIST,RIGHT,herre,Pacheco Areco
+Uruguay,25066,Juan María Bordaberry,Colorado Party / Civic-Military Dictatorship,1 March 1972,12 June 1976,FAR_RIGHT,RIGHT,herre,Bordaberry
+Uruguay,25067,Alberto Demicheli,Colorado Party / Civic-Military Dictatorship,12 June 1976,1 September 1976,FAR_RIGHT,RIGHT,not-in-herre-kept,
+Uruguay,25068,Aparicio Méndez,National Party / White Party / Civic-Military Dictatorship,1 September 1976,1 September 1981,FAR_RIGHT,RIGHT,herre,Mendez Manfredini
+Uruguay,25069,Gregorio Álvarez,Independent - Armed Forces of Uruguay,1 September 1981,12 February 1985,FAR_RIGHT,RIGHT,herre,Alvarez Armalino
+Uruguay,25070,Rafael Addiego,Civic Union Party,12 February 1985,1 March 1985,RIGHT,RIGHT,not-in-herre-kept,
+Uruguay,25072,Luis Alberto Lacalle,National Party / White Party,1 March 1990,1 March 1995,CENTER_RIGHT,RIGHT,herre,Lacalle de Herrera
+Uruguay,25074,Jorge Batlle,Colorado Party,1 March 2000,1 March 2005,CENTRIST,RIGHT,herre,Jorge Batlle
+Uruguay,25078,Luis Lacalle Pou,National Party / White Party,1 March 2020,1 March 2025,CENTER_RIGHT,RIGHT,herre,Luis Pou
+Cuba,9005,José Miguel Gómez,Liberal Party,28 January 1909,20 May 1913,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Cuba,9010,Carlos Manuel de Céspedes y Quesada,Liberal Party,13 August 1933,5 September 1933,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Cuba,9022,Fulgencio Batista,Progressive Action Party,10 March 1952,14 August 1954,FAR_RIGHT,RIGHT,herre,Batista
+Cuba,9025,Anselmo Alliegro y Milá,Progressive Action Party,1 January 1959,2 January 1959,RIGHT,RIGHT,not-in-herre-kept,
+Cuba,9026,Carlos Manuel Piedra,Progressive Action Party,2 January 1959,3 January 1959,RIGHT,RIGHT,not-in-herre-kept,
+Cuba,9027,Manuel Urrutia Lleó,Independent,3 January 1959,18 July 1959,CENTRIST,CENTRIST,not-in-herre-kept,
+Cuba,9028,Fidel Castro,Communist Party,18 July 1959,24 February 2008,FAR_LEFT,LEFT,herre,Castro
+Cuba,9029,Raúl Castro,Communist Party,24 February 2008,19 April 2018,FAR_LEFT,LEFT,herre,Raul Castro
+Cuba,9030,Miguel Díaz-Canel,Communist Party,19 April 2018,,FAR_LEFT,LEFT,herre,Miguel Diaz-Canel Bermudez (hog)
+Haiti,15018,Jean-Nicolas Nissage Saget,Liberal Party,27 December 1869,14 May 1874,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Haiti,15021,Pierre Théoma Boisrond-Canal,Liberal Party,23 April 1876,26 July 1879,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Haiti,15024,Pierre Théoma Boisrond-Canal,Liberal Party,10 August 1888,16 October 1888,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Haiti,15025,François Denys Légitime,Liberal Party,16 October 1888,23 August 1889,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Haiti,15029,Pierre Théoma Boisrond-Canal,Liberal Party,12 May 1902,21 December 1902,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Haiti,15031,François C. Antoine Simon,Liberal Party,6 December 1908,15 August 1911,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Haiti,15042,Élie Lescot,Liberal Party,15 May 1941,11 January 1946,CENTER_LEFT,RIGHT,herre,Lescot
+Haiti,15043,Franck Lavaud,Military,11 January 1946,16 August 1946,MILITARY,MILITARY,not-in-herre-kept,
+Haiti,15044,Dumarsais Estimé,Independent,16 August 1946,10 May 1950,CENTRIST,LEFT,herre,Estime
+Haiti,15045,Franck Lavaud,Military,10 May 1950,6 December 1950,MILITARY,MILITARY,not-in-herre-kept,
+Haiti,15046,Paul Magloire,Peasant Worker Movement,6 December 1950,12 December 1956,CENTRIST,RIGHT,herre,Magloire
+Haiti,15048,Franck Sylvain,Independent,7 February 1957,2 April 1957,CENTRIST,CENTRIST,not-in-herre-kept,
+Haiti,15049,Executive Government Council,Independent,2 April 1957,25 May 1957,CENTRIST,CENTRIST,not-in-herre-kept,
+Haiti,15050,Daniel Fignolé,Peasant Worker Movement,25 May 1957,14 June 1957,CENTRIST,CENTRIST,not-in-herre-kept,
+Haiti,15051,Antonio Thrasybule Kébreau,Military,14 June 1957,22 October 1957,MILITARY,MILITARY,not-in-herre-kept,
+Haiti,15052,François Duvalier,National Unity Party,22 October 1957,21 April 1971,FAR_RIGHT,RIGHT,herre,"Duvalier, Francois"
+Haiti,15053,Jean-Claude Duvalier,National Unity Party,21 April 1971,7 February 1986,FAR_RIGHT,RIGHT,herre,"Duvalier, Jean-Claude"
+Haiti,15055,Leslie Manigat,Rally of Progressive National Democrats,7 February 1988,20 June 1988,CENTER_RIGHT,RIGHT,not-in-herre-kept,
+Haiti,15056,Henri Namphy,Armed Forces of Haiti,20 June 1988,17 September 1988,CENTRIST,CENTRIST,not-in-herre-kept,
+Haiti,15057,Prosper Avril,Armed Forces of Haiti,17 September 1988,10 March 1990,FAR_RIGHT,RIGHT,herre,Avril
+Haiti,15058,Hérard Abraham,Armed Forces of Haiti,10 March 1990,13 March 1990,CENTRIST,CENTRIST,not-in-herre-kept,
+Haiti,15060,Jean-Bertrand Aristide,Struggling People's Organization,7 February 1991,29 September 1991,CENTER_LEFT,LEFT,not-in-herre-kept,
+Haiti,15061,Raoul Cédras,Armed Forces of Haiti,29 September 1991,8 October 1991,FAR_RIGHT,RIGHT,not-in-herre-kept,
+Haiti,15062,Joseph Nérette,Independent,8 October 1991,19 June 1992,CENTRIST,CENTRIST,herre-different-leader-kept,Cedras / Jean-Jacques Honorat
+Haiti,15064,Jean-Bertrand Aristide,Struggling People's Organization,15 June 1993,12 May 1994,CENTER_LEFT,LEFT,herre-different-leader-kept,Cedras / Robert Malval
+Haiti,15065,Émile Jonassaint,Independent,12 May 1994,12 October 1994,CENTRIST,CENTRIST,not-in-herre-kept,
+Haiti,15066,Jean-Bertrand Aristide,Struggling People's Organization,12 October 1994,7 February 1996,CENTER_LEFT,LEFT,herre,Aristide
+Haiti,15067,René Préval,Fanmi Lavalas,7 February 1996,7 February 2001,CENTER_LEFT,LEFT,herre,Preval
+Haiti,15068,Jean-Bertrand Aristide,Fanmi Lavalas,7 February 2001,29 February 2004,CENTER_LEFT,LEFT,herre,Aristide
+Haiti,15069,Boniface Alexandre,Independent,29 February 2004,14 May 2006,CENTRIST,RIGHT,herre,Boniface Alexandre
+Haiti,15070,René Préval,Lespwa / Inite,14 May 2006,14 May 2011,CENTER_LEFT,LEFT,herre,Preval
+Haiti,15071,Michel Martelly,Repons Peyizan,14 May 2011,7 February 2016,CENTER_RIGHT,RIGHT,herre,Martelly
+Haiti,15072,Council of Ministers & Prime Minister Evans Paul,Independent,7 February 2016,14 February 2016,CENTRIST,CENTRIST,not-in-herre-kept,
+Haiti,15073,Jocelerme Privert,Inite,14 February 2016,7 February 2017,CENTER_LEFT,LEFT,herre,Jocelerme Privert
+Haiti,15074,Jovenel Moïse,Haitian Tèt Kale Party,7 February 2017,7 July 2021,CENTER_RIGHT,RIGHT,herre,Jovenel Moise
+Haiti,15077,Transitional Presidential Council - Edgard Leblanc Fils,Struggling People's Organization,24 April 2024,7 October 2024,CENTER_LEFT,LEFT,post-2020-self-coded,
+Haiti,15078,Transitional Presidential Council - Leslie Voltaire,Fanmi Lavalas,7 October 2024,7 March 2025,CENTER_LEFT,LEFT,post-2020-self-coded,
+Haiti,15079,Transitional Presidential Council - Fritz Jean,Inite,7 March 2025,7 August 2025,CENTER_LEFT,LEFT,post-2020-self-coded,
+Dominican Republic,10062,Horacio Vásquez,Red Party,30 August 1899,15 November 1899,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Dominican Republic,10064,Horacio Vásquez,Red Party,2 May 1902,23 April 1903,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Dominican Republic,10066,Carlos Felipe Morales Languasco,Red Party,24 November 1903,25 December 1905,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Dominican Republic,10068,Ramón Cáceres,Red Party,29 December 1905,19 November 1911,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Dominican Republic,10076,Horacio Vásquez,Red Party,24 July 1924,3 March 1930,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Dominican Republic,10077,Rafael Trujillo,Dominican Party,3 March 1930,30 May 1961,FAR_RIGHT,RIGHT,herre,Rafel Trujillo
+Dominican Republic,10078,Joaquín Balaguer,Dominican Party,30 May 1961,1 January 1962,FAR_RIGHT,RIGHT,herre,Balaguer
+Dominican Republic,10079,Civic-Military Council,Independent,1 January 1962,18 January 1962,CENTRIST,CENTRIST,not-in-herre-kept,
+Dominican Republic,10080,Rafael Bonnelly,Dominican Revolutionary Party,18 January 1962,27 February 1963,CENTER_LEFT,RIGHT,herre,Filiberto Bonnelly
+Dominican Republic,10081,Juan Bosch,Dominican Revolutionary Party,27 February 1963,25 September 1963,CENTER_LEFT,LEFT,not-in-herre-kept,
+Dominican Republic,10082,Víctor Elby Viñas Román,Independent,25 September 1963,26 September 1963,CENTRIST,CENTRIST,not-in-herre-kept,
+Dominican Republic,10083,Triumvirate,Independent,26 September 1963,25 April 1965,CENTRIST,CENTRIST,herre-different-leader-kept,Cabral / [Collective Body]
+Dominican Republic,10084,José Rafael Molina Ureña,Independent,25 April 1965,7 May 1965,CENTRIST,CENTRIST,not-in-herre-kept,
+Dominican Republic,10085,Antonio Imbert,Independent,7 May 1965,3 September 1965,CENTRIST,CENTRIST,not-in-herre-kept,
+Dominican Republic,10086,Héctor Rafael García-Godoy Cáceres,Independent,3 September 1965,1 July 1966,CENTRIST,RIGHT,herre,Godoy
+Dominican Republic,10087,Joaquín Balaguer,Dominican Party,1 July 1966,16 August 1978,FAR_RIGHT,RIGHT,herre,Balaguer
+Dominican Republic,10088,Silvestre Antonio Guzmán Fernández,Dominican Revolutionary Party,16 August 1978,4 July 1982,CENTER_LEFT,LEFT,herre,Guzman Fernandez
+Dominican Republic,10089,Jacobo Majluta Azar,Dominican Revolutionary Party,4 July 1982,16 August 1982,CENTER_LEFT,LEFT,not-in-herre-kept,
+Dominican Republic,10090,Salvador Jorge Blanco,Dominican Revolutionary Party,16 August 1982,16 August 1986,CENTER_LEFT,LEFT,herre,Blanco
+Dominican Republic,10091,Joaquín Balaguer,Dominican Party,16 August 1986,16 August 1996,FAR_RIGHT,RIGHT,herre,Balaguer
+Dominican Republic,10092,Leonel Fernández,Dominican Liberation Party,16 August 1996,16 August 2000,CENTER_LEFT,CENTRIST,herre,Fernandez Reyna
+Dominican Republic,10094,Leonel Fernández,Dominican Liberation Party,16 August 2004,16 August 2012,CENTER_LEFT,CENTRIST,herre,Fernandez Reyna
+Dominican Republic,10095,Danilo Medina,Dominican Liberation Party,16 August 2012,16 August 2020,CENTER_LEFT,CENTRIST,herre,Medina
+Dominican Republic,10096,Luis Abinader,Modern Dominican Revolutionary Party,16 August 2020,,CENTRIST,LEFT,herre,Luis Abinader
+Trinidad and Tobago,24002,Sir Solomon Hochoy,Independent,31 August 1962,15 September 1972,CENTRIST,CENTRIST,herre-different-leader-kept,Williams / Eric Eustace Williams
+Trinidad and Tobago,24003,Sir Ellis Clarke,Independent,15 September 1972,20 March 1987,CENTRIST,CENTRIST,herre-different-leader-kept,Chambers / George Michael Chambers; Robinson / Arthur Napoleon Raymond Robinson; Williams / Eric Eustace Williams
+Trinidad and Tobago,24004,Noor Hassanali,Independent,20 March 1987,18 March 1997,CENTRIST,CENTRIST,herre-different-leader-kept,Manning / Patrick Augustus Mervyn Manning; Panday / Basdeo Panday; Robinson / Arthur Napoleon Raymond Robinson
+Trinidad and Tobago,24005,A. N. R. Robinson,"People's National Movement, Democratic Action Congress, National Alliance for Reconstruction",18 March 1997,17 March 2003,CENTRIST,CENTRIST,herre-different-leader-kept,Manning / Patrick Augustus Mervyn Manning; Panday / Basdeo Panday
+Trinidad and Tobago,24006,George Maxwell Richards,Independent,17 March 2003,18 March 2013,CENTRIST,CENTRIST,herre-different-leader-kept,Kamla Persad-Bissessar / Kamla Persad-Bissessar; Manning / Patrick Augustus Mervyn Manning
+Trinidad and Tobago,24007,Anthony Carmona,Independent,18 March 2013,19 March 2018,CENTRIST,CENTRIST,herre-different-leader-kept,Kamla Persad-Bissessar / Kamla Persad-Bissessar; Keith Rowley / Keith Christopher Rowley
+Trinidad and Tobago,24008,Paula-Mae Weekes,Independent,19 March 2018,20 March 2023,CENTRIST,CENTRIST,herre-different-leader-kept,Keith Rowley / Keith Christopher Rowley
+Puerto Rico,26126,Theodore Roosevelt,Republican Party,1901-09-14T00:00:00.000Z,1909-03-04T00:00:00.000Z,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Puerto Rico,26127,William Howard Taft,Republican Party,1909-03-04T00:00:00.000Z,1913-03-04T00:00:00.000Z,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Puerto Rico,26128,Woodrow Wilson,Democratic Party,1913-03-04T00:00:00.000Z,1921-03-04T00:00:00.000Z,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Puerto Rico,26129,Warren G. Harding,Republican Party,1921-03-04T00:00:00.000Z,1923-08-02T00:00:00.000Z,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Puerto Rico,26130,Calvin Coolidge,Republican Party,1923-08-02T00:00:00.000Z,1929-03-04T00:00:00.000Z,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Puerto Rico,26131,Herbert Hoover,Republican Party,1929-03-04T00:00:00.000Z,1933-03-04T00:00:00.000Z,CENTER_RIGHT,RIGHT,pre-1945-collapsed,
+Puerto Rico,26132,Franklin D. Roosevelt,Democratic Party,1933-03-04T00:00:00.000Z,1945-04-12T00:00:00.000Z,CENTER_LEFT,LEFT,pre-1945-collapsed,
+Puerto Rico,26133,Harry S. Truman,Democratic Party,1945-04-12T00:00:00.000Z,1953-01-20T00:00:00.000Z,CENTER_LEFT,LEFT,not-in-herre-kept,
+Puerto Rico,26134,Dwight D. Eisenhower,Republican Party,1953-01-20T00:00:00.000Z,1961-01-20T00:00:00.000Z,CENTER_RIGHT,RIGHT,not-in-herre-kept,
+Puerto Rico,26135,John F. Kennedy,Democratic Party,1961-01-20T00:00:00.000Z,1963-11-22T00:00:00.000Z,CENTER_LEFT,LEFT,not-in-herre-kept,
+Puerto Rico,26136,Lyndon B. Johnson,Democratic Party,1963-11-22T00:00:00.000Z,1969-01-20T00:00:00.000Z,CENTER_LEFT,LEFT,not-in-herre-kept,
+Puerto Rico,26137,Richard Nixon,Republican Party,1969-01-20T00:00:00.000Z,1974-08-09T00:00:00.000Z,CENTER_RIGHT,RIGHT,not-in-herre-kept,
+Puerto Rico,26138,Gerald Ford,Republican Party,1974-08-09T00:00:00.000Z,1977-01-20T00:00:00.000Z,CENTER_RIGHT,RIGHT,not-in-herre-kept,
+Puerto Rico,26139,Jimmy Carter,Democratic Party,1977-01-20T00:00:00.000Z,1981-01-20T00:00:00.000Z,CENTER_LEFT,LEFT,not-in-herre-kept,
+Puerto Rico,26140,Ronald Reagan,Republican Party,1981-01-20T00:00:00.000Z,1989-01-20T00:00:00.000Z,RIGHT,RIGHT,not-in-herre-kept,
+Puerto Rico,26141,George H. W. Bush,Republican Party,1989-01-20T00:00:00.000Z,1993-01-20T00:00:00.000Z,CENTER_RIGHT,RIGHT,not-in-herre-kept,
+Puerto Rico,26142,Bill Clinton,Democratic Party,1993-01-20T00:00:00.000Z,2001-01-20T00:00:00.000Z,CENTER_LEFT,LEFT,not-in-herre-kept,
+Puerto Rico,26143,George W. Bush,Republican Party,2001-01-20T00:00:00.000Z,2009-01-20T00:00:00.000Z,RIGHT,RIGHT,not-in-herre-kept,
+Puerto Rico,26144,Barack Obama,Democratic Party,2009-01-20T00:00:00.000Z,2017-01-20T00:00:00.000Z,CENTER_LEFT,LEFT,not-in-herre-kept,
+Puerto Rico,26145,Donald Trump,Republican Party,2017-01-20T00:00:00.000Z,2021-01-20T00:00:00.000Z,FAR_RIGHT,RIGHT,not-in-herre-kept,
+Puerto Rico,26146,Joe Biden,Democratic Party,2021-01-20T00:00:00.000Z,2025-01-20T00:00:00.000Z,CENTER_LEFT,LEFT,post-2020-self-coded,
+Puerto Rico,26147,Donald Trump,Republican Party,2025-01-20T00:00:00.000Z,,FAR_RIGHT,RIGHT,post-2020-self-coded,
+Puerto Rico,26048,William McKinley,Republican Party,1898-10-18T00:00:00.000Z,1901-09-14T00:00:00.000Z,CENTER_RIGHT,RIGHT,pre-1945-collapsed,

@@ -1,0 +1,389 @@
+country,seed_name,party,seed,gli,dpi,vparty,years,gli_leader_names,name_match
+Argentina,Edelmiro Julián Farrell,Argentine Armed Forces,right,left,no data,No data,1945-1945,Farrell,True
+Argentina,Juan Perón,Justicialist Party / Peronist,right,left,no data,left,1946-1954,Peron,True
+Argentina,Pedro Eugenio Aramburu,Argentine Armed Forces,right,right,no data,No data,1955-1957,Aramburu,True
+Argentina,Arturo Frondizi,Intransigent Radical Civic Union,left,center,no data,center,1958-1961,Frondizi,True
+Argentina,José María Guido,Intransigent Radical Civic Union,left,center,no data,center,1962-1962,Guido,True
+Argentina,Arturo Umberto Illia,People's Radical Civic Union,center,center,no data,No data,1963-1965,Arturo Illia,True
+Argentina,Juan Carlos Onganía,Argentine Armed Forces,right,right,no data,No data,1966-1969,Ongania,True
+Argentina,Roberto M. Levingston,Argentine Armed Forces,right,right,no data,No data,1970-1970,Levingston,True
+Argentina,Alejandro Agustín Lanusse,Argentine Armed Forces,right,right,no data,No data,1971-1972,Lanusse,True
+Argentina,Juan Perón,Justicialist Party / Peronist,right,left,no data,left,1973-1973,Peron,True
+Argentina,Isabel Perón,Justicialist Party / Peronist,right,left,left,left,1974-1975,"Peron, Isabel",True
+Argentina,Jorge Rafael Videla,Argentine Armed Forces,right,right,no information,No data,1976-1980,Videla,True
+Argentina,Leopoldo Galtieri,Argentine Armed Forces,right,right,no information,No data,1981-1981,Galtieri,True
+Argentina,Reynaldo Bignone,Argentine Armed Forces,right,right,no information,No data,1982-1982,Bignone,True
+Argentina,Raúl Alfonsín,Radical Civic Union,left,left,center,left,1983-1988,Alfonsin,True
+Argentina,Carlos Saúl Menem Akil,Justicialist Party / Peronist,right,right,right,right,1989-1998,Menem,True
+Argentina,Fernando de la Rúa,"Alliance for Work, Justice and Education",right,center,center,center,1999-2000,de la Rua,False
+Argentina,Eduardo Camaño,Justicialist Party / Peronist,center,left,right,right,2001-2001,Adolfo Rodriguez Saa,False
+Argentina,Eduardo Duhalde,Justicialist Party / Peronist,left,left,right,right,2002-2002,Eduardo Duhalde,True
+Argentina,Néstor Kirchner,Justicialist Party / Peronist,left,left,left,center,2003-2006,Nestor Kirchner,True
+Argentina,Cristina Fernández de Kirchner,Justicialist Party / Peronist,left,left,left,center,2007-2014,Fernandez de Kirchner,True
+Argentina,Mauricio Macri,Republican Proposal,right,right,right,right,2015-2018,Mauricio Macri,True
+Argentina,Alberto Fernández,Justicialist Party / Peronist,left,left,left,center,2019-2020,Fernandez,True
+Bolivia,Gualberto Villarroel,Armed Forces of Bolivia,right,left,no data,right,1945-1945,Villarroel,True
+Bolivia,Tomás Monje,Independent,center,left,no data,No data,1946-1946,Gutierrez,False
+Bolivia,Enrique Hertzog,Republican Socialist Unity Party,right,right,no data,No data,1947-1948,Herzog,False
+Bolivia,Mamerto Urriolagoitía,Republican Socialist Unity Party,right,right,no data,No data,1949-1950,Urriolagoitia,True
+Bolivia,Hugo Ballivián,Armed Forces of Bolivia,right,right,no data,No data,1951-1951,Ballivian Rojas,True
+Bolivia,Víctor Paz Estenssoro I,Revolutionary Nationalist Party,right,left,no data,right,1952-1955,Paz Estenssoro,True
+Bolivia,Hernán Siles Zuazo,Revolutionary Nationalist Party,right,left,no data,right,1956-1959,Siles Zuazo,True
+Bolivia,Víctor Paz Estenssoro II,Revolutionary Nationalist Party,right,left,no data,right,1960-1963,Paz Estenssoro,True
+Bolivia,René Barrientos,Armed Forces of Bolivia,right,right,no data,No data,1964-1965,Barrientos Ortuna,True
+Bolivia,René Barrientos,Armed Forces of Bolivia - Popular Christian,right,right,no data,No data,1966-1968,Barrientos Ortuna,True
+Bolivia,Alfredo Ovando Candía,Armed Forces of Bolivia - Nationalist,right,right,no data,No data,1969-1969,Ovando Candia,True
+Bolivia,Juan José Torres,Armed Forces of Bolivia - Nationalist,right,left,no data,No data,1970-1970,Torres,True
+Bolivia,Hugo Banzer I,Armed Forces of Bolivia,right,right,right,No data,1971-1977,Banzer Suarez,True
+Bolivia,David Padilla,Armed Forces of Bolivia,right,left,left,No data,1978-1978,Padilla Aranciba,True
+Bolivia,Lidia Gueiler,Revolutionary Party of the Nationalist Left,left,left,no information,No data,1979-1979,Lidia Gueiler Tejada,True
+Bolivia,Luis García Meza,Armed Forces of Bolivia,right,right,no information,No data,1980-1980,Garcia Meza Tejada,True
+Bolivia,Celso Torrelio,Armed Forces of Bolivia,right,right,no information,No data,1981-1981,Torrelio Villa,True
+Bolivia,Hernán Siles Zuazo,Leftwing Revolutionary Nationalist Movement,left,left,left,left,1982-1984,Siles Zuazo,True
+Bolivia,Víctor Paz Estenssoro III,Revolutionary Nationalist Movement,right,right,right,right,1985-1988,Paz Estenssoro,True
+Bolivia,Jaime Paz Zamora,Leftwing Revolutionary Nationalist Movement,left,left,left,left,1989-1992,Paz Zamora,True
+Bolivia,Gonzalo Sánchez de Lozada I,Revolutionary Nationalist Movement,right,right,center,right,1993-1996,Gonzalo Sanchez de Lozada,True
+Bolivia,Hugo Banzer,Nationalist Democratic Action Party,right,right,right,right,1997-2000,Banzer Suarez,True
+Bolivia,Jorge Quiroga,Nationalist Democratic Action Party,right,right,right,right,2001-2001,Jorge Quiroga Ramirez,True
+Bolivia,Gonzalo Sánchez de Lozada II,Revolutionary Nationalist Movement,right,right,center,right,2002-2002,Gonzalo Sanchez de Lozada,True
+Bolivia,Carlos Diego Mesa Gisbert,Independent,center,center,center,No data,2003-2004,Carlos Mesa,True
+Bolivia,Eduardo Rodríguez Veltzé,Independent,center,center,left,No data,2005-2005,Enrique Rodriguez,True
+Bolivia,Evo Morales,Movement for Socialism,left,left,left,left,2006-2018,Juan Morales,True
+Bolivia,Jeanine Áñez,Social Democratic Movement,right,right,left,No data,2019-2019,Anez,True
+Bolivia,Luis Arce,Movement for Socialism,left,left,no data,left,2020-2020,Arce,True
+Brazil,José Linhares,Independent,center,no information,no data,No data,1945-1945,Linhares,True
+Brazil,Eurico Gaspar Dutra,Social Democratic Party,right,right,no data,No data,1946-1950,Dutra,True
+Brazil,Getúlio Vargas,Brazilian Labour Party,right,left,no data,No data,1951-1953,Vargas,True
+Brazil,João Café Filho,Social Progressive Party,right,left,no data,No data,1954-1954,Cafe Filho,True
+Brazil,Nereu Ramos,Social Democratic Party,right,right,no data,No data,1955-1955,Oliveria Ramos,True
+Brazil,Juscelino Kubitschek,Social Democratic Party,right,right,no data,No data,1956-1960,Kubitschek,True
+Brazil,João Goulart,Brazilian Labour Party,left,left,no data,No data,1961-1963,Goulart,True
+Brazil,Alencar Castelo Branco,National Renewal Alliance,right,right,no data,No data,1964-1966,Castello Branco,True
+Brazil,Artur da Costa e Silva,National Renewal Alliance,right,right,no data,right,1967-1968,Costa de Silva,True
+Brazil,Emílio Garrastazu Médici,National Renewal Alliance,right,right,no data,right,1969-1973,Medici,True
+Brazil,Ernesto Geisel,National Renewal Alliance,right,right,right,right,1974-1978,Geisel,True
+Brazil,João Figueiredo,Democratic Social Party,right,right,right,right,1979-1984,Figueiredo,True
+Brazil,José Sarney,Brazilian Democratic Movement,left,right,right,right,1985-1989,Sarnay,False
+Brazil,Fernando Collor de Mello,Christian Labour Party,right,right,right,No data,1990-1991,Mello,True
+Brazil,Itamar Augusto Cautiero Franco,Brazilian Democratic Movement,left,center,right,center,1992-1994,"Franco, Itamar",True
+Brazil,Fernando Henrique Cardoso,Brazilian Social Democracy Party,center,center,left,right,1995-2002,Cardoso,True
+Brazil,Luiz Inácio Lula da Silva,Workers' Party,left,left,left,left,2003-2010,Lula da Silva,True
+Brazil,Dilma Rousseff,Workers' Party,left,left,left,left,2011-2015,Rousseff,True
+Brazil,Michel Temer,Brazilian Democratic Movement,right,right,center,right,2016-2018,Temer,True
+Brazil,Jair Bolsonaro,"Social Liberal Party Brazil, Independent, Liberal Party",right,right,right,right,2019-2020,Bolsonaro,True
+Chile,Juan Antonio Ríos,Radical Party,left,left,no data,No data,1945-1945,Rios Morales,True
+Chile,Gabriel González Videla,Radical Party,left,left,no data,No data,1946-1951,Gonzalez Videla,True
+Chile,Carlos Ibáñez del Campo,Independent,center,left,no data,No data,1952-1957,Ibanez Campo,True
+Chile,Jorge Alessandri,Independent,center,right,no data,No data,1958-1963,Alessandri Rodriguez,True
+Chile,Eduardo Frei Montalva,Christian Democratic Party,left,center,no data,center,1964-1969,Frei Montalva,True
+Chile,Salvador Allende,Socialist Party,left,left,no data,left,1970-1972,Allende,True
+Chile,Augusto Pinochet,Military,right,right,right,No data,1973-1989,Pinochet,True
+Chile,Patricio Aylwin,Christian Democratic Party,left,center,center,No data,1990-1993,Aylwin,True
+Chile,Eduardo Frei Ruiz-Tagle,Christian Democratic Party,left,left,left,No data,1994-1999,Frei Ruiz-Tagle,True
+Chile,Ricardo Lagos,Party for Democracy,left,left,left,No data,2000-2005,Ricardo Lagos Escobar,True
+Chile,Michelle Bachelet,Socialist Party,left,left,left,No data,2006-2009,Michelle Bachelet,True
+Chile,Sebastián Piñera,National Renewal,right,right,center,right,2010-2013,Sebastian Piñera,True
+Chile,Michelle Bachelet,Socialist Party,left,left,no data,left,2014-2017,Michelle Bachelet,True
+Chile,Sebastián Piñera,Chile Vamos,right,right,no data,right,2018-2020,Sebastian Pinera,True
+Colombia,Alfonso López Pumarejo,Colombian Liberal Party,center,center,no data,left,1945-1945,Lleras Camargo,False
+Colombia,Mariano Ospina Pérez,Colombian Conservative Party,right,right,no data,right,1946-1949,Ospina Perez,True
+Colombia,Laureano Gómez,Colombian Conservative Party,right,right,no data,right,1950-1950,Laureanco Gomez,True
+Colombia,Roberto Urdaneta Arbeláez,Colombian Conservative Party,right,right,no data,right,1951-1952,Roberto Urdaneta Arbelaez,True
+Colombia,Gustavo Rojas Pinilla,National Popular Alliance,right,left,no data,No data,1953-1956,Rojas Pinillia,True
+Colombia,Military Junta,Military,right,no information,no data,No data,1957-1957,Paris,False
+Colombia,Alberto Lleras Camargo,Colombian Liberal Party,center,center,no data,left,1958-1961,Lleras Camargo,True
+Colombia,Guillermo León Valencia,Colombian Conservative Party,right,right,no data,right,1962-1965,Guillermo-Leon,True
+Colombia,Carlos Lleras Restrepo,Colombian Liberal Party,center,center,no data,left,1966-1969,Lleras Restropo,True
+Colombia,Misael Pastrana Borrero,Colombian Conservative Party,right,right,no data,right,1970-1973,Pastrana Borrero,True
+Colombia,Alfonso López Michelsen,Colombian Liberal Party,center,center,center,center,1974-1977,Lopez Michelsen,True
+Colombia,Julio César Turbay Ayala,Colombian Liberal Party,center,center,center,center,1978-1981,Turbay,True
+Colombia,Belisario Betancur Cuartas,Colombian Conservative Party,right,right,right,right,1982-1985,Betancur,True
+Colombia,Virgilio Barco Vargas,Colombian Liberal Party,center,center,center,left,1986-1989,Vargas,True
+Colombia,César Gaviria,Colombian Liberal Party,center,center,center,center,1990-1993,César Gaviria Trujillo,True
+Colombia,Ernesto Samper Pizano,Colombian Liberal Party,center,center,center,left,1994-1997,Pizano,True
+Colombia,Andrés Pastrana Arango,Colombian Conservative Party,right,right,right,right,1998-2001,Arango,True
+Colombia,Álvaro Uribe,Colombia First,right,right,no information,right,2002-2009,Alvaro Uribe Velez,True
+Colombia,Juan Manuel Santos Calderón,Union Party for the People,center,center,no information,center,2010-2017,Santos Calderon,True
+Colombia,Iván Duque Márquez,Democratic Center,right,right,right,right,2018-2020,Ivan Duque,True
+Costa Rica,Teodoro Picado Michalski,National Republican Party,right,left,no data,No data,1945-1947,Picado Michalski,True
+Costa Rica,José Figueres Ferrer,National Liberation Party,left,left,no data,No data,1948-1948,Figueres Ferrer,True
+Costa Rica,Otilio Ulate Blanco,National Union Party,right,right,no data,No data,1949-1952,Otilia Ulate,True
+Costa Rica,José Figueres Ferrer,National Liberation Party,left,left,no data,left,1953-1957,Figueres Ferrer,True
+Costa Rica,Mario Echandi Jimenéz,National Unification Party,right,right,no data,No data,1958-1961,Echandi Jimenez,True
+Costa Rica,Francisco Orlich,National Liberation Party,left,left,no data,left,1962-1965,Orlich,True
+Costa Rica,Joaquín Trejos,National Unification Party,right,right,no data,No data,1966-1969,Trejos,True
+Costa Rica,José Figueres Ferrer,National Liberation Party,left,left,no data,left,1970-1973,Figueres Ferrer,True
+Costa Rica,Daniel Oduber Quirós,National Liberation Party,left,left,left,left,1974-1977,"Quiros, Daniel",True
+Costa Rica,Rodrigo Carazo Odio,Unity Party,right,right,right,No data,1978-1981,Carazo Odio,True
+Costa Rica,Luis Alberto Monge,National Liberation Party,left,left,left,left,1982-1985,Monge Alverez,True
+Costa Rica,Óscar Arias,National Liberation Party,left,left,left,right,1986-1989,Arias,True
+Costa Rica,Rafael Ángel Calderón Fournier,Social Christian Unity Party,right,right,right,right,1990-1993,Calderon Fournier,True
+Costa Rica,José María Figueres Olsen,National Liberation Party,left,left,left,right,1994-1997,Figueres Olsen,True
+Costa Rica,Miguel Ángel Rodríguez,Social Christian Unity Party,right,right,right,right,1998-2001,Rodriguez Echeverria,True
+Costa Rica,Abel Pacheco de La Espriella,Social Christian Unity Party,right,right,right,right,2002-2005,de la Espriella,True
+Costa Rica,Óscar Arias,National Liberation Party,left,left,left,right,2006-2009,Arias,True
+Costa Rica,Laura Chinchilla,National Liberation Party,left,left,left,center,2010-2013,Laura Chinchilla Miranda,True
+Costa Rica,Luis Guillermo Solís,Citizens' Action Party,left,left,left,center,2014-2017,Solis Rivera,True
+Costa Rica,Carlos Alvarado Quesada,Citizens' Action Party,left,left,left,center,2018-2020,Carlos Alvarado Quesada,True
+Cuba,Ramón Grau,Authentic Party,left,left,no data,No data,1945-1947,Grau San Martin,True
+Cuba,Carlos Prío Socarrás,Authentic Party,left,left,no data,No data,1948-1951,Prio Socarres,True
+Cuba,Fulgencio Batista,Progressive Action Party,right,right,no data,No data,1952-1953,Batista,True
+Cuba,Andrés Domingo del Castillo,Progressive Action Party,right,right,no data,No data,1954-1954,Batista,False
+Cuba,Fulgencio Batista,Progressive Action Party,right,right,no data,No data,1955-1958,Batista,True
+Cuba,Fidel Castro,Communist Party,left,left,left,left,1959-2007,Castro,True
+Cuba,Raúl Castro,Communist Party,left,left,left,left,2008-2017,Raul Castro,True
+Cuba,Miguel Díaz-Canel,Communist Party,left,left,left,left,2018-2020,Raul Castro,False
+Dominican Republic,Rafael Trujillo,Dominican Party,right,right,no data,No data,1945-1960,Rafel Trujillo,True
+Dominican Republic,Joaquín Balaguer,Dominican Party,right,right,no data,No data,1961-1961,Balaguer,True
+Dominican Republic,Rafael Bonnelly,Dominican Revolutionary Party,left,right,no data,No data,1962-1962,Filiberto Bonnelly,True
+Dominican Republic,Triumvirate,Independent,center,right,no data,No data,1963-1964,Cabral,False
+Dominican Republic,Héctor Rafael García-Godoy Cáceres,Independent,center,right,no data,right,1965-1965,Godoy,True
+Dominican Republic,Joaquín Balaguer,Dominican Party,right,right,no data,right,1966-1977,Balaguer,True
+Dominican Republic,Silvestre Antonio Guzmán Fernández,Dominican Revolutionary Party,left,left,left,left,1978-1981,Guzman Fernandez,True
+Dominican Republic,Salvador Jorge Blanco,Dominican Revolutionary Party,left,left,left,left,1982-1985,Blanco,True
+Dominican Republic,Joaquín Balaguer,Dominican Party,right,right,right,right,1986-1995,Balaguer,True
+Dominican Republic,Leonel Fernández,Dominican Liberation Party,left,center,center,left,1996-1999,Fernandez Reyna,True
+Dominican Republic,Hipólito Mejía,Dominican Revolutionary Party,center,center,left,center,2000-2003,Hipolito Mejia,True
+Dominican Republic,Leonel Fernández,Dominican Liberation Party,left,center,center,right,2004-2011,Fernandez Reyna,True
+Dominican Republic,Danilo Medina,Dominican Liberation Party,left,center,center,right,2012-2019,Medina,True
+Dominican Republic,Luis Abinader,Modern Dominican Revolutionary Party,center,left,no data,center,2020-2020,Luis Abinader,True
+Ecuador,José María Velasco Ibarra,Conservative Party,right,right,no data,No data,1945-1946,Velasco Ibarra,True
+Ecuador,Carlos Julio Arosemena Tola,Independent,right,right,no data,No data,1947-1947,Arosemana Tola,True
+Ecuador,Galo Plaza Lasso,National Democratic Civic Movement,center,right,no data,No data,1948-1951,Plaza Lasso,True
+Ecuador,José María Velasco Ibarra,Conservative Party,right,right,no data,No data,1952-1955,Velasco Ibarra,True
+Ecuador,Camilo Ponce Enríquez,Social Christian Party,right,right,no data,right,1956-1959,Ponce Enriquez,True
+Ecuador,José María Velasco Ibarra,Conservative Party,right,right,no data,No data,1960-1960,Velasco Ibarra,True
+Ecuador,Carlos Julio Arosemena Monroy,Independent,left,left,no data,No data,1961-1962,Arosemena Monroy,True
+Ecuador,Military Junta,Ecuadorian Armed Forces,right,right,no data,No data,1963-1965,Castro,False
+Ecuador,Otto Arosemena,Democratic Institutionalist Coalition,right,right,no data,right,1966-1967,Arosemena Gomez,True
+Ecuador,José María Velasco Ibarra,Conservative Party,right,right,no data,No data,1968-1971,Velasco Ibarra,True
+Ecuador,Guillermo Rodríguez,Ecuadorian Armed Forces,left,left,no data,No data,1972-1975,Rodriguez Lara,True
+Ecuador,Supreme Government Council,Ecuadorian Armed Forces,center,right,no information,No data,1976-1978,Poveda Burbano,False
+Ecuador,Jaime Roldós Aguilera,Concentration of People's Forces,left,center,center,left,1979-1980,Roldos Aquilers,True
+Ecuador,Osvaldo Hurtado,Popular Democracy,right,left,left,center,1981-1983,Hurtado Larrea,True
+Ecuador,León Febres-Cordero,Social Christian Party,right,right,right,right,1984-1987,Febres Cordaro,True
+Ecuador,Rodrigo Borja Cevallos,Party of the Democratic Left,left,left,left,left,1988-1991,Borja Cevallos,True
+Ecuador,Sixto Durán-Ballén,Republican Union Party,right,right,left,right,1992-1995,Duran Ballen,True
+Ecuador,Abdalá Bucaram,Ecuadorian Roldosist Party,center,left,no information,center,1996-1996,Bucaram Ortiz,True
+Ecuador,Fabián Alarcón,Alfarista Radical Front,right,left,left,center,1997-1997,Alarcon Fabian,True
+Ecuador,Jamil Mahuad,Popular Democracy,right,center,left,center,1998-1999,Mahuad,True
+Ecuador,Gustavo Noboa,Independent,center,center,left,center,2000-2002,Gustavo Noboa,True
+Ecuador,Lucio Gutiérrez,Patriotic Society Party,center,left,no information,left,2003-2004,Lucio Gutierrez,True
+Ecuador,Alfredo Palacio,Independent,center,no information,not applicable,No data,2005-2006,Alfredo Palacio,True
+Ecuador,Rafael Correa,PAIS Alliance,left,left,left,left,2007-2016,Rafael Correa,True
+Ecuador,Lenín Moreno,PAIS Alliance,left,left,left,left,2017-2020,Lenin Moreno,True
+El Salvador,Salvador Castaneda Castro,Armed Forces of El Salvador / Unification Social Democratic Party,right,right,no data,No data,1945-1947,Castaneda Castro,True
+El Salvador,Revolutionary Council of Government,Revolutionary Council of Government,center,right,no data,No data,1948-1949,Cordova; Oscar Bolanos,False
+El Salvador,Óscar Osorio,Armed Forces of El Salvador / Revolutionary Party of Democratic Unification,right,right,no data,No data,1950-1955,Osorio,True
+El Salvador,José María Lemus,Armed Forces of El Salvador / Revolutionary Party of Democratic Unification,left,right,no data,No data,1956-1959,Lemus,True
+El Salvador,Junta of Government,Junta of Government,none,left,no data,No data,1960-1960,Castillo,False
+El Salvador,Civic-Military Directory,Civic-Military Directory,none,right,no data,No data,1961-1961,Portillo,False
+El Salvador,Julio Adalberto Rivera,National Coalition Party,right,right,no data,right,1962-1966,Rivera,True
+El Salvador,Fidel Sánchez Hernández,National Coalition Party,right,right,no data,right,1967-1971,Sanchez Hernandez,True
+El Salvador,Arturo Armando Molina,Armed Forces of El Salvador / Party of National Conciliation,right,right,right,right,1972-1976,Molina,True
+El Salvador,Carlos Humberto Romero,Armed Forces of El Salvador / Party of National Conciliation,right,right,right,right,1977-1978,Romero Mena,True
+El Salvador,Revolutionary Government Junta,Armed Forces of El Salvador,right,left,no information,right,1979-1981,Duarte; Majano Ramos,False
+El Salvador,Álvaro Magaña,Nationalist Republican Alliance,right,right,no information,No data,1982-1983,Magana Borjo,True
+El Salvador,José Napoleón Duarte,Christian Democratic Party,center,left,center,right,1984-1988,Duarte,True
+El Salvador,Alfredo Cristiani,Nationalist Republican Alliance,right,right,right,right,1989-1993,Cristiani,True
+El Salvador,Armando Calderón Sol,Nationalist Republican Alliance,right,right,right,right,1994-1998,Calderon Sol,True
+El Salvador,Francisco Flores Pérez,Nationalist Republican Alliance,right,right,right,right,1999-2003,Flores,True
+El Salvador,Antonio Saca,Nationalist Republican Alliance,right,right,right,right,2004-2008,Saca González,True
+El Salvador,Mauricio Funes,Farabundo Martí National Liberation Front,left,left,left,left,2009-2013,Funes,True
+El Salvador,Salvador Sánchez Cerén,Farabundo Martí National Liberation Front,left,left,left,left,2014-2018,Sanchez Ceren,True
+El Salvador,Nayib Armando Bukele Ortez,Nuevas Ideas,right,right,right,right,2019-2020,Nayib Bukele,True
+Guatemala,Juan José Arévalo,Revolutionary Action Party,left,left,no data,No data,1945-1950,Arevalo,True
+Guatemala,Jacobo Árbenz,Revolutionary Action Party,left,left,no data,No data,1951-1953,Arbenz Guzman,True
+Guatemala,Carlos Castillo Armas,National Liberation Movement,right,right,no data,No data,1954-1956,Castillo Armas,True
+Guatemala,Guillermo Flores Avendaño,Armed Forces of Guatemala,none,right,no data,right,1957-1957,Flores Avendano,True
+Guatemala,Miguel Ydígoras Fuentes,National Democratic Reconciliation Party,right,right,no data,No data,1958-1962,Ydigoras Fuente,True
+Guatemala,Enrique Peralta Azurdia,Institutional Democratic Party,right,right,no data,No data,1963-1965,Peralta Azurdia,True
+Guatemala,Julio César Méndez Montenegro,Revolutionary Party,left,right,no data,No data,1966-1969,Mendez Montenegro,True
+Guatemala,Carlos Arana Osorio,Armed Forces of Guatemala / Institutional Democratic Party,right,right,no data,No data,1970-1973,Arana Osorio,True
+Guatemala,Kjell Eugenio Laugerud García,National Liberation Movement / Institutional Democratic Party,right,right,no information,No data,1974-1977,Laugerud Garcia,True
+Guatemala,Fernando Romeo Lucas Garcia,Institutional Democratic Party / Revolutionary Party,right,right,no information,No data,1978-1981,Lucas Garcia,True
+Guatemala,Efraín Ríos Montt,Armed Forces of Guatemala,right,right,no information,No data,1982-1982,Rios Montt,True
+Guatemala,Óscar Humberto Mejía Victores,Armed Forces of Guatemala,right,right,no information,No data,1983-1985,Mejia Victores,True
+Guatemala,Vinicio Cerezo,Guatemalan Christian Democrats,center,right,right,center,1986-1990,Cerezo,True
+Guatemala,Jorge Serrano,Solidarity Action Movement,right,right,no information,right,1991-1992,Serrano Elias,True
+Guatemala,Ramiro de León,Independent,center,right,no information,No data,1993-1995,Leon Carpio,True
+Guatemala,Álvaro Arzú,National Advancement Party / Unionist Party,right,right,right,right,1996-1999,Arzu Yrigoyen,True
+Guatemala,Alfonso Portillo,Guatemalan Republican Front,right,right,right,right,2000-2003,Alfonso Portillo Cabrera,True
+Guatemala,Óscar Berger,National Solidarity Party / Grand National Alliance,right,right,right,right,2004-2007,Berger Perdomo,True
+Guatemala,Álvaro Colom,National Unity of Hope,left,left,left,left,2008-2011,Colom Caballeros,True
+Guatemala,Otto Pérez Molina,Patriotic Party,right,right,right,right,2012-2014,Perez Molina,True
+Guatemala,Alejandro Maldonado,Independent,center,right,right,No data,2015-2015,Maldanado,False
+Guatemala,Jimmy Morales,National Convergence Front,right,right,right,right,2016-2019,Morales,True
+Guatemala,Alejandro Giammattei,Vamos,right,right,no data,right,2020-2020,Giammattei,True
+Haiti,Élie Lescot,Liberal Party,left,right,no data,No data,1945-1945,Lescot,True
+Haiti,Dumarsais Estimé,Independent,center,left,no data,No data,1946-1949,Estime,True
+Haiti,Paul Magloire,Peasant Worker Movement,center,right,no data,No data,1950-1955,Magloire,True
+Haiti,Joseph Nemours Pierre-Louis,Independent,center,no information,no data,No data,1956-1956,Pierre-Louis,True
+Haiti,François Duvalier,National Unity Party,right,right,no data,right,1957-1970,"Duvalier, Francois",True
+Haiti,Jean-Claude Duvalier,National Unity Party,right,right,no information,No data,1971-1985,"Duvalier, Jean-Claude",True
+Haiti,Henri Namphy,Armed Forces of Haiti,center,none,no information,No data,1986-1987,Namphy,True
+Haiti,Prosper Avril,Armed Forces of Haiti,right,right,no information,No data,1988-1989,Avril,True
+Haiti,Ertha Pascal-Trouillot,Independent,center,no information,no information,No data,1990-1990,Pascal-Troillet,True
+Haiti,Joseph Nérette,Independent,center,no information,no information,No data,1991-1991,Cedras,False
+Haiti,Council of Ministers & Prime Minister Marc Bazin,Movement for the Instauration of Democracy in Haiti,right,no information,no information,No data,1992-1992,Cedras,False
+Haiti,Jean-Bertrand Aristide,Struggling People's Organization,left,no information,no information,No data,1993-1993,Cedras,False
+Haiti,Jean-Bertrand Aristide,Struggling People's Organization,left,left,no information,No data,1994-1995,Aristide,True
+Haiti,René Préval,Fanmi Lavalas,left,left,no information,left,1996-2000,Preval,True
+Haiti,Jean-Bertrand Aristide,Fanmi Lavalas,left,left,no information,left,2001-2003,Aristide,True
+Haiti,Boniface Alexandre,Independent,center,right,no information,No data,2004-2005,Boniface Alexandre,True
+Haiti,René Préval,Lespwa / Inite,left,left,no information,left,2006-2010,Preval,True
+Haiti,Michel Martelly,Repons Peyizan,right,right,right,No data,2011-2015,Martelly,True
+Haiti,Jocelerme Privert,Inite,left,left,center,No data,2016-2016,Jocelerme Privert,True
+Haiti,Jovenel Moïse,Haitian Tèt Kale Party,right,right,center,No data,2017-2020,Jovenel Moise,True
+Honduras,Tiburcio Carías Andino,National Party of Honduras,right,right,no data,right,1945-1948,Carias Andino,True
+Honduras,Juan Manuel Gálvez,National Party of Honduras,right,right,no data,right,1949-1953,Galvez,True
+Honduras,Julio Lozano Díaz,National Party of Honduras,right,right,no data,right,1954-1955,Lozano Diaz,True
+Honduras,Military Government Council,Armed Forces of Honduras,right,no information,no data,No data,1956-1956,Hector Caraccioli,False
+Honduras,Ramon Villeda Morales,Liberal Party of Honduras,center,left,no data,right,1957-1962,Villeda Morales,True
+Honduras,Oswaldo López Arellano,National Party of Honduras,right,right,no data,right,1963-1970,Lopez Arellano,True
+Honduras,Ramón Ernesto Cruz Uclés,National Party of Honduras,right,right,no data,right,1971-1971,Cruz,True
+Honduras,Oswaldo López Arellano,National Party of Honduras,right,right,no data,right,1972-1974,Lopez Arellano,True
+Honduras,Juan Alberto Melgar,Armed Forces of Honduras,right,right,no information,No data,1975-1977,Castro,False
+Honduras,Policarpo Paz García,Armed Forces of Honduras,right,right,no information,No data,1978-1981,Paz Garcia,True
+Honduras,Roberto Suazo Córdoba,Liberal Party of Honduras,center,left,right,right,1982-1985,Suazo Cordova,True
+Honduras,José Azcona,Liberal Party of Honduras,center,left,right,right,1986-1989,Azcona Hoyo,True
+Honduras,Rafael Callejas,National Party of Honduras,right,right,right,right,1990-1993,Callejas,True
+Honduras,Carlos Roberto Reina,Liberal Party of Honduras,center,left,right,right,1994-1997,Reina,True
+Honduras,Carlos Flores,Liberal Party of Honduras,center,right,right,right,1998-2001,Flores Facusse,True
+Honduras,Ricardo Maduro,National Party of Honduras,right,right,right,right,2002-2005,Ricardo Maduro,True
+Honduras,Manuel Zelaya,Liberal Party of Honduras,center,left,right,right,2006-2008,Zelaya,True
+Honduras,Roberto Micheletti,Liberal Party of Honduras,center,center,right,right,2009-2009,Micheletti,True
+Honduras,Pepe Lobo,National Party of Honduras,right,right,right,right,2010-2013,Lobo,True
+Honduras,Juan Orlando Hernández,National Party of Honduras,right,right,right,right,2014-2020,Hernández,True
+Mexico,Manuel Ávila Camacho,Institutional Revolutionary Party,right,right,no data,left,1945-1945,Avila Camacho,True
+Mexico,Miguel Alemán Valdés,Institutional Revolutionary Party,right,center,no data,left,1946-1951,Aleman Valdes,True
+Mexico,Adolfo Ruiz Cortines,Institutional Revolutionary Party,right,center,no data,left,1952-1957,Ruiz Cortines,True
+Mexico,Adolfo López Mateos,Institutional Revolutionary Party,right,right,no data,left,1958-1963,Lopez Mateos,True
+Mexico,Gustavo Díaz Ordaz,Institutional Revolutionary Party,right,right,no data,left,1964-1969,Diaz Ordaz,True
+Mexico,Luis Echeverría Álvarez,Institutional Revolutionary Party,right,left,no data,left,1970-1975,Echeverria Alvarez,True
+Mexico,Lopez Portillo,Institutional Revolutionary Party,right,left,left,left,1976-1981,Lopez Portillo,True
+Mexico,Miguel de la Madrid,Institutional Revolutionary Party,right,right,center,center,1982-1987,de La Madrid,True
+Mexico,Carlos Salinas de Gortari,Institutional Revolutionary Party,right,right,center,right,1988-1993,Salinas,True
+Mexico,Ernesto Zedillo Ponce de Leon,Institutional Revolutionary Party,right,right,center,right,1994-1999,Zedillo,True
+Mexico,Vicente Fox,National Action Party,right,right,right,right,2000-2005,Vicente Fox Quesada,True
+Mexico,Felipe Calderon,National Action Party,right,right,right,right,2006-2011,Calderon,True
+Mexico,Enrique Pena Nieto,Institutional Revolutionary Party,right,right,center,right,2012-2017,Enrique Pena Nieto,True
+Mexico,Andrés Manuel López Obrador,National Regeneration Movement,left,left,left,left,2018-2020,Lopez Obrador,True
+Nicaragua,Anastasio Somoza García,Military / Nationalist Liberal Party,right,right,no data,right,1945-1946,Anastasio Somoza Garcia,True
+Nicaragua,Víctor Manuel Román y Reyes,Nationalist Liberal Party,right,right,no data,right,1947-1949,Anastasio Somoza Garcia,False
+Nicaragua,Anastasio Somoza García,Nationalist Liberal Party,right,right,no data,right,1950-1955,Anastasio Somoza Garcia,True
+Nicaragua,Luis Somoza Debayle,Nationalist Liberal Party,right,right,no data,right,1956-1962,Luis Somoza Debayle,True
+Nicaragua,René Schick,Nationalist Liberal Party,right,right,no data,right,1963-1965,Shick Gutierrez,False
+Nicaragua,Lorenzo Guerrero,Nationalist Liberal Party,right,right,no data,right,1966-1966,Guerrero Gutierrez,True
+Nicaragua,Anastasio Somoza DeBayle,Military / Nationalist Liberal Party,right,right,no data,right,1967-1971,Anastasio Somoza Debayle,True
+Nicaragua,Liberal-Conservative Junta,Nationalist Liberal Party / Social Conservative Party,right,right,no data,right,1972-1973,Anastasio Somoza Debayle,False
+Nicaragua,Anastasio Somoza DeBayle,Military / Nationalist Liberal Party,right,right,right,right,1974-1978,Anastasio Somoza Debayle,True
+Nicaragua,Junta of National Reconstruction,Sandinista National Liberation Front,left,left,left,left,1979-1984,Daniel Ortega,False
+Nicaragua,Daniel Ortega,Sandinista National Liberation Front,left,left,left,left,1985-1989,Daniel Ortega,True
+Nicaragua,Violeta Chamorro,Democratic Union of Liberation,center,right,no information,right,1990-1996,Violeta Chamorro,True
+Nicaragua,José Arnoldo Alemán Lacayo,Constitutionalist Liberal Party,right,right,right,right,1997-2001,Aleman,True
+Nicaragua,Enrique Bolaños Geyer,Constitutionalist Liberal Party,right,right,no information,No data,2002-2006,Enrique Bolanos,True
+Nicaragua,Daniel Ortega,Sandinista National Liberation Front,left,left,left,center,2007-2020,Daniel Ortega,True
+Panama,Enrique Adolfo Jiménez,National Liberal Party,center,right,no data,right,1945-1947,Jimenez,True
+Panama,Domingo Díaz Arosemena,National Liberal Party,center,right,no data,right,1948-1948,Diaz Arosomena,True
+Panama,Arnulfo Arias,Panameñista Party,right,right,no data,right,1949-1950,"Arias, A.",False
+Panama,Alcibíades Arosemena,Authentic Revolutionary Party,center,right,no data,right,1951-1951,"Arosomena, A.",False
+Panama,José Antonio Remón Cantera,National Patriotic Coalition,right,left,no data,No data,1952-1954,Remon Cantero,True
+Panama,Ricardo Arias,National Patriotic Coalition,right,left,no data,No data,1955-1955,Arias Espinosa,True
+Panama,Ernesto de la Guardia,National Patriotic Coalition,right,left,no data,No data,1956-1959,"Guardia Jr., E.",True
+Panama,Roberto Francisco Chiari Remón,National Liberal Party,center,right,no data,right,1960-1963,"Chiari, Roberto",True
+Panama,Marco Aurelio Robles,National Liberal Party,center,right,no data,right,1964-1967,Robles,True
+Panama,Omar Torrijos,National Guard of Panama,military,left,no information,No data,1968-1980,Torrijos Herrera,True
+Panama,Rubén Darío Paredes,National Guard of Panama,military,left,no information,No data,1981-1982,Dario Paredes; Florez Aguilar,True
+Panama,Manuel Noriega,National Guard of Panama,military,left,no information,No data,1983-1988,Noriega,True
+Panama,Guillermo Endara,Panameñista Party,right,right,right,right,1989-1993,Endara; Noriega,True
+Panama,Ernesto Pérez Balladares,Democratic Revolutionary Party,left,left,no information,left,1994-1998,Balladares,True
+Panama,Mireya Moscoso,Panameñista Party,right,right,right,right,1999-2003,Mireya Moscoso,True
+Panama,Martín Torrijos,Democratic Revolutionary Party,left,left,no information,left,2004-2008,Martin Torrijos,True
+Panama,Ricardo Martinelli,Democratic Change,right,right,no information,right,2009-2013,Martinelli,True
+Panama,Juan Carlos Varela,Panameñista Party,right,right,no information,right,2014-2018,Varela Rodriguez,True
+Panama,Laurentino Cortizo,Democratic Revolutionary Party,left,left,no information,left,2019-2020,Laurentino Cortizo,True
+Paraguay,Higinio Morínigo,Independent,right,right,no data,No data,1945-1947,Higinio Morínigo,True
+Paraguay,Juan Natalicio González,Colorado Party,right,right,no data,right,1948-1948,Natalicio,True
+Paraguay,Federico Chaves Careaga,Colorado Party,right,right,no data,right,1949-1953,Chavez,False
+Paraguay,Alfredo Stroessner,Colorado Party,right,right,no data,right,1954-1988,Stroessner,True
+Paraguay,Andrés Rodríguez,Colorado Party,right,right,right,right,1989-1992,Rodriguez Pedotti,True
+Paraguay,Juan Carlos Wasmosy,Colorado Party,right,right,right,right,1993-1997,Wasmosy Monti,True
+Paraguay,Raúl Cubas Grau,Colorado Party,right,right,right,right,1998-1998,Cubas Grau,True
+Paraguay,Luis Ángel González Macchi,Colorado Party,right,right,right,right,1999-2002,Gonzalez Macchi,True
+Paraguay,Nicanor Duarte,Colorado Party,right,right,right,right,2003-2007,Nicanor Duarte Frutos,True
+Paraguay,Fernando Lugo,Patriotic Alliance for Change,left,left,left,No data,2008-2011,Fernando Lugo,True
+Paraguay,Federico Franco,Authentic Radical Liberal Party,center,center,left,right,2012-2012,Federico Franco,True
+Paraguay,Horacio Cartes,Colorado Party,right,right,right,right,2013-2017,Horacio Cartes,True
+Paraguay,Mario Abdo Benítez,Colorado Party,right,right,right,right,2018-2020,Benitez,True
+Peru,José Bustamante,National Democratic Front,left,left,no data,No data,1945-1947,Bustamante,True
+Peru,Manuel A. Odría,Unión Nacional Odriista,right,right,no data,No data,1948-1949,Odria,True
+Peru,Manuel A. Odría,Unión Nacional Odriista,right,right,no data,No data,1950-1955,Odria,True
+Peru,Manuel Prado,Pradist Democratic Movement,right,right,no data,No data,1956-1961,Ugarteche,False
+Peru,Ricardo Pérez Godoy,Peruvian Armed Forces - Independent,center,right,no data,No data,1962-1962,Perez Godoy,True
+Peru,Fernando Belaúnde Terry,Popular Action,right,left,no data,right,1963-1967,Belaunde,True
+Peru,Juan Velasco Alvarado,Peruvian Armed Forces,left,left,no data,No data,1968-1974,Velasco Alvarado,True
+Peru,Francisco Morales Bermúdez,Peruvian Armed Forces,right,center,no information,No data,1975-1979,Morales Bermudez,True
+Peru,Fernando Belaúnde Terry,Popular Action,right,right,right,right,1980-1984,Belaunde,True
+Peru,Alan García,American Popular Revolutionary Alliance,left,left,left,left,1985-1989,Garcia Perez,True
+Peru,Alberto Fujimori,Peru 2000,right,right,right,right,1990-1999,Fujimori,True
+Peru,Valentín Paniagua,Popular Action,right,right,right,right,2000-2000,Valentin Paniagua,True
+Peru,Alejandro Toledo,Possible Peru,left,right,center,right,2001-2005,Alejandro Toledo,True
+Peru,Alan García,American Popular Revolutionary Alliance,center,left,left,right,2006-2010,Garcia Perez,True
+Peru,Ollanta Humala,Peruvian Nationalist Party,left,left,left,left,2011-2015,Ollanta Humala,True
+Peru,Pedro Pablo Kuczynski,Peruvians for Change,right,right,center,right,2016-2017,Pedro Pablo Kuczynski,True
+Peru,Martín Vizcarra,Peruvians for Change,right,right,center,right,2018-2019,Martin Vizcarra Cornejo,True
+Peru,Francisco Sagasti,Purple Party,center,center,no data,No data,2020-2020,Francisco Sagasti,True
+Trinidad and Tobago,Sir Solomon Hochoy,Independent,center,left,no data,left,1962-1971,Williams,False
+Trinidad and Tobago,Sir Ellis Clarke,Independent,center,left,right,left,1972-1986,Chambers; Robinson; Williams,False
+Trinidad and Tobago,Noor Hassanali,Independent,center,left,left,right,1987-1996,Manning; Panday; Robinson,False
+Trinidad and Tobago,A. N. R. Robinson,"People's National Movement, Democratic Action Congress, National Alliance for Reconstruction",center,left,left,left,1997-2002,Manning; Panday,False
+Trinidad and Tobago,George Maxwell Richards,Independent,center,left,right,center,2003-2012,Kamla Persad-Bissessar; Manning,False
+Trinidad and Tobago,Anthony Carmona,Independent,center,left,right,right,2013-2017,Kamla Persad-Bissessar; Keith Rowley,False
+Trinidad and Tobago,Paula-Mae Weekes,Independent,center,left,right,right,2018-2020,Keith Rowley,False
+United States of America,Harry S. Truman,Democratic Party,left,center,no data,left,1945-1952,Truman,True
+United States of America,Dwight D. Eisenhower,Republican Party,right,right,no data,right,1953-1960,Eisenhower,True
+United States of America,John F. Kennedy,Democratic Party,left,center,no data,left,1961-1962,Kennedy,True
+United States of America,Lyndon B. Johnson,Democratic Party,left,center,no data,left,1963-1968,Johnson,True
+United States of America,Richard Nixon,Republican Party,right,right,no data,right,1969-1973,Nixon,True
+United States of America,Gerald Ford,Republican Party,right,right,right,right,1974-1976,Ford,True
+United States of America,Jimmy Carter,Democratic Party,left,center,left,left,1977-1980,Carter,True
+United States of America,Ronald Reagan,Republican Party,right,right,right,right,1981-1988,Reagan,True
+United States of America,George H. W. Bush,Republican Party,right,right,right,right,1989-1992,G.H.W. Bush,True
+United States of America,Bill Clinton,Democratic Party,left,center,left,center,1993-2000,Clinton,True
+United States of America,George W. Bush,Republican Party,right,right,right,right,2001-2008,G.W. Bush,True
+United States of America,Barack Obama,Democratic Party,left,center,left,left,2009-2016,Obama,True
+United States of America,Donald Trump,Republican Party,right,right,right,right,2017-2020,Trump,True
+Uruguay,Juan José de Amézaga,Colorado Party,center,left,no data,right,1945-1946,Amezaga,True
+Uruguay,Luis Batlle Berres,Colorado Party,center,left,no data,right,1947-1950,Batlle Berres,True
+Uruguay,Andres Martínez Trueba,Colorado Party,center,left,no data,right,1951-1951,Martinez Trueba,True
+Uruguay,National Council of Government,National Council of Government,center,right,no data,right,1952-1966,Batlle Berres; Beltran; Crespo; Echegoyen; Fisher; Giannattasio; Haedo; Harrison; Heber Usher; Lezama; Martinez Trueba; Nardone; Zubiria,False
+Uruguay,Jorge Pacheco,Colorado Party,center,right,no data,right,1967-1971,Pacheco Areco,True
+Uruguay,Juan María Bordaberry,Colorado Party / Civic-Military Dictatorship,right,right,no data,right,1972-1975,Bordaberry,True
+Uruguay,Aparicio Méndez,National Party / White Party / Civic-Military Dictatorship,right,right,no information,right,1976-1980,Mendez Manfredini,True
+Uruguay,Gregorio Álvarez,Independent - Armed Forces of Uruguay,right,right,no information,No data,1981-1984,Alvarez Armalino,True
+Uruguay,Julio María Sanguinetti,Colorado Party,center,center,right,right,1985-1989,Sanguinetti,True
+Uruguay,Luis Alberto Lacalle,National Party / White Party,right,right,right,right,1990-1994,Lacalle de Herrera,True
+Uruguay,Julio María Sanguinetti,Colorado Party,center,center,right,right,1995-1999,Sanguinetti,True
+Uruguay,Jorge Batlle,Colorado Party,center,right,right,right,2000-2004,Jorge Batlle,True
+Uruguay,Tabaré Vázquez,Broad Front,left,left,left,left,2005-2009,Tabare Vazquez,True
+Uruguay,José Mujica,Broad Front,left,left,left,left,2010-2014,Jose Mujica,True
+Uruguay,Tabaré Vázquez,Broad Front,left,left,left,left,2015-2019,Tabare Vasquez,True
+Uruguay,Luis Lacalle Pou,National Party / White Party,right,right,no data,right,2020-2020,Luis Pou,True
+Venezuela,Rómulo Betancourt,Democratic Action,left,left,no data,left,1945-1947,Betancourt,True
+Venezuela,Carlos Delgado Chalbaud,Armed Forces of Venezuela,center,right,no data,No data,1948-1949,Delgado Chalbaud,True
+Venezuela,Germán Suárez Flamerich,Independent,center,right,no data,No data,1950-1951,Perez Jimenez,False
+Venezuela,Marcos Pérez Jiménez,Armed Forces of Venezuela,right,right,no data,No data,1952-1957,Perez Jimenez,True
+Venezuela,Edgar Sanabria,Independent,center,no information,no data,No data,1958-1958,Sanabria,True
+Venezuela,Rómulo Betancourt,Democratic Action,left,left,no data,left,1959-1963,Betancourt,True
+Venezuela,Raúl Leoni,Democratic Action,left,left,no data,left,1964-1968,Leoni,True
+Venezuela,Rafael Caldera,Copei,right,right,no data,center,1969-1973,Caldera Rodriguez,True
+Venezuela,Carlos Andrés Pérez,Democratic Action,left,left,left,left,1974-1978,Andres Perez,True
+Venezuela,Luis Herrera Campins,Copei,right,right,no information,center,1979-1983,Campins,True
+Venezuela,Jaime Lusinchi,Democratic Action,left,left,left,left,1984-1988,Lusinchi,True
+Venezuela,Carlos Andrés Pérez,Democratic Action,left,left,right,center,1989-1992,Andres Perez,True
+Venezuela,Ramón José Velásquez,Democratic Action,left,left,no information,No data,1993-1993,Velasquez,True
+Venezuela,Rafael Caldera,National Convergence,right,right,no information,right,1994-1998,Caldera Rodriguez,True
+Venezuela,Hugo Chávez,United Socialist Party,left,left,no information,left,1999-2001,Hugo Chavez,True
+Venezuela,Hugo Chávez,United Socialist Party,left,left,no information,left,2002-2012,Hugo Chavez; Maduro,True
+Venezuela,Nicolás Maduro,United Socialist Party,left,left,no information,left,2013-2020,Maduro,True
