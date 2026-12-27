@@ -1,0 +1,466 @@
+[
+  {
+    "id": "schema.public",
+    "label": "Create schema \"public\"",
+    "operationClass": "additive",
+    "target": {
+      "id": "postgres"
+    },
+    "precheck": [],
+    "execute": [
+      {
+        "description": "Create schema \"public\"",
+        "sql": "CREATE SCHEMA IF NOT EXISTS \"public\"",
+        "params": []
+      }
+    ],
+    "postcheck": []
+  },
+  {
+    "id": "table.Country",
+    "label": "Create table \"Country\"",
+    "summary": "Creates table \"Country\"",
+    "operationClass": "additive",
+    "target": {
+      "id": "postgres",
+      "details": {
+        "schema": "public",
+        "objectType": "table",
+        "name": "Country"
+      }
+    },
+    "precheck": [
+      {
+        "description": "ensure table \"Country\" does not exist",
+        "sql": "SELECT (to_regclass($1)) IS NULL AS \"result\"",
+        "params": [
+          "\"public\".\"Country\""
+        ],
+        "expectation": {
+          "expects": "absent",
+          "object": "table \"Country\""
+        }
+      }
+    ],
+    "execute": [
+      {
+        "description": "create table \"Country\"",
+        "sql": "CREATE TABLE \"public\".\"Country\" (\n  \"createdAt\" timestamp(3) DEFAULT (now()) NOT NULL,\n  \"id\" SERIAL NOT NULL,\n  \"name\" text NOT NULL,\n  PRIMARY KEY (\"id\")\n)",
+        "params": []
+      }
+    ],
+    "postcheck": [
+      {
+        "description": "verify table \"Country\" exists",
+        "sql": "SELECT EXISTS (SELECT 1 AS \"one\" FROM \"pg_class\" AS \"c\" WHERE (\"c\".\"oid\" = to_regclass($1) AND (\"c\".\"relkind\" = $2 OR \"c\".\"relkind\" = $3))) AS \"result\"",
+        "params": [
+          "\"public\".\"Country\"",
+          "r",
+          "p"
+        ],
+        "expectation": {
+          "expects": "present",
+          "object": "table \"Country\""
+        }
+      }
+    ]
+  },
+  {
+    "id": "table.Leader",
+    "label": "Create table \"Leader\"",
+    "summary": "Creates table \"Leader\"",
+    "operationClass": "additive",
+    "target": {
+      "id": "postgres",
+      "details": {
+        "schema": "public",
+        "objectType": "table",
+        "name": "Leader"
+      }
+    },
+    "precheck": [
+      {
+        "description": "ensure table \"Leader\" does not exist",
+        "sql": "SELECT (to_regclass($1)) IS NULL AS \"result\"",
+        "params": [
+          "\"public\".\"Leader\""
+        ],
+        "expectation": {
+          "expects": "absent",
+          "object": "table \"Leader\""
+        }
+      }
+    ],
+    "execute": [
+      {
+        "description": "create table \"Leader\"",
+        "sql": "CREATE TABLE \"public\".\"Leader\" (\n  \"countryId\" int4 NOT NULL,\n  \"createdAt\" timestamp(3) DEFAULT (now()) NOT NULL,\n  \"id\" SERIAL NOT NULL,\n  \"leaning\" int4 NOT NULL,\n  \"leaningSource\" text DEFAULT 'latamap' NOT NULL,\n  \"leaningSourceUrl\" text,\n  \"leftOffice\" timestamp(3),\n  \"name\" text NOT NULL,\n  \"party\" text NOT NULL,\n  \"rulerType\" text,\n  \"tookOffice\" timestamp(3) NOT NULL,\n  PRIMARY KEY (\"id\")\n)",
+        "params": []
+      }
+    ],
+    "postcheck": [
+      {
+        "description": "verify table \"Leader\" exists",
+        "sql": "SELECT EXISTS (SELECT 1 AS \"one\" FROM \"pg_class\" AS \"c\" WHERE (\"c\".\"oid\" = to_regclass($1) AND (\"c\".\"relkind\" = $2 OR \"c\".\"relkind\" = $3))) AS \"result\"",
+        "params": [
+          "\"public\".\"Leader\"",
+          "r",
+          "p"
+        ],
+        "expectation": {
+          "expects": "present",
+          "object": "table \"Leader\""
+        }
+      }
+    ]
+  },
+  {
+    "id": "table.RegimePeriod",
+    "label": "Create table \"RegimePeriod\"",
+    "summary": "Creates table \"RegimePeriod\"",
+    "operationClass": "additive",
+    "target": {
+      "id": "postgres",
+      "details": {
+        "schema": "public",
+        "objectType": "table",
+        "name": "RegimePeriod"
+      }
+    },
+    "precheck": [
+      {
+        "description": "ensure table \"RegimePeriod\" does not exist",
+        "sql": "SELECT (to_regclass($1)) IS NULL AS \"result\"",
+        "params": [
+          "\"public\".\"RegimePeriod\""
+        ],
+        "expectation": {
+          "expects": "absent",
+          "object": "table \"RegimePeriod\""
+        }
+      }
+    ],
+    "execute": [
+      {
+        "description": "create table \"RegimePeriod\"",
+        "sql": "CREATE TABLE \"public\".\"RegimePeriod\" (\n  \"countryId\" int4 NOT NULL,\n  \"endYear\" int4,\n  \"id\" SERIAL NOT NULL,\n  \"regime\" int4 NOT NULL,\n  \"source\" text NOT NULL,\n  \"sourceUrl\" text,\n  \"startYear\" int4 NOT NULL,\n  PRIMARY KEY (\"id\")\n)",
+        "params": []
+      }
+    ],
+    "postcheck": [
+      {
+        "description": "verify table \"RegimePeriod\" exists",
+        "sql": "SELECT EXISTS (SELECT 1 AS \"one\" FROM \"pg_class\" AS \"c\" WHERE (\"c\".\"oid\" = to_regclass($1) AND (\"c\".\"relkind\" = $2 OR \"c\".\"relkind\" = $3))) AS \"result\"",
+        "params": [
+          "\"public\".\"RegimePeriod\"",
+          "r",
+          "p"
+        ],
+        "expectation": {
+          "expects": "present",
+          "object": "table \"RegimePeriod\""
+        }
+      }
+    ]
+  },
+  {
+    "id": "index.Leader.Leader_countryId_idx",
+    "label": "Create index \"Leader_countryId_idx\" on \"Leader\"",
+    "operationClass": "additive",
+    "target": {
+      "id": "postgres",
+      "details": {
+        "schema": "public",
+        "objectType": "index",
+        "name": "Leader_countryId_idx",
+        "table": "Leader"
+      }
+    },
+    "precheck": [
+      {
+        "description": "ensure index \"Leader_countryId_idx\" does not exist",
+        "sql": "SELECT (to_regclass($1)) IS NULL AS \"result\"",
+        "params": [
+          "\"public\".\"Leader_countryId_idx\""
+        ],
+        "expectation": {
+          "expects": "absent",
+          "object": "index \"Leader_countryId_idx\""
+        }
+      }
+    ],
+    "execute": [
+      {
+        "description": "create index \"Leader_countryId_idx\"",
+        "sql": "CREATE INDEX \"Leader_countryId_idx\" ON \"public\".\"Leader\" (\"countryId\")",
+        "params": []
+      }
+    ],
+    "postcheck": [
+      {
+        "description": "verify index \"Leader_countryId_idx\" exists on \"Leader\" with the planned definition",
+        "sql": "SELECT EXISTS (SELECT 1 AS \"one\" FROM \"pg_class\" AS \"c\" INNER JOIN \"pg_index\" AS \"i\" ON \"i\".\"indexrelid\" = \"c\".\"oid\" INNER JOIN \"pg_am\" AS \"m\" ON \"m\".\"oid\" = \"c\".\"relam\" WHERE (\"c\".\"oid\" = to_regclass($1) AND (\"c\".\"relkind\" = $2 OR \"c\".\"relkind\" = $3) AND \"i\".\"indrelid\" = to_regclass($4) AND NOT (\"i\".\"indisunique\") AND \"m\".\"amname\" = $5 AND ((\"i\".\"indexprs\" IS NULL AND (SELECT coalesce(jsonb_agg(key_attribute.attname ORDER BY key_column.position), '[]'::jsonb) FROM unnest(\"i\".\"indkey\"::int2[]) WITH ORDINALITY AS key_column(attnum, position) JOIN pg_attribute key_attribute ON key_attribute.attrelid = \"i\".\"indrelid\" AND key_attribute.attnum = key_column.attnum) = ($6)::jsonb) AND (SELECT coalesce(jsonb_agg(key_option.option ORDER BY key_option.position), '[]'::jsonb) FROM unnest(\"i\".\"indoption\"::int2[]) WITH ORDINALITY AS key_option(option, position)) = ($7)::jsonb) AND \"i\".\"indpred\" IS NULL)) AS \"result\"",
+        "params": [
+          "\"public\".\"Leader_countryId_idx\"",
+          "i",
+          "I",
+          "\"public\".\"Leader\"",
+          "btree",
+          "[\"countryId\"]",
+          "[0]"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "index.Leader.Leader_createdAt_idx",
+    "label": "Create index \"Leader_createdAt_idx\" on \"Leader\"",
+    "operationClass": "additive",
+    "target": {
+      "id": "postgres",
+      "details": {
+        "schema": "public",
+        "objectType": "index",
+        "name": "Leader_createdAt_idx",
+        "table": "Leader"
+      }
+    },
+    "precheck": [
+      {
+        "description": "ensure index \"Leader_createdAt_idx\" does not exist",
+        "sql": "SELECT (to_regclass($1)) IS NULL AS \"result\"",
+        "params": [
+          "\"public\".\"Leader_createdAt_idx\""
+        ],
+        "expectation": {
+          "expects": "absent",
+          "object": "index \"Leader_createdAt_idx\""
+        }
+      }
+    ],
+    "execute": [
+      {
+        "description": "create index \"Leader_createdAt_idx\"",
+        "sql": "CREATE INDEX \"Leader_createdAt_idx\" ON \"public\".\"Leader\" (\"createdAt\")",
+        "params": []
+      }
+    ],
+    "postcheck": [
+      {
+        "description": "verify index \"Leader_createdAt_idx\" exists on \"Leader\" with the planned definition",
+        "sql": "SELECT EXISTS (SELECT 1 AS \"one\" FROM \"pg_class\" AS \"c\" INNER JOIN \"pg_index\" AS \"i\" ON \"i\".\"indexrelid\" = \"c\".\"oid\" INNER JOIN \"pg_am\" AS \"m\" ON \"m\".\"oid\" = \"c\".\"relam\" WHERE (\"c\".\"oid\" = to_regclass($1) AND (\"c\".\"relkind\" = $2 OR \"c\".\"relkind\" = $3) AND \"i\".\"indrelid\" = to_regclass($4) AND NOT (\"i\".\"indisunique\") AND \"m\".\"amname\" = $5 AND ((\"i\".\"indexprs\" IS NULL AND (SELECT coalesce(jsonb_agg(key_attribute.attname ORDER BY key_column.position), '[]'::jsonb) FROM unnest(\"i\".\"indkey\"::int2[]) WITH ORDINALITY AS key_column(attnum, position) JOIN pg_attribute key_attribute ON key_attribute.attrelid = \"i\".\"indrelid\" AND key_attribute.attnum = key_column.attnum) = ($6)::jsonb) AND (SELECT coalesce(jsonb_agg(key_option.option ORDER BY key_option.position), '[]'::jsonb) FROM unnest(\"i\".\"indoption\"::int2[]) WITH ORDINALITY AS key_option(option, position)) = ($7)::jsonb) AND \"i\".\"indpred\" IS NULL)) AS \"result\"",
+        "params": [
+          "\"public\".\"Leader_createdAt_idx\"",
+          "i",
+          "I",
+          "\"public\".\"Leader\"",
+          "btree",
+          "[\"createdAt\"]",
+          "[0]"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "index.Leader.Leader_tookOffice_idx",
+    "label": "Create index \"Leader_tookOffice_idx\" on \"Leader\"",
+    "operationClass": "additive",
+    "target": {
+      "id": "postgres",
+      "details": {
+        "schema": "public",
+        "objectType": "index",
+        "name": "Leader_tookOffice_idx",
+        "table": "Leader"
+      }
+    },
+    "precheck": [
+      {
+        "description": "ensure index \"Leader_tookOffice_idx\" does not exist",
+        "sql": "SELECT (to_regclass($1)) IS NULL AS \"result\"",
+        "params": [
+          "\"public\".\"Leader_tookOffice_idx\""
+        ],
+        "expectation": {
+          "expects": "absent",
+          "object": "index \"Leader_tookOffice_idx\""
+        }
+      }
+    ],
+    "execute": [
+      {
+        "description": "create index \"Leader_tookOffice_idx\"",
+        "sql": "CREATE INDEX \"Leader_tookOffice_idx\" ON \"public\".\"Leader\" (\"tookOffice\")",
+        "params": []
+      }
+    ],
+    "postcheck": [
+      {
+        "description": "verify index \"Leader_tookOffice_idx\" exists on \"Leader\" with the planned definition",
+        "sql": "SELECT EXISTS (SELECT 1 AS \"one\" FROM \"pg_class\" AS \"c\" INNER JOIN \"pg_index\" AS \"i\" ON \"i\".\"indexrelid\" = \"c\".\"oid\" INNER JOIN \"pg_am\" AS \"m\" ON \"m\".\"oid\" = \"c\".\"relam\" WHERE (\"c\".\"oid\" = to_regclass($1) AND (\"c\".\"relkind\" = $2 OR \"c\".\"relkind\" = $3) AND \"i\".\"indrelid\" = to_regclass($4) AND NOT (\"i\".\"indisunique\") AND \"m\".\"amname\" = $5 AND ((\"i\".\"indexprs\" IS NULL AND (SELECT coalesce(jsonb_agg(key_attribute.attname ORDER BY key_column.position), '[]'::jsonb) FROM unnest(\"i\".\"indkey\"::int2[]) WITH ORDINALITY AS key_column(attnum, position) JOIN pg_attribute key_attribute ON key_attribute.attrelid = \"i\".\"indrelid\" AND key_attribute.attnum = key_column.attnum) = ($6)::jsonb) AND (SELECT coalesce(jsonb_agg(key_option.option ORDER BY key_option.position), '[]'::jsonb) FROM unnest(\"i\".\"indoption\"::int2[]) WITH ORDINALITY AS key_option(option, position)) = ($7)::jsonb) AND \"i\".\"indpred\" IS NULL)) AS \"result\"",
+        "params": [
+          "\"public\".\"Leader_tookOffice_idx\"",
+          "i",
+          "I",
+          "\"public\".\"Leader\"",
+          "btree",
+          "[\"tookOffice\"]",
+          "[0]"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "index.RegimePeriod.RegimePeriod_countryId_idx",
+    "label": "Create index \"RegimePeriod_countryId_idx\" on \"RegimePeriod\"",
+    "operationClass": "additive",
+    "target": {
+      "id": "postgres",
+      "details": {
+        "schema": "public",
+        "objectType": "index",
+        "name": "RegimePeriod_countryId_idx",
+        "table": "RegimePeriod"
+      }
+    },
+    "precheck": [
+      {
+        "description": "ensure index \"RegimePeriod_countryId_idx\" does not exist",
+        "sql": "SELECT (to_regclass($1)) IS NULL AS \"result\"",
+        "params": [
+          "\"public\".\"RegimePeriod_countryId_idx\""
+        ],
+        "expectation": {
+          "expects": "absent",
+          "object": "index \"RegimePeriod_countryId_idx\""
+        }
+      }
+    ],
+    "execute": [
+      {
+        "description": "create index \"RegimePeriod_countryId_idx\"",
+        "sql": "CREATE INDEX \"RegimePeriod_countryId_idx\" ON \"public\".\"RegimePeriod\" (\"countryId\")",
+        "params": []
+      }
+    ],
+    "postcheck": [
+      {
+        "description": "verify index \"RegimePeriod_countryId_idx\" exists on \"RegimePeriod\" with the planned definition",
+        "sql": "SELECT EXISTS (SELECT 1 AS \"one\" FROM \"pg_class\" AS \"c\" INNER JOIN \"pg_index\" AS \"i\" ON \"i\".\"indexrelid\" = \"c\".\"oid\" INNER JOIN \"pg_am\" AS \"m\" ON \"m\".\"oid\" = \"c\".\"relam\" WHERE (\"c\".\"oid\" = to_regclass($1) AND (\"c\".\"relkind\" = $2 OR \"c\".\"relkind\" = $3) AND \"i\".\"indrelid\" = to_regclass($4) AND NOT (\"i\".\"indisunique\") AND \"m\".\"amname\" = $5 AND ((\"i\".\"indexprs\" IS NULL AND (SELECT coalesce(jsonb_agg(key_attribute.attname ORDER BY key_column.position), '[]'::jsonb) FROM unnest(\"i\".\"indkey\"::int2[]) WITH ORDINALITY AS key_column(attnum, position) JOIN pg_attribute key_attribute ON key_attribute.attrelid = \"i\".\"indrelid\" AND key_attribute.attnum = key_column.attnum) = ($6)::jsonb) AND (SELECT coalesce(jsonb_agg(key_option.option ORDER BY key_option.position), '[]'::jsonb) FROM unnest(\"i\".\"indoption\"::int2[]) WITH ORDINALITY AS key_option(option, position)) = ($7)::jsonb) AND \"i\".\"indpred\" IS NULL)) AS \"result\"",
+        "params": [
+          "\"public\".\"RegimePeriod_countryId_idx\"",
+          "i",
+          "I",
+          "\"public\".\"RegimePeriod\"",
+          "btree",
+          "[\"countryId\"]",
+          "[0]"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "foreignKey.Leader.Leader_countryId_fkey",
+    "label": "Add foreign key \"Leader_countryId_fkey\" on \"Leader\"",
+    "operationClass": "additive",
+    "target": {
+      "id": "postgres",
+      "details": {
+        "schema": "public",
+        "objectType": "foreignKey",
+        "name": "Leader_countryId_fkey",
+        "table": "Leader"
+      }
+    },
+    "precheck": [
+      {
+        "description": "ensure FK \"Leader_countryId_fkey\" does not exist",
+        "sql": "SELECT NOT EXISTS (SELECT 1 AS \"one\" FROM \"pg_constraint\" AS \"c\" INNER JOIN \"pg_namespace\" AS \"n\" ON \"n\".\"oid\" = \"c\".\"connamespace\" WHERE (\"c\".\"conname\" = $1 AND \"n\".\"nspname\" = $2 AND \"c\".\"conrelid\" = to_regclass($3))) AS \"result\"",
+        "params": [
+          "Leader_countryId_fkey",
+          "public",
+          "\"public\".\"Leader\""
+        ],
+        "expectation": {
+          "expects": "absent",
+          "object": "FK \"Leader_countryId_fkey\" on \"Leader\""
+        }
+      }
+    ],
+    "execute": [
+      {
+        "description": "add FK \"Leader_countryId_fkey\"",
+        "sql": "ALTER TABLE \"public\".\"Leader\"\nADD CONSTRAINT \"Leader_countryId_fkey\"\nFOREIGN KEY (\"countryId\")\nREFERENCES \"public\".\"Country\" (\"id\")\nON DELETE RESTRICT\nON UPDATE CASCADE"
+      }
+    ],
+    "postcheck": [
+      {
+        "description": "verify FK \"Leader_countryId_fkey\" exists with the planned columns, referenced table and actions",
+        "sql": "SELECT EXISTS (SELECT 1 AS \"one\" FROM \"pg_constraint\" AS \"c\" INNER JOIN \"pg_namespace\" AS \"n\" ON \"n\".\"oid\" = \"c\".\"connamespace\" WHERE (\"c\".\"conname\" = $1 AND \"n\".\"nspname\" = $2 AND \"c\".\"conrelid\" = to_regclass($3) AND \"c\".\"contype\" = $4 AND (SELECT coalesce(jsonb_agg(key_attribute.attname ORDER BY key_column.position), '[]'::jsonb) FROM unnest(\"c\".\"conkey\"::int2[]) WITH ORDINALITY AS key_column(attnum, position) JOIN pg_attribute key_attribute ON key_attribute.attrelid = \"c\".\"conrelid\" AND key_attribute.attnum = key_column.attnum) = ($5)::jsonb AND \"c\".\"confrelid\" = to_regclass($6) AND (SELECT coalesce(jsonb_agg(key_attribute.attname ORDER BY key_column.position), '[]'::jsonb) FROM unnest(\"c\".\"confkey\"::int2[]) WITH ORDINALITY AS key_column(attnum, position) JOIN pg_attribute key_attribute ON key_attribute.attrelid = \"c\".\"confrelid\" AND key_attribute.attnum = key_column.attnum) = ($7)::jsonb AND \"c\".\"confdeltype\" = $8 AND \"c\".\"confupdtype\" = $9)) AS \"result\"",
+        "params": [
+          "Leader_countryId_fkey",
+          "public",
+          "\"public\".\"Leader\"",
+          "f",
+          "[\"countryId\"]",
+          "\"public\".\"Country\"",
+          "[\"id\"]",
+          "r",
+          "c"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "foreignKey.RegimePeriod.RegimePeriod_countryId_fkey",
+    "label": "Add foreign key \"RegimePeriod_countryId_fkey\" on \"RegimePeriod\"",
+    "operationClass": "additive",
+    "target": {
+      "id": "postgres",
+      "details": {
+        "schema": "public",
+        "objectType": "foreignKey",
+        "name": "RegimePeriod_countryId_fkey",
+        "table": "RegimePeriod"
+      }
+    },
+    "precheck": [
+      {
+        "description": "ensure FK \"RegimePeriod_countryId_fkey\" does not exist",
+        "sql": "SELECT NOT EXISTS (SELECT 1 AS \"one\" FROM \"pg_constraint\" AS \"c\" INNER JOIN \"pg_namespace\" AS \"n\" ON \"n\".\"oid\" = \"c\".\"connamespace\" WHERE (\"c\".\"conname\" = $1 AND \"n\".\"nspname\" = $2 AND \"c\".\"conrelid\" = to_regclass($3))) AS \"result\"",
+        "params": [
+          "RegimePeriod_countryId_fkey",
+          "public",
+          "\"public\".\"RegimePeriod\""
+        ],
+        "expectation": {
+          "expects": "absent",
+          "object": "FK \"RegimePeriod_countryId_fkey\" on \"RegimePeriod\""
+        }
+      }
+    ],
+    "execute": [
+      {
+        "description": "add FK \"RegimePeriod_countryId_fkey\"",
+        "sql": "ALTER TABLE \"public\".\"RegimePeriod\"\nADD CONSTRAINT \"RegimePeriod_countryId_fkey\"\nFOREIGN KEY (\"countryId\")\nREFERENCES \"public\".\"Country\" (\"id\")\nON DELETE RESTRICT\nON UPDATE CASCADE"
+      }
+    ],
+    "postcheck": [
+      {
+        "description": "verify FK \"RegimePeriod_countryId_fkey\" exists with the planned columns, referenced table and actions",
+        "sql": "SELECT EXISTS (SELECT 1 AS \"one\" FROM \"pg_constraint\" AS \"c\" INNER JOIN \"pg_namespace\" AS \"n\" ON \"n\".\"oid\" = \"c\".\"connamespace\" WHERE (\"c\".\"conname\" = $1 AND \"n\".\"nspname\" = $2 AND \"c\".\"conrelid\" = to_regclass($3) AND \"c\".\"contype\" = $4 AND (SELECT coalesce(jsonb_agg(key_attribute.attname ORDER BY key_column.position), '[]'::jsonb) FROM unnest(\"c\".\"conkey\"::int2[]) WITH ORDINALITY AS key_column(attnum, position) JOIN pg_attribute key_attribute ON key_attribute.attrelid = \"c\".\"conrelid\" AND key_attribute.attnum = key_column.attnum) = ($5)::jsonb AND \"c\".\"confrelid\" = to_regclass($6) AND (SELECT coalesce(jsonb_agg(key_attribute.attname ORDER BY key_column.position), '[]'::jsonb) FROM unnest(\"c\".\"confkey\"::int2[]) WITH ORDINALITY AS key_column(attnum, position) JOIN pg_attribute key_attribute ON key_attribute.attrelid = \"c\".\"confrelid\" AND key_attribute.attnum = key_column.attnum) = ($7)::jsonb AND \"c\".\"confdeltype\" = $8 AND \"c\".\"confupdtype\" = $9)) AS \"result\"",
+        "params": [
+          "RegimePeriod_countryId_fkey",
+          "public",
+          "\"public\".\"RegimePeriod\"",
+          "f",
+          "[\"countryId\"]",
+          "\"public\".\"Country\"",
+          "[\"id\"]",
+          "r",
+          "c"
+        ]
+      }
+    ]
+  }
+]

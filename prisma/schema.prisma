@@ -1,55 +1,55 @@
-generator client {
-   provider = "prisma-client"
-   output   = "../src/generated/prisma"
+// use prisma-8
+
+/// The live database's Postgres version has to be at least this
+capabilities {
+  +postgres15
+  +postgresDriver
 }
 
-datasource db {
-   provider = "postgresql"
-}
+namespace public {
+  model Country {
+    id           Int                          @id @default(autoincrement())
+    name         String
+    leader       Leader[]
+    regimePeriod RegimePeriod[]
+    createdAt    DateTime(storage: timestamp) @default(now()) @onCreate(now())
+  }
 
-model Country {
-   id           Int            @id @default(autoincrement())
-   name         String
-   leader       Leader[]
-   regimePeriod RegimePeriod[]
-   createdAt    DateTime       @default(now())
-}
+  /// A run of years a country held one regime type (LIED, coded per year).
+  model RegimePeriod {
+    id        Int     @id @default(autoincrement())
+    countryId Int
+    /// LIED category 0-7, least to most democratic: `regimes` in src/data/types.ts
+    regime    Int
+    startYear Int
+    /// null = still current as of the latest data release
+    endYear   Int?
+    /// Who coded `regime`: a key of `sources` in src/data/types.ts
+    source    String
+    sourceUrl String?
+    Country   Country @relation(fields: [countryId], references: [id], onDelete: Restrict, onUpdate: Cascade)
 
-/// A run of years a country held one regime type (LIED, coded per year).
-model RegimePeriod {
-   id        Int     @id @default(autoincrement())
-   countryId Int
-   /// LIED category 0-7, least to most democratic: `regimes` in src/data/types.ts
-   regime    Int
-   startYear Int
-   /// null = still current as of the latest data release
-   endYear   Int?
-   /// Who coded `regime`: a key of `sources` in src/data/types.ts
-   source    String
-   sourceUrl String?
-   Country   Country @relation(fields: [countryId], references: [id])
+    @@index([countryId], map: "RegimePeriod_countryId_idx")
+  }
 
-   @@index([countryId])
-}
+  model Leader {
+    id               Int                           @id @default(autoincrement())
+    countryId        Int
+    name             String
+    party            String
+    leaning          Int
+    /// Who coded `leaning`: a key of `sources` in src/data/types.ts (herre, latamap, ...)
+    leaningSource    String                        @default("latamap")
+    leaningSourceUrl String?
+    /// Form of government during this term, from V-Dem: a key of `rulerTypes` in src/data/types.ts. null = none recorded
+    rulerType        String?
+    tookOffice       DateTime(storage: timestamp)
+    leftOffice       DateTime(storage: timestamp)?
+    Country          Country                       @relation(fields: [countryId], references: [id], onDelete: Restrict, onUpdate: Cascade)
+    createdAt        DateTime(storage: timestamp)  @default(now()) @onCreate(now())
 
-model Leader {
-   id               Int       @id @default(autoincrement())
-   countryId        Int
-   name             String
-   party            String
-   leaning          Int
-   /// Who coded `leaning`: a key of `sources` in src/data/types.ts (herre, latamap, ...)
-   leaningSource    String    @default("latamap")
-   leaningSourceUrl String?
-   /// Form of government during this term, from V-Dem: a key of `rulerTypes` in src/data/types.ts. null = none recorded
-   rulerType        String?
-   tookOffice       DateTime
-   leftOffice       DateTime?
-   Country          Country   @relation(fields: [countryId], references: [id])
-   createdAt        DateTime  @default(now())
-
-   @@index([countryId])
-   @@index([createdAt])
-   @@index([tookOffice])
-   @@map("Leader")
+    @@index([countryId], map: "Leader_countryId_idx")
+    @@index([createdAt], map: "Leader_createdAt_idx")
+    @@index([tookOffice], map: "Leader_tookOffice_idx")
+  }
 }

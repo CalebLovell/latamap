@@ -19,12 +19,6 @@ updates:
         patterns: ["*"]
         update-types: ["minor", "patch"]
     ignore:
-      # Prisma 8 replaces the client, schema format and migrations. Prisma 7 is
-      # supported until June 2028, so move deliberately, not through a bump.
-      - dependency-name: "prisma"
-        update-types: ["version-update:semver-major"]
-      - dependency-name: "@prisma/*"
-        update-types: ["version-update:semver-major"]
       # Should match the Node.js major the app runs on
       - dependency-name: "@types/node"
         update-types: ["version-update:semver-major"]

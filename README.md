@@ -45,13 +45,15 @@ An interactive visual timeline of the political history of Latin America, featur
 | `npm run test:e2e` | Run Playwright e2e tests |
 | `npm run test:all` | Run all tests |
 | `npm run clean` | Lint, format, and typecheck |
-| `npm run db:migrate` | Run Prisma migrations |
+| `npm run db:dev` / `db:dev:stop` | Start/stop a local database (no Docker) |
+| `npm run db:push` | Make the local database match the schema |
+| `npm run db:migrate` | Write a migration for a schema change and apply it |
 | `npm run db:studio` | Open Prisma Studio |
-| `npm run db:reset` | Reset and re-seed database |
+| `npm run db:seed` | Make the data match the seed files |
 
 ## Database
 
-- PostgreSQL is required. Set `DATABASE_URL` in `.env`.
+- PostgreSQL 15 or later is required. Set `DATABASE_URL` in `.env`.
   - Ex: Railway > Project > Variable > DATABASE_URL
-- Schema is defined in `prisma/schema.prisma`
+- Schema is defined in `prisma/schema.prisma`; run `npm run db:generate` after changing it
 - Seed data is in `prisma/seed.ts`
