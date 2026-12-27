@@ -36,7 +36,7 @@ export const Country = ({
 
 	const name = feature.properties?.ADMIN;
 	const label = i18n.data(String(name));
-	const ISO_A3 = feature.properties?.ISO_A3;
+	const code = i18n.countryCode(String(feature.properties?.ISO_A3));
 	const fill = leader
 		? getLeaningColors(scheme)[
 				leader.leaning as keyof ReturnType<typeof getLeaningColors>
@@ -112,7 +112,7 @@ export const Country = ({
 					alignmentBaseline: `middle`,
 				}}
 			>
-				{ISO_A3}
+				{code}
 			</text>
 		</>
 	);
