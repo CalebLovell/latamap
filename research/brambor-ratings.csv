@@ -1,0 +1,1182 @@
+country,id,name,party,took_office,left_office,old,new,brambor_name,brambor_code
+United States of America,26000,George Washington,Unaffiliated,1789-04-30,1797-03-04,CENTRIST,UNRATED,,
+United States of America,26001,John Adams,Federalist Party,1797-03-04,1801-03-04,RIGHT,UNRATED,,
+United States of America,26002,Thomas Jefferson,Democratic-Republican Party,1801-03-04,1809-03-04,RIGHT,UNRATED,,
+United States of America,26003,James Madison,Democratic-Republican Party,1809-03-04,1817-03-04,RIGHT,UNRATED,,
+United States of America,26004,James Monroe,Democratic-Republican Party,1817-03-04,1825-03-04,RIGHT,UNRATED,,
+United States of America,26005,John Quincy Adams,Democratic-Republican Party,1825-03-04,1829-03-04,RIGHT,UNRATED,,
+United States of America,26006,Andrew Jackson,Democratic Party,1829-03-04,1837-03-04,LEFT,UNRATED,,
+United States of America,26007,Martin Van Buren,Democratic Party,1837-03-04,1841-03-04,LEFT,UNRATED,,
+United States of America,26008,William Henry Harrison,Whig Party,1841-03-04,1841-04-04,RIGHT,UNRATED,,
+United States of America,26009,John Tyler,Whig Party,1841-04-04,1845-03-04,RIGHT,UNRATED,,
+United States of America,26010,James K. Polk,Democratic Party,1845-03-04,1849-03-04,LEFT,UNRATED,,
+United States of America,26011,Zachary Taylor,Whig Party,1849-03-04,1850-07-09,RIGHT,UNRATED,,
+United States of America,26012,Millard Fillmore,Whig Party,1850-07-09,1853-03-04,RIGHT,UNRATED,,
+United States of America,26013,Franklin Pierce,Democratic Party,1853-03-04,1857-03-04,LEFT,UNRATED,,
+United States of America,26014,James Buchanan,Democratic Party,1857-03-04,1861-03-04,LEFT,UNRATED,,
+United States of America,26015,Abraham Lincoln,Republican Party & National Union Party,1861-03-04,1865-04-15,CENTRIST,UNRATED,,
+United States of America,26016,Andrew Johnson,Democratic Party & National Union Party,1865-04-15,1869-03-04,LEFT,UNRATED,,
+United States of America,26017,Ulysses S. Grant,Republican Party,1869-03-04,1877-03-04,RIGHT,RIGHT,Ulysses S. Grant,R
+United States of America,26018,Rutherford B. Hayes,Republican Party,1877-03-04,1881-03-04,RIGHT,RIGHT,Rutherford B. Hayes,R
+United States of America,26019,James A. Garfield,Republican Party,1881-03-04,1881-09-19,RIGHT,RIGHT,James A. Garfield,R
+United States of America,26020,Chester A. Arthur,Republican Party,1881-09-19,1885-03-04,RIGHT,RIGHT,Chester A. Arthur,R
+United States of America,26021,Grover Cleveland,Democratic Party,1885-03-04,1889-03-04,LEFT,RIGHT,Grover Cleveland,R
+United States of America,26022,Benjamin Harrison,Republican Party,1889-03-04,1893-03-04,RIGHT,RIGHT,Benjamin Harrison,R
+United States of America,26023,Grover Cleveland,Democratic Party,1893-03-04,1897-03-04,LEFT,RIGHT,Grover Cleveland,R
+United States of America,26024,William McKinley,Republican Party,1897-03-04,1901-09-14,RIGHT,RIGHT,William McKinley,R
+United States of America,26025,Theodore Roosevelt,Republican Party,1901-09-14,1909-03-04,RIGHT,CENTRIST,Theodore Roosevelt,C
+United States of America,26026,William Howard Taft,Republican Party,1909-03-04,1913-03-04,RIGHT,RIGHT,William Howard Taft,R
+United States of America,26027,Woodrow Wilson,Democratic Party,1913-03-04,1921-03-04,LEFT,CENTRIST,Woodrow Wilson,C
+United States of America,26028,Warren G. Harding,Republican Party,1921-03-04,1923-08-02,RIGHT,RIGHT,Warren G. Harding,R
+United States of America,26029,Calvin Coolidge,Republican Party,1923-08-02,1929-03-04,RIGHT,RIGHT,Calvin Coolidge,R
+United States of America,26030,Herbert Hoover,Republican Party,1929-03-04,1933-03-04,RIGHT,RIGHT,Herbert Hoover,R
+United States of America,26031,Franklin D. Roosevelt,Democratic Party,1933-03-04,1945-04-12,LEFT,LEFT,Franklin D. Roosevelt,L
+Mexico,18000,Viceroyalty of New Spain,Kingdom of Spain,1521-08-18,1821-09-28,MONARCHY,UNRATED,,
+Mexico,18001,First Regency,First Mexican Empire,1821-09-28,1822-04-11,MONARCHY,UNRATED,,
+Mexico,18002,Second Regency,Second Mexican Empire,1822-04-11,1822-05-19,MONARCHY,UNRATED,,
+Mexico,18003,Agustín I,Royal House of Agustín de Iturbide I,1822-05-19,1823-04-01,MONARCHY,UNRATED,,
+Mexico,18004,Provisional Government of Mexico,Provisional Government of Mexico,1823-04-01,1824-10-10,CENTRIST,UNRATED,,
+Mexico,18005,Guadalupe Victoria,Independent,1824-10-10,1829-04-01,CENTRIST,UNRATED,,
+Mexico,18006,Vicente Guerrero,Liberal Party,1829-04-01,1829-12-17,LEFT,UNRATED,,
+Mexico,18007,José María Bocanegra,Liberal Party,1829-12-17,1829-12-23,LEFT,UNRATED,,
+Mexico,18008,Vélez -Quintanar-Alaman,Liberal Party,1829-12-23,1830-01-01,LEFT,UNRATED,,
+Mexico,18009,Anastasio Bustamante,Conservative Party,1830-01-01,1832-08-14,RIGHT,UNRATED,,
+Mexico,18010,Melchor Múzquiz,Liberal Party,1832-08-14,1832-12-24,LEFT,UNRATED,,
+Mexico,18011,Manuel Gómez Pedraza,Liberal Party,1832-12-24,1833-04-01,LEFT,UNRATED,,
+Mexico,18012,Valentín Gómez Farías,Liberal Party,1833-04-01,1833-05-16,LEFT,UNRATED,,
+Mexico,18013,Antonio López de Santa Anna,Liberal Party,1833-05-16,1833-06-03,LEFT,UNRATED,,
+Mexico,18014,Valentín Gómez Farías,Liberal Party,1833-06-03,1833-06-18,LEFT,UNRATED,,
+Mexico,18015,Antonio López de Santa Anna,Liberal Party,1833-06-18,1833-07-05,LEFT,UNRATED,,
+Mexico,18016,Valentín Gómez Farías,Liberal Party,1833-07-05,1833-10-27,LEFT,UNRATED,,
+Mexico,18017,Antonio López de Santa Anna,Conservative Party,1833-10-27,1833-12-16,RIGHT,UNRATED,,
+Mexico,18018,Valentín Gómez Farías,Liberal Party,1833-12-16,1834-04-24,LEFT,UNRATED,,
+Mexico,18019,Antonio López de Santa Anna,Conservative Party,1834-04-24,1835-01-27,RIGHT,UNRATED,,
+Mexico,18020,Miguel Barragán,Liberal Party,1835-01-27,1836-02-27,LEFT,UNRATED,,
+Mexico,18021,José Justo Corro,Conservative Party,1836-02-27,1837-04-19,RIGHT,UNRATED,,
+Mexico,18022,Anastasio Bustamante,Conservative Party,1837-04-19,1839-03-18,RIGHT,UNRATED,,
+Mexico,18023,Antonio López de Santa Anna,Conservative Party,1839-03-18,1839-07-11,RIGHT,UNRATED,,
+Mexico,18024,Nicolás Bravo,Conservative Party,1839-07-11,1839-07-19,RIGHT,UNRATED,,
+Mexico,18025,Anastasio Bustamante,Conservative Party,1839-07-19,1841-09-22,RIGHT,UNRATED,,
+Mexico,18026,Francisco Javier Echeverría,Conservative Party,1841-09-22,1841-10-10,RIGHT,UNRATED,,
+Mexico,18027,Antonio López de Santa Anna,Conservative Party,1841-10-10,1842-10-26,RIGHT,UNRATED,,
+Mexico,18028,Nicolás Bravo,Conservative Party,1842-10-26,1843-03-04,RIGHT,UNRATED,,
+Mexico,18029,Antonio López de Santa Anna,Conservative Party,1843-03-04,1843-10-04,RIGHT,UNRATED,,
+Mexico,18030,Valentín Canalizo,Conservative Party,1843-10-04,1844-06-04,RIGHT,UNRATED,,
+Mexico,18031,Antonio López de Santa Anna,Conservative Party,1844-06-04,1844-09-12,RIGHT,UNRATED,,
+Mexico,18032,José Joaquín de Herrera,Liberal Party,1844-09-12,1844-09-21,LEFT,UNRATED,,
+Mexico,18033,Valentín Canalizo,Conservative Party,1844-09-21,1844-12-06,RIGHT,UNRATED,,
+Mexico,18034,José Joaquín de Herrera,Liberal Party,1844-12-06,1845-12-31,LEFT,UNRATED,,
+Mexico,18035,Mariano Paredes,Conservative Party,1845-12-31,1846-07-28,RIGHT,UNRATED,,
+Mexico,18036,Nicolás Bravo,Conservative Party,1846-07-28,1846-08-05,RIGHT,UNRATED,,
+Mexico,18037,José Mariano Salas,Conservative Party,1846-08-05,1846-12-23,RIGHT,UNRATED,,
+Mexico,18038,Valentín Gómez Farías,Liberal Party,1846-12-23,1847-03-21,LEFT,UNRATED,,
+Mexico,18039,Antonio López de Santa Anna,Conservative Party,1847-03-21,1847-04-02,RIGHT,UNRATED,,
+Mexico,18040,Pedro María de Anaya,Liberal Party,1847-04-02,1847-05-20,LEFT,UNRATED,,
+Mexico,18041,Antonio López de Santa Anna,Conservative Party,1847-05-20,1847-09-16,RIGHT,UNRATED,,
+Mexico,18042,Manuel de la Peña y Peña,Liberal Party,1847-09-16,1847-11-13,LEFT,UNRATED,,
+Mexico,18043,Pedro María de Anaya,Liberal Party,1847-11-13,1848-01-08,LEFT,UNRATED,,
+Mexico,18044,Manuel de la Peña y Peña,Liberal Party,1848-01-08,1848-06-03,LEFT,UNRATED,,
+Mexico,18045,José Joaquín de Herrera,Liberal Party,1848-06-03,1851-01-15,LEFT,UNRATED,,
+Mexico,18046,Mariano Arista,Liberal Party,1851-01-15,1853-01-06,LEFT,UNRATED,,
+Mexico,18047,Juan Bautista Ceballos,Liberal Party,1853-01-06,1853-02-08,LEFT,UNRATED,,
+Mexico,18048,Manuel María Lombardini,Conservative Party,1853-02-08,1853-04-20,RIGHT,UNRATED,,
+Mexico,18049,Antonio López de Santa Anna,Conservative Party,1853-04-20,1855-08-05,RIGHT,UNRATED,,
+Mexico,18050,Martín Carrera,Conservative Party,1855-08-05,1855-09-12,RIGHT,UNRATED,,
+Mexico,18051,Rómulo Díaz de la Vega,Conservative Party,1855-09-12,1855-10-04,RIGHT,UNRATED,,
+Mexico,18052,Juan Álvarez,Liberal Party,1855-10-04,1855-12-11,LEFT,UNRATED,,
+Mexico,18053,Ignacio Comonfort,Liberal Party,1855-12-11,1857-12-18,LEFT,UNRATED,,
+Mexico,18054,Benito Juárez,Liberal Party,1857-12-18,1872-07-18,LEFT,CENTRIST,Benito Juárez,C
+Mexico,18055,Sebastián Lerdo de Tejada,Liberal Party,1872-07-18,1876-11-20,LEFT,CENTRIST,Sebastián Lerdo de Tejada,C
+Mexico,18056,José María Iglesias,Liberal Party,1876-11-20,1876-11-28,LEFT,UNRATED,,
+Mexico,18057,Porfirio Díaz,Liberal Party,1876-11-28,1876-12-06,RIGHT,CENTRIST,Porfirio Díaz,C
+Mexico,18058,Juan N. Méndez,Liberal Party,1876-12-06,1877-02-17,LEFT,UNRATED,,
+Mexico,18059,Porfirio Díaz,Liberal Party,1877-02-17,1880-12-01,RIGHT,CENTRIST,Porfirio Díaz,C
+Mexico,18060,Manuel González Flores,Liberal Party,1880-12-01,1884-12-01,LEFT,CENTRIST,Manuel González,C
+Mexico,18061,Porfirio Díaz,National Porfirist Party,1884-12-01,1911-05-25,RIGHT,CENTRIST,Porfirio Díaz,C
+Mexico,18062,Francisco León de la Barra,Independent,1911-05-25,1911-11-06,CENTRIST,UNRATED,,O
+Mexico,18063,Francisco I. Madero,Progressive Constitutionalist Party,1911-11-06,1913-02-19,CENTRIST,CENTRIST,Francisco I. Madero,C
+Mexico,18064,Pedro Lascuráin,Independent,1913-02-19,1913-02-19,CENTRIST,UNRATED,,
+Mexico,18065,Victoriano Huerta,Independent,1913-02-19,1914-07-15,CENTRIST,UNRATED,,O
+Mexico,18066,Francisco S. Carvajal,Independent,1914-07-15,1914-08-13,CENTRIST,UNRATED,,
+Mexico,18067,Venustiano Carranza,Liberal Constitutionalist Party,1914-08-13,1920-05-21,RIGHT,RIGHT,Venustiano Carranza,R
+Mexico,18068,Adolfo de la Huerta,Liberal Constitutionalist Party,1920-05-21,1920-12-01,RIGHT,UNRATED,,O
+Mexico,18069,Álvaro Obregón,Laborist Party,1920-12-01,1924-12-01,LEFT,LEFT,Álvaro Obregón,L
+Mexico,18070,Plutarco Elías Calles,Laborist Party,1924-12-01,1928-12-01,LEFT,RIGHT,Plutarco Elías Calles,R
+Mexico,18071,Emilio Portes Gil,Institutional Revolutionary Party,1928-12-01,1930-02-05,RIGHT,RIGHT,Emilio Portes Gil,R
+Mexico,18072,Pascual Ortiz Rubio,Institutional Revolutionary Party,1930-02-05,1932-09-04,RIGHT,RIGHT,Pascual Ortiz Rubio,R
+Mexico,18073,Abelardo L. Rodríguez,Institutional Revolutionary Party,1932-09-04,1934-12-01,RIGHT,RIGHT,Abelardo L. Rodríguez,R
+Mexico,18074,Lázaro Cárdenas,Institutional Revolutionary Party,1934-12-01,1940-12-01,LEFT,LEFT,Lázaro Cárdenas,L
+Guatemala,13000,Captaincy General of Guatemala,Kingdom of Spain,1609-01-01,1821-09-15,MONARCHY,UNRATED,,
+Guatemala,13001,Gabino Gaínza,Military / Central American Independence,1821-09-15,1822-01-05,MILITARY,UNRATED,,
+Guatemala,13002,Agustín de Iturbide,First Mexican Empire,1822-01-05,1823-07-01,MONARCHY,UNRATED,,
+Guatemala,13003,Vicente Filísola - Federal Republic of Central America,Independent,1823-07-01,1823-07-10,CENTRIST,UNRATED,,
+Guatemala,13004,First Triumvirate - Federal Republic of Central America,Independent,1823-07-10,1823-10-04,CENTRIST,UNRATED,,
+Guatemala,13005,Second Triumvirate - Federal Republic of Central America,Independent,1823-10-04,1825-04-29,CENTRIST,UNRATED,,
+Guatemala,13006,Manuel José Arce - Federal Republic of Central America,Liberal,1825-04-29,1829-04-13,LEFT,UNRATED,,
+Guatemala,13007,Mariano Beltranena y Llano - Federal Republic of Central America,Liberal,1829-04-13,1829-06-14,LEFT,UNRATED,,
+Guatemala,13008,Francisco Morazán - Federal Republic of Central America,Liberal,1829-06-14,1829-06-25,LEFT,UNRATED,,
+Guatemala,13009,José Francisco Barrundia - Federal Republic of Central America,Liberal,1829-06-25,1830-09-16,LEFT,UNRATED,,
+Guatemala,13010,Francisco Morazán - Federal Republic of Central America,Liberal,1830-09-16,1834-09-16,LEFT,UNRATED,,
+Guatemala,13011,José Gregorio Salazar - Federal Republic of Central America,Liberal,1834-09-16,1835-02-14,LEFT,UNRATED,,
+Guatemala,13012,Francisco Morazán - Federal Republic of Central America,Liberal,1835-02-14,1839-02-01,LEFT,UNRATED,,
+Guatemala,13013,Diego Vigil y Cocaña - Federal Republic of Central America,Liberal,1839-02-01,1839-12-03,LEFT,UNRATED,,
+Guatemala,13014,Mariano Rivera Paz,Conservative Party,1839-12-03,1842-02-25,RIGHT,UNRATED,,
+Guatemala,13015,José Venancio López,Independent,1842-02-25,1842-05-14,CENTRIST,UNRATED,,
+Guatemala,13016,Mariano Rivera Paz,Conservative Party,1842-05-14,1844-12-14,RIGHT,UNRATED,,
+Guatemala,13017,Rafael Carrera,Conservative Party,1844-12-14,1848-08-16,RIGHT,UNRATED,,
+Guatemala,13018,Juan Antonio Martínez,Conservative Party,1848-08-16,1848-11-28,RIGHT,UNRATED,,
+Guatemala,13019,Mariano Paredes,Independent,1849-01-01,1851-11-06,CENTRIST,UNRATED,,
+Guatemala,13020,José Bernardo Escobar,Conservative Party,1848-11-28,1849-01-01,RIGHT,UNRATED,,
+Guatemala,13021,Rafael Carrera,Conservative Party,1851-11-06,1865-04-14,RIGHT,UNRATED,,
+Guatemala,13022,Pedro de Aycinena y Piñol,Conservative Party,1865-04-14,1865-05-24,RIGHT,UNRATED,,
+Guatemala,13023,Vicente Cerna Sandoval,Conservative Party,1865-05-24,1871-06-29,RIGHT,UNRATED,,
+Guatemala,13024,Miguel García Granados,Liberal Party,1871-06-29,1873-06-04,LEFT,UNRATED,,
+Guatemala,13025,Justo Rufino Barrios,Liberal Party,1873-06-04,1885-04-02,LEFT,UNRATED,,
+Guatemala,13026,Alejandro M. Sinibaldi,Liberal Party,1885-04-02,1885-04-06,LEFT,UNRATED,,
+Guatemala,13027,Manuel Barillas,Liberal Party,1885-04-06,1892-03-15,LEFT,UNRATED,,
+Guatemala,13028,José María Reina Barrios,Liberal Party,1892-03-15,1898-02-08,LEFT,UNRATED,,
+Guatemala,13029,Manuel Estrada Cabrera,Liberal Party,1898-02-08,1920-04-15,LEFT,UNRATED,,
+Guatemala,13030,Carlos Herrera y Luna,Unionist Party,1920-04-15,1921-12-10,RIGHT,UNRATED,,
+Guatemala,13031,José María Orellana Pinto,Liberal Party,1921-12-10,1926-09-26,LEFT,UNRATED,,
+Guatemala,13032,Lázaro Chacón González,Unionist Party,1926-09-26,1931-01-02,RIGHT,UNRATED,,
+Guatemala,13033,José María Reina Andrade,Liberal Party,1931-01-02,1931-02-14,LEFT,UNRATED,,
+Guatemala,13034,Jorge Ubico Castañeda,Progressive Liberal Party,1931-02-14,1944-07-04,RIGHT,UNRATED,,
+Guatemala,13035,Juan Federico Ponce Vaides,Progressive Liberal Party,1944-07-04,1944-10-20,RIGHT,UNRATED,,
+Guatemala,13036,Revolutionary Government Junta,Armed Forces of Guatemala,1944-10-20,1945-03-15,CENTRIST,UNRATED,,
+El Salvador,12000,Captaincy General of Guatemala,Kingdom of Spain,1609-01-01,1821-09-15,MONARCHY,UNRATED,,
+El Salvador,12001,Gabino Gaínza,Military / Central American Independence,1821-09-15,1822-01-05,MILITARY,UNRATED,,
+El Salvador,12002,Agustín de Iturbide,First Mexican Empire,1822-01-05,1823-07-01,MONARCHY,UNRATED,,
+El Salvador,12003,Vicente Filísola - Federal Republic of Central America,Independent,1823-07-01,1823-07-10,CENTRIST,UNRATED,,
+El Salvador,12004,First Triumvirate - Federal Republic of Central America,Independent,1823-07-10,1823-10-04,CENTRIST,UNRATED,,
+El Salvador,12005,Second Triumvirate - Federal Republic of Central America,Independent,1823-10-04,1825-04-29,CENTRIST,UNRATED,,
+El Salvador,12006,Manuel José Arce - Federal Republic of Central America,Liberal,1825-04-29,1829-04-13,LEFT,UNRATED,,
+El Salvador,12007,Mariano Beltranena y Llano - Federal Republic of Central America,Liberal,1829-04-13,1829-06-14,LEFT,UNRATED,,
+El Salvador,12008,Francisco Morazán - Federal Republic of Central America,Liberal,1829-06-14,1829-06-25,LEFT,UNRATED,,
+El Salvador,12009,José Francisco Barrundia - Federal Republic of Central America,Liberal,1829-06-25,1830-09-16,LEFT,UNRATED,,
+El Salvador,12010,Francisco Morazán - Federal Republic of Central America,Liberal,1830-09-16,1834-09-16,LEFT,UNRATED,,
+El Salvador,12011,José Gregorio Salazar - Federal Republic of Central America,Liberal,1834-09-16,1835-02-14,LEFT,UNRATED,,
+El Salvador,12012,Francisco Morazán - Federal Republic of Central America,Liberal,1835-02-14,1839-02-01,LEFT,UNRATED,,
+El Salvador,12013,Diego Vigil y Cocaña - Federal Republic of Central America,Liberal,1839-02-01,1840-03-31,LEFT,UNRATED,,
+El Salvador,12014,José María Silva,Independent,1840-03-31,1840-04-05,CENTRIST,UNRATED,,
+El Salvador,12015,Municipal Council of San Salvador,Independent,1840-04-05,1840-04-15,CENTRIST,UNRATED,,
+El Salvador,12016,Antonio José Cañas,Independent,1840-04-15,1840-09-20,CENTRIST,UNRATED,,
+El Salvador,12017,Norberto Ramírez,Independent,1840-09-20,1841-01-07,CENTRIST,UNRATED,,
+El Salvador,12018,Juan Lindo,Conservative Party,1841-01-07,1841-02-22,RIGHT,UNRATED,,
+El Salvador,12019,Juan Lindo,Conservative Party,1841-02-22,1841-06-20,RIGHT,UNRATED,,
+El Salvador,12020,Pedro José Arce,Independent,1841-06-20,1841-06-28,CENTRIST,UNRATED,,
+El Salvador,12021,Juan Lindo,Conservative Party,1841-06-28,1842-02-01,RIGHT,UNRATED,,
+El Salvador,12022,José Escolástico Marín,Independent,1842-02-01,1842-04-12,CENTRIST,UNRATED,,
+El Salvador,12023,Juan José Guzmán,Conservative Party,1842-04-12,1842-06-30,RIGHT,UNRATED,,
+El Salvador,12024,Dionisio Villacorta,Independent,1842-06-30,1842-07-19,CENTRIST,UNRATED,,
+El Salvador,12025,José Escolástico Marín,Independent,1842-07-19,1842-09-26,CENTRIST,UNRATED,,
+El Salvador,12026,Juan José Guzmán,Conservative Party,1842-09-26,1843-12-10,RIGHT,UNRATED,,
+El Salvador,12027,Cayetano Molina,Independent,1843-12-10,1843-12-20,CENTRIST,UNRATED,,
+El Salvador,12028,Pedro José Arce,Independent,1843-12-20,1843-12-29,CENTRIST,UNRATED,,
+El Salvador,12029,Cayetano Molina,Independent,1843-12-29,1844-01-01,CENTRIST,UNRATED,,
+El Salvador,12030,Pedro José Arce,Independent,1844-01-01,1844-02-01,CENTRIST,UNRATED,,
+El Salvador,12031,Fermín Palacios,Independent,1844-02-01,1844-02-07,CENTRIST,UNRATED,,
+El Salvador,12032,Francisco Malespín,Conservative Party,1844-02-07,1845-02-16,RIGHT,UNRATED,,
+El Salvador,12033,Fermín Palacios,Independent,1845-02-16,1845-04-25,CENTRIST,UNRATED,,
+El Salvador,12034,Joaquín Eufrasio Guzmán,Conservative Party,1845-04-25,1846-02-01,RIGHT,UNRATED,,
+El Salvador,12035,Fermín Palacios,Independent,1846-02-01,1846-02-21,CENTRIST,UNRATED,,
+El Salvador,12036,Eugenio Aguilar,Liberal Party,1846-02-21,1846-07-12,LEFT,UNRATED,,
+El Salvador,12037,Fermín Palacios,Independent,1846-07-12,1846-07-21,CENTRIST,UNRATED,,
+El Salvador,12038,Eugenio Aguilar,Liberal Party,1846-07-21,1848-02-01,LEFT,UNRATED,,
+El Salvador,12039,Tomás Medina,Independent,1848-02-01,1848-02-03,CENTRIST,UNRATED,,
+El Salvador,12040,José Félix Quirós,Independent,1848-02-03,1848-02-07,CENTRIST,UNRATED,,
+El Salvador,12041,Doroteo Vasconcelos,Liberal Party,1848-02-07,1850-01-26,LEFT,UNRATED,,
+El Salvador,12042,Ramón Rodríguez,Independent,1850-01-26,1850-02-01,CENTRIST,UNRATED,,
+El Salvador,12043,Doroteo Vasconcelos,Liberal Party,1850-02-01,1851-01-12,LEFT,UNRATED,,
+El Salvador,12044,Francisco Dueñas,Conservative Party,1851-01-12,1851-03-01,RIGHT,UNRATED,,
+El Salvador,12045,José Félix Quirós,Independent,1851-03-01,1851-05-03,CENTRIST,UNRATED,,
+El Salvador,12046,Francisco Dueñas,Conservative Party,1851-05-03,1852-01-30,RIGHT,UNRATED,,
+El Salvador,12047,José María San Martín,Conservative Party,1852-01-30,1852-02-01,RIGHT,UNRATED,,
+El Salvador,12048,Francisco Dueñas,Conservative Party,1852-02-01,1854-02-01,RIGHT,UNRATED,,
+El Salvador,12049,Vicente Gómez,Independent,1854-02-01,1854-02-15,CENTRIST,UNRATED,,
+El Salvador,12050,José María San Martín,Conservative Party,1854-02-15,1856-02-01,RIGHT,UNRATED,,
+El Salvador,12051,Francisco Dueñas,Conservative Party,1856-02-01,1856-02-12,RIGHT,UNRATED,,
+El Salvador,12052,Rafael Campo,Conservative Party,1856-02-12,1856-05-12,RIGHT,UNRATED,,
+El Salvador,12053,Francisco Dueñas,Conservative Party,1856-05-12,1856-07-19,RIGHT,UNRATED,,
+El Salvador,12054,Rafael Campo,Conservative Party,1856-07-19,1858-02-01,RIGHT,UNRATED,,
+El Salvador,12055,Lorenzo Zepeda,Independent,1858-02-01,1858-02-07,CENTRIST,UNRATED,,
+El Salvador,12056,Miguel Santín del Castillo,Conservative Party,1858-02-07,1858-06-24,RIGHT,UNRATED,,
+El Salvador,12057,Gerardo Barrios,Liberal Party,1858-06-24,1858-09-18,LEFT,UNRATED,,
+El Salvador,12058,Miguel Santín del Castillo,Conservative Party,1858-09-18,1859-01-19,RIGHT,UNRATED,,
+El Salvador,12059,Joaquín Eufrasio Guzmán,Conservative Party,1859-01-19,1859-02-15,RIGHT,UNRATED,,
+El Salvador,12060,José María Peralta,Independent,1859-02-15,1859-03-12,CENTRIST,UNRATED,,
+El Salvador,12061,Gerardo Barrios,Liberal Party,1859-03-12,1860-02-01,LEFT,UNRATED,,
+El Salvador,12062,Gerardo Barrios,Liberal Party,1860-02-01,1860-12-16,LEFT,UNRATED,,
+El Salvador,12063,José María Peralta,Independent,1860-12-16,1861-02-07,CENTRIST,UNRATED,,
+El Salvador,12064,Gerardo Barrios,Liberal Party,1861-02-07,1863-10-26,LEFT,UNRATED,,
+El Salvador,12065,Francisco Dueñas,Conservative Party,1863-10-26,1865-02-01,RIGHT,UNRATED,,
+El Salvador,12066,Francisco Dueñas,Conservative Party,1865-02-01,1871-04-12,RIGHT,UNRATED,,
+El Salvador,12067,Santiago González Portillo,Liberal Party,1871-04-12,1872-02-01,LEFT,UNRATED,,
+El Salvador,12068,Santiago González Portillo,Liberal Party,1872-02-01,1872-05-10,LEFT,UNRATED,,
+El Salvador,12069,Manuel Méndez,Independent,1872-05-10,1872-06-16,CENTRIST,UNRATED,,
+El Salvador,12070,Santiago González Portillo,Liberal Party,1872-06-16,1876-02-01,LEFT,UNRATED,,
+El Salvador,12071,Andrés del Valle,Liberal Party,1876-02-01,1876-05-01,LEFT,UNRATED,,
+El Salvador,12072,Rafael Zaldívar,Liberal Party,1876-05-01,1885-06-21,LEFT,UNRATED,,
+El Salvador,12073,Francisco Menéndez,Armed Forces of El Salvador - Liberal Party,1885-06-21,1890-06-22,LEFT,UNRATED,,
+El Salvador,12074,Carlos Basilio Ezeta y León,Armed Forces of El Salvador - Liberal Party,1890-06-22,1894-06-10,LEFT,UNRATED,,
+El Salvador,12075,Rafael Antonio Gutiérrez,Armed Forces of El Salvador - Liberal Party,1894-06-10,1898-11-14,LEFT,UNRATED,,
+El Salvador,12076,Tomás Regalado,Armed Forces of El Salvador - Liberal Party,1898-11-14,1903-03-01,LEFT,UNRATED,,
+El Salvador,12077,Pedro José Escalón,Armed Forces of El Salvador - Conservative Party,1903-03-01,1907-03-01,RIGHT,UNRATED,,
+El Salvador,12078,Fernando Figueroa,Armed Forces of El Salvador - Liberal Party,1907-03-01,1911-03-01,LEFT,UNRATED,,
+El Salvador,12079,Manuel Enrique Araujo,Independent,1911-03-01,1913-02-08,CENTRIST,UNRATED,,
+El Salvador,12080,Carlos Meléndez,National Democratic Party,1913-02-08,1914-08-29,CENTRIST,UNRATED,,
+El Salvador,12081,Alfonso Quiñónez Molina,National Democratic Party,1914-08-29,1915-03-01,CENTRIST,UNRATED,,
+El Salvador,12082,Carlos Meléndez,National Democratic Party,1915-03-01,1918-12-21,CENTRIST,UNRATED,,
+El Salvador,12083,Alfonso Quiñónez Molina,National Democratic Party,1918-12-21,1919-03-01,CENTRIST,UNRATED,,
+El Salvador,12084,Jorge Meléndez,National Democratic Party,1919-03-01,1923-03-01,CENTRIST,UNRATED,,
+El Salvador,12085,Alfonso Quiñónez Molina,National Democratic Party,1923-03-01,1927-03-01,CENTRIST,UNRATED,,
+El Salvador,12086,Pío Romero Bosque,National Democratic Party,1927-03-01,1931-03-01,CENTRIST,UNRATED,,
+El Salvador,12087,Arturo Araujo,Labor Party,1931-03-01,1931-12-04,LEFT,UNRATED,,
+El Salvador,12088,Maximiliano Hernández Martínez,National Pro Patria Party,1931-12-04,1934-08-29,RIGHT,UNRATED,,
+El Salvador,12089,Andrés Ignacio Menéndez,Armed Forces of El Salvador / National Pro-Patria Party,1934-08-29,1935-03-01,RIGHT,UNRATED,,
+El Salvador,12090,Maximiliano Hernández Martínez,National Pro Patria Party,1935-03-01,1944-05-09,RIGHT,UNRATED,,
+El Salvador,12091,Andrés Ignacio Menéndez,Armed Forces of El Salvador / National Pro-Patria Party,1944-05-09,1944-10-21,RIGHT,UNRATED,,
+El Salvador,12092,Osmín Aguirre y Salinas,Armed Forces of El Salvador,1944-10-21,1945-03-01,RIGHT,UNRATED,,
+Honduras,16000,Captaincy General of Guatemala,Kingdom of Spain,1609-01-01,1821-09-15,MONARCHY,UNRATED,,
+Honduras,16001,Gabino Gaínza,Military / Central American Independence,1821-09-15,1822-01-05,MILITARY,UNRATED,,
+Honduras,16002,Agustín de Iturbide,First Mexican Empire,1822-01-05,1823-07-01,MONARCHY,UNRATED,,
+Honduras,16003,Vicente Filísola - Federal Republic of Central America,Independent,1823-07-01,1823-07-10,CENTRIST,UNRATED,,
+Honduras,16004,First Triumvirate - Federal Republic of Central America,Independent,1823-07-10,1823-10-04,CENTRIST,UNRATED,,
+Honduras,16005,Second Triumvirate - Federal Republic of Central America,Independent,1823-10-04,1825-04-29,CENTRIST,UNRATED,,
+Honduras,16006,Manuel José Arce - Federal Republic of Central America,Liberal,1825-04-29,1829-04-13,LEFT,UNRATED,,
+Honduras,16007,Mariano Beltranena y Llano - Federal Republic of Central America,Liberal,1829-04-13,1829-06-14,LEFT,UNRATED,,
+Honduras,16008,Francisco Morazán - Federal Republic of Central America,Liberal,1829-06-14,1829-06-25,LEFT,UNRATED,,
+Honduras,16009,José Francisco Barrundia - Federal Republic of Central America,Liberal,1829-06-25,1830-09-16,LEFT,UNRATED,,
+Honduras,16010,Francisco Morazán - Federal Republic of Central America,Liberal,1830-09-16,1834-09-16,LEFT,UNRATED,,
+Honduras,16011,José Gregorio Salazar - Federal Republic of Central America,Liberal,1834-09-16,1835-02-14,LEFT,UNRATED,,
+Honduras,16012,Francisco Morazán - Federal Republic of Central America,Liberal,1835-02-14,1839-01-11,LEFT,UNRATED,,
+Honduras,16013,Juan Francisco de Molina,Liberal Party,1839-01-11,1839-04-13,LEFT,UNRATED,,
+Honduras,16014,Felipe Neri Medina,Liberal Party,1839-04-13,1839-04-15,LEFT,UNRATED,,
+Honduras,16015,Juan José Alvarado,Independent,1839-04-15,1839-04-27,CENTRIST,UNRATED,,
+Honduras,16016,José María Guerrero,Conservative Party,1839-04-27,1839-08-10,RIGHT,UNRATED,,
+Honduras,16017,Mariano Garrigó,Independent,1839-08-10,1839-08-20,CENTRIST,UNRATED,,
+Honduras,16018,José María Bustillo,Conservative Party,1839-08-20,1839-08-27,RIGHT,UNRATED,,
+Honduras,16019,Council of Ministers,Independent,1839-08-27,1839-09-21,CENTRIST,UNRATED,,
+Honduras,16020,Francisco Zelaya y Ayes,Conservative Party,1839-09-21,1841-01-01,RIGHT,UNRATED,,
+Honduras,16021,Francisco Ferrera,Conservative Party,1841-01-01,1843-01-01,RIGHT,UNRATED,,
+Honduras,16022,Council of Ministers,Independent,1843-01-01,1843-02-23,CENTRIST,UNRATED,,
+Honduras,16023,Francisco Ferrera,Conservative Party,1843-02-23,1845-01-01,RIGHT,UNRATED,,
+Honduras,16024,Council of Ministers,Independent,1845-01-01,1845-01-08,CENTRIST,UNRATED,,
+Honduras,16025,Coronado Chávez,Conservative Party,1845-01-08,1847-01-01,RIGHT,UNRATED,,
+Honduras,16026,Council of Ministers,Independent,1847-01-01,1847-02-12,CENTRIST,UNRATED,,
+Honduras,16027,Juan Lindo,Conservative Party,1847-02-12,1852-02-01,RIGHT,UNRATED,,
+Honduras,16028,Francisco Gómez,Liberal Party,1852-02-01,1852-03-01,LEFT,UNRATED,,
+Honduras,16029,José Trinidad Cabañas,Liberal Party,1852-03-01,1855-10-18,LEFT,UNRATED,,
+Honduras,16030,José Santiago Bueso,Liberal Party,1855-10-18,1855-11-08,LEFT,UNRATED,,
+Honduras,16031,Francisco de Aguilar,Liberal Party,1855-11-08,1856-02-17,LEFT,UNRATED,,
+Honduras,16032,José Santos Guardiola,Conservative Party,1856-02-17,1862-01-11,RIGHT,UNRATED,,
+Honduras,16033,José Francisco Montes,Liberal Party,1862-01-11,1862-02-04,LEFT,UNRATED,,
+Honduras,16034,Victoriano Castellanos,Liberal Party,1862-02-04,1862-12-11,LEFT,UNRATED,,
+Honduras,16035,José Francisco Montes,Liberal Party,1862-12-11,1863-09-07,LEFT,UNRATED,,
+Honduras,16036,José María Medina,Conservative Party,1863-09-07,1863-12-31,RIGHT,UNRATED,,
+Honduras,16037,Francisco Inestroza,Conservative Party,1863-12-31,1864-03-15,RIGHT,UNRATED,,
+Honduras,16038,José María Medina,Conservative Party,1864-03-15,1872-07-26,RIGHT,UNRATED,,
+Honduras,16039,Céleo Arias,Liberal Party,1872-07-26,1874-01-13,LEFT,UNRATED,,
+Honduras,16040,Ponciano Leiva,Conservative Party,1874-01-13,1876-06-08,RIGHT,UNRATED,,
+Honduras,16041,Marcelino Mejía,Conservative Party,1876-06-08,1876-06-13,RIGHT,UNRATED,,
+Honduras,16042,Crescencio Gómez,Conservative Party,1876-06-13,1876-08-12,RIGHT,UNRATED,,
+Honduras,16043,José María Medina,Conservative Party,1876-08-12,1876-08-27,RIGHT,UNRATED,,
+Honduras,16044,Marco Aurelio Soto,Liberal Party,1876-08-27,1883-10-19,LEFT,UNRATED,,
+Honduras,16045,Council of Ministers,Council of Ministers,1883-10-19,1883-11-30,CENTRIST,UNRATED,,
+Honduras,16046,Luis Bográn,Conservative Party,1883-11-30,1891-11-30,RIGHT,UNRATED,,
+Honduras,16047,Ponciano Leiva,Conservative Party,1891-11-30,1893-08-07,RIGHT,UNRATED,,
+Honduras,16048,Domingo Vásquez,Conservative Party,1893-08-07,1894-02-22,RIGHT,UNRATED,,
+Honduras,16049,Policarpo Bonilla,Liberal Party of Honduras,1894-02-22,1899-02-01,CENTRIST,UNRATED,,
+Honduras,16050,Terencio Sierra,Liberal Party of Honduras,1899-02-01,1903-02-01,CENTRIST,UNRATED,,
+Honduras,16051,Juan Ángel Arias Boquín,Liberal Party of Honduras,1903-02-01,1903-04-13,CENTRIST,UNRATED,,
+Honduras,16052,Manuel Bonilla,National Party of Honduras,1903-04-13,1907-02-25,RIGHT,UNRATED,,
+Honduras,16053,Miguel Oquelí Bustillo,Liberal Party of Honduras,1907-02-25,1907-04-18,CENTRIST,UNRATED,,
+Honduras,16054,Miguel R. Dávila,Liberal Party of Honduras,1907-04-18,1911-03-28,CENTRIST,UNRATED,,
+Honduras,16055,Francisco Bertrand,National Party of Honduras,1911-03-28,1912-02-01,RIGHT,UNRATED,,
+Honduras,16056,Manuel Bonilla,National Party of Honduras,1912-02-01,1913-03-21,RIGHT,UNRATED,,
+Honduras,16057,Francisco Bertrand,National Party of Honduras,1913-03-21,1919-09-09,RIGHT,UNRATED,,
+Honduras,16058,Salvador Aguirre,National Party of Honduras,1919-09-09,1919-09-16,RIGHT,UNRATED,,
+Honduras,16059,Vicente Mejía Colindres,Liberal Party of Honduras,1919-09-16,1919-10-05,CENTRIST,UNRATED,,
+Honduras,16060,Francisco Bográn,Liberal Party of Honduras,1919-10-05,1920-02-01,CENTRIST,UNRATED,,
+Honduras,16061,Rafael López Gutiérrez,Liberal Party of Honduras,1920-02-01,1924-03-10,CENTRIST,UNRATED,,
+Honduras,16062,Francisco Bueso,Liberal Party of Honduras,1924-03-10,1924-04-27,CENTRIST,UNRATED,,
+Honduras,16063,Tiburcio Carías Andino,National Party of Honduras,1924-04-27,1924-04-30,RIGHT,UNRATED,,
+Honduras,16064,Vicente Tosta,Liberal Party of Honduras,1924-04-30,1925-02-01,CENTRIST,UNRATED,,
+Honduras,16065,Miguel Paz Barahona,National Party of Honduras,1925-02-01,1929-02-01,RIGHT,UNRATED,,
+Honduras,16066,Vicente Mejía Colindres,Liberal Party of Honduras,1929-02-01,1933-02-01,CENTRIST,UNRATED,,
+Nicaragua,19000,Captaincy General of Guatemala,Kingdom of Spain,1609-01-01,1821-09-15,MONARCHY,UNRATED,,
+Nicaragua,19001,Gabino Gaínza,Military / Central American Independence,1821-09-15,1822-01-05,MILITARY,UNRATED,,
+Nicaragua,19002,Agustín de Iturbide,First Mexican Empire,1822-01-05,1823-07-01,MONARCHY,UNRATED,,
+Nicaragua,19003,Vicente Filísola - Federal Republic of Central America,Independent,1823-07-01,1823-07-10,CENTRIST,UNRATED,,
+Nicaragua,19004,First Triumvirate - Federal Republic of Central America,Independent,1823-07-10,1823-10-04,CENTRIST,UNRATED,,
+Nicaragua,19005,Second Triumvirate - Federal Republic of Central America,Independent,1823-10-04,1825-04-29,CENTRIST,UNRATED,,
+Nicaragua,19006,Manuel José Arce - Federal Republic of Central America,Liberal,1825-04-29,1829-04-13,LEFT,UNRATED,,
+Nicaragua,19007,Mariano Beltranena y Llano - Federal Republic of Central America,Liberal,1829-04-13,1829-06-14,LEFT,UNRATED,,
+Nicaragua,19008,Francisco Morazán - Federal Republic of Central America,Liberal,1829-06-14,1829-06-25,LEFT,UNRATED,,
+Nicaragua,19009,José Francisco Barrundia - Federal Republic of Central America,Liberal,1829-06-25,1830-09-16,LEFT,UNRATED,,
+Nicaragua,19010,Francisco Morazán - Federal Republic of Central America,Liberal,1830-09-16,1834-09-16,LEFT,UNRATED,,
+Nicaragua,19011,José Gregorio Salazar - Federal Republic of Central America,Liberal,1834-09-16,1835-02-14,LEFT,UNRATED,,
+Nicaragua,19012,Francisco Morazán - Federal Republic of Central America,Liberal,1835-02-14,1838-04-30,LEFT,UNRATED,,
+Nicaragua,19013,José Núñez,Legitimist Party,1838-04-30,1839-01-01,RIGHT,UNRATED,,
+Nicaragua,19014,Joaquín del Cossío,Legitimist Party,1839-01-01,1839-01-05,RIGHT,UNRATED,,
+Nicaragua,19015,Evaristo Rocha,Legitimist Party,1839-01-05,1839-06-30,RIGHT,UNRATED,,
+Nicaragua,19016,Patricio Rivas,Democratic Party,1839-06-30,1839-07-27,LEFT,UNRATED,,
+Nicaragua,19017,Joaquín del Cossío,Legitimist Party,1839-07-27,1839-10-20,RIGHT,UNRATED,,
+Nicaragua,19018,Hilario Ulloa,Legitimist Party,1839-10-20,1839-11-07,RIGHT,UNRATED,,
+Nicaragua,19019,Tomás Valladares,Democratic Party,1839-11-07,1840-09-21,LEFT,UNRATED,,
+Nicaragua,19020,Patricio Rivas,Democratic Party,1840-09-21,1841-03-04,LEFT,UNRATED,,
+Nicaragua,19021,Pablo Buitrago,Legitimist Party,1841-03-04,1843-04-01,RIGHT,UNRATED,,
+Nicaragua,19022,Juan de Dios Orozco,Legitimist Party,1843-04-01,1843-05-31,RIGHT,UNRATED,,
+Nicaragua,19023,Manuel Pérez,Democratic Party,1843-05-31,1844-11-04,LEFT,UNRATED,,
+Nicaragua,19024,Emiliano Madriz,Democratic Party,1844-11-04,1844-12-16,LEFT,UNRATED,,
+Nicaragua,19025,Silvestre Selva,Legitimist Party,1844-12-16,1845-01-20,RIGHT,UNRATED,,
+Nicaragua,19026,Blas Antonio Sáenz,Legitimist Party,1845-01-20,1845-04-04,RIGHT,UNRATED,,
+Nicaragua,19027,José León Sandoval,Republican Party,1845-04-04,1847-03-12,LEFT,UNRATED,,
+Nicaragua,19028,Miguel Ramón Morales,Legitimist Party,1847-03-12,1847-04-06,RIGHT,UNRATED,,
+Nicaragua,19029,José María Guerrero,Republican Party,1847-04-06,1849-01-01,LEFT,UNRATED,,
+Nicaragua,19030,Toribio Terán,Legitimist Party,1849-01-01,1849-03-08,RIGHT,UNRATED,,
+Nicaragua,19031,Benito Rosales,Legitimist Party,1849-03-08,1849-04-01,RIGHT,UNRATED,,
+Nicaragua,19032,Norberto Ramírez,Legitimist Party,1849-04-01,1851-04-01,RIGHT,UNRATED,,
+Nicaragua,19033,Justo Abaunza,Legitimist Party,1851-04-01,1851-05-05,RIGHT,UNRATED,,
+Nicaragua,19034,Laureano Pineda,Democratic Party,1851-05-05,1851-08-04,LEFT,UNRATED,,
+Nicaragua,19035,Justo Abaunza,Legitimist Party,1851-08-04,1851-11-11,RIGHT,UNRATED,,
+Nicaragua,19036,Laureano Pineda,Democratic Party,1851-11-11,1853-04-01,LEFT,UNRATED,,
+Nicaragua,19037,Fruto Chamorro,Legitimist Party,1853-04-01,1854-04-30,RIGHT,UNRATED,,
+Nicaragua,19038,Fruto Chamorro,Conservative Party,1854-04-30,1855-03-12,RIGHT,UNRATED,,
+Nicaragua,19039,José María Estrada,Conservative Party,1855-03-12,1855-10-30,RIGHT,UNRATED,,
+Nicaragua,19040,Patricio Rivas,Democratic Party,1855-10-30,1857-06-24,LEFT,UNRATED,,
+Nicaragua,19041,Máximo Jerez and Tomás Martínez,Non-partisan,1857-06-24,1857-11-15,CENTRIST,UNRATED,,
+Nicaragua,19042,Tomás Martínez,Conservative Party,1857-11-15,1867-03-01,RIGHT,UNRATED,,
+Nicaragua,19043,Fernando Guzmán Solórzano,Conservative Party,1867-03-01,1871-03-01,RIGHT,UNRATED,,
+Nicaragua,19044,José Vicente Cuadra,Conservative Party,1871-03-01,1875-03-01,RIGHT,UNRATED,,
+Nicaragua,19045,Pedro Joaquín Chamorro Alfaro,Conservative Party,1875-03-01,1879-03-01,RIGHT,UNRATED,,
+Nicaragua,19046,Joaquín Zavala,Conservative Party,1879-03-01,1883-03-01,RIGHT,UNRATED,,
+Nicaragua,19047,Adán Cárdenas,Conservative Party,1883-03-01,1887-03-01,RIGHT,UNRATED,,
+Nicaragua,19048,Evaristo Carazo,Conservative Party,1887-03-01,1889-08-05,RIGHT,UNRATED,,
+Nicaragua,19049,Roberto Sacasa,Conservative Party,1889-08-05,1891-01-01,RIGHT,UNRATED,,
+Nicaragua,19050,Ignacio Chávez,Conservative Party,1891-01-01,1891-03-01,RIGHT,UNRATED,,
+Nicaragua,19051,Roberto Sacasa,Conservative Party,1891-03-01,1893-07-25,RIGHT,UNRATED,,
+Nicaragua,19052,José Santos Zelaya,Liberal Party,1893-07-25,1909-12-21,LEFT,UNRATED,,
+Nicaragua,19053,José Madriz,Liberal Party,1909-12-21,1910-08-20,LEFT,UNRATED,,
+Nicaragua,19054,José Dolores Estrada,Conservative Party,1910-08-20,1910-08-27,RIGHT,UNRATED,,
+Nicaragua,19055,Luis Mena,Conservative Party,1910-08-27,1910-08-30,RIGHT,UNRATED,,
+Nicaragua,19056,Juan José Estrada,Conservative Party,1910-08-30,1911-05-09,RIGHT,UNRATED,,
+Nicaragua,19057,Adolfo Díaz,Conservative Party,1911-05-09,1917-01-01,RIGHT,UNRATED,,
+Nicaragua,19058,Emiliano Chamorro Vargas,Conservative Party,1917-01-01,1921-01-01,RIGHT,UNRATED,,
+Nicaragua,19059,Diego Manuel Chamorro,Conservative Party,1921-01-01,1923-10-12,RIGHT,UNRATED,,
+Nicaragua,19060,Rosendo Chamorro,Conservative Party,1923-10-12,1923-10-27,RIGHT,UNRATED,,
+Nicaragua,19061,Bartolomé Martínez,Conservative Party,1923-10-27,1925-01-01,RIGHT,UNRATED,,
+Nicaragua,19062,Carlos José Solórzano,Conservative Party,1925-01-01,1926-03-14,RIGHT,UNRATED,,
+Nicaragua,19063,Emiliano Chamorro Vargas,Conservative Party,1926-03-14,1926-11-14,RIGHT,UNRATED,,
+Nicaragua,19064,Adolfo Díaz,Conservative Party,1926-11-14,1929-01-01,RIGHT,UNRATED,,
+Nicaragua,19065,Jose Maria Moncada Tapia,Liberal Party,1929-01-01,1933-01-01,LEFT,UNRATED,,
+Nicaragua,19066,Juan Bautista Sacasa,Liberal Party,1933-01-01,1936-06-09,LEFT,UNRATED,,
+Nicaragua,19067,Carlos Alberto Brenes,Nationalist Liberal Party,1936-06-09,1937-01-01,RIGHT,UNRATED,,
+Costa Rica,8000,Captaincy General of Guatemala,Kingdom of Spain,1609-01-01,1821-09-15,MONARCHY,UNRATED,,
+Costa Rica,8001,Gabino Gaínza,Military / Central American Independence,1821-09-15,1822-01-05,MILITARY,UNRATED,,
+Costa Rica,8002,Agustín de Iturbide,First Mexican Empire,1822-01-05,1823-07-01,MONARCHY,UNRATED,,
+Costa Rica,8003,Vicente Filísola - Federal Republic of Central America,Independent,1823-07-01,1823-07-10,CENTRIST,UNRATED,,
+Costa Rica,8004,First Triumvirate - Federal Republic of Central America,Independent,1823-07-10,1823-10-04,CENTRIST,UNRATED,,
+Costa Rica,8005,Second Triumvirate - Federal Republic of Central America,Independent,1823-10-04,1825-04-29,CENTRIST,UNRATED,,
+Costa Rica,8006,Manuel José Arce - Federal Republic of Central America,Liberal,1825-04-29,1829-04-13,LEFT,UNRATED,,
+Costa Rica,8007,Mariano Beltranena y Llano - Federal Republic of Central America,Liberal,1829-04-13,1829-06-14,LEFT,UNRATED,,
+Costa Rica,8008,Francisco Morazán - Federal Republic of Central America,Liberal,1829-06-14,1829-06-25,LEFT,UNRATED,,
+Costa Rica,8009,José Francisco Barrundia - Federal Republic of Central America,Liberal,1829-06-25,1830-09-16,LEFT,UNRATED,,
+Costa Rica,8010,Francisco Morazán - Federal Republic of Central America,Liberal,1830-09-16,1834-09-16,LEFT,UNRATED,,
+Costa Rica,8011,José Gregorio Salazar - Federal Republic of Central America,Liberal,1834-09-16,1835-02-14,LEFT,UNRATED,,
+Costa Rica,8012,Francisco Morazán - Federal Republic of Central America,Liberal,1835-02-14,1838-05-28,LEFT,UNRATED,,
+Costa Rica,8013,Braulio Carrillo Colina,Liberal Party,1838-05-28,1842-04-01,LEFT,UNRATED,,
+Costa Rica,8014,Francisco Morazán,Liberal Party,1842-04-01,1842-09-11,LEFT,UNRATED,,
+Costa Rica,8015,António Pinto Soares,Liberal Party,1842-09-11,1842-09-27,LEFT,UNRATED,,
+Costa Rica,8016,José María Alfaro Zamora,Liberal Party,1842-09-27,1844-11-01,LEFT,UNRATED,,
+Costa Rica,8017,Francisco María Oreamuno Bonilla,Liberal Party,1844-11-01,1845-01-01,LEFT,UNRATED,,
+Costa Rica,8018,José Rafael Gallegos,Conservative Party,1845-01-01,1846-01-01,RIGHT,UNRATED,,
+Costa Rica,8019,José María Alfaro Zamora,Liberal Party,1846-01-01,1847-01-01,LEFT,UNRATED,,
+Costa Rica,8020,José Castro Madriz,Liberal Party,1847-01-01,1848-08-31,LEFT,UNRATED,,
+Costa Rica,8021,José María Castro Madriz,Non-partisan Liberal,1848-08-31,1849-11-16,CENTRIST,UNRATED,,
+Costa Rica,8022,Miguel Mora Porras,Non-partisan Liberal,1849-11-16,1849-11-26,CENTRIST,UNRATED,,
+Costa Rica,8023,Juan Mora Porras,Non-partisan Liberal,1849-11-26,1859-08-14,CENTRIST,UNRATED,,
+Costa Rica,8024,José María Montealegre Fernández,Non-partisan Liberal,1859-08-14,1863-05-08,CENTRIST,UNRATED,,
+Costa Rica,8025,Jesús Jiménez Zamora,Non-partisan Liberal,1863-05-08,1866-05-08,CENTRIST,UNRATED,,
+Costa Rica,8026,José Castro Madriz,Non-partisan Liberal,1866-05-08,1868-11-01,CENTRIST,UNRATED,,
+Costa Rica,8027,Jesús Jiménez Zamora,Military,1868-11-01,1870-04-27,MILITARY,CENTRIST,Jesús Jiméne Zamora,C
+Costa Rica,8028,Bruno Carranza Ramírez,Non-partisan Liberal,1870-04-27,1870-08-10,CENTRIST,UNRATED,,
+Costa Rica,8029,Tomás Guardia Gutiérrez,Non-partisan Liberal,1870-08-10,1876-05-08,CENTRIST,CENTRIST,Tomás Guardia,C
+Costa Rica,8030,Aniceto Esquivel Sáenz,Non-partisan Liberal,1876-05-08,1876-07-30,CENTRIST,UNRATED,,
+Costa Rica,8031,Vicente Herrera Zeledón,Non-partisan Conservative,1876-07-30,1877-09-11,CENTRIST,CENTRIST,Vicente Herrera,C
+Costa Rica,8032,Tomás Guardia Gutiérrez,Non-partisan Liberal,1877-09-11,1882-07-06,CENTRIST,CENTRIST,Tomás Guardia,C
+Costa Rica,8033,Saturnino Lizano Gutiérrez,Non-partisan Liberal,1882-07-06,1882-07-20,CENTRIST,UNRATED,,
+Costa Rica,8034,Próspero Fernández Oreamuno,Non-partisan Liberal,1882-07-20,1885-03-12,CENTRIST,CENTRIST,Próspero Fernández Oreamuno,C
+Costa Rica,8035,Bernardo Soto Alfaro,Non-partisan Liberal,1885-03-12,1890-05-08,CENTRIST,CENTRIST,Bernardo Soto Alfaro,C
+Costa Rica,8036,José Joaquín Rodríguez,Constitutional Party,1890-05-08,1894-05-08,RIGHT,CENTRIST,José Joaquín Rodríguez,C
+Costa Rica,8037,Rafael Yglesias Castro,Civil Party,1894-05-08,1902-05-08,CENTRIST,CENTRIST,Rafael Yglesias Castro,C
+Costa Rica,8038,Ascensión Esquivel Ibarra,National Union Party,1902-05-08,1906-05-08,RIGHT,CENTRIST,Ascensión Esquivel Ibarra,C
+Costa Rica,8039,Cleto González Víquez,National Union Party,1906-05-08,1910-05-08,RIGHT,CENTRIST,Cleto González Víquez,C
+Costa Rica,8040,Ricardo Jiménez Oreamuno,National Republican Party,1910-05-08,1914-05-08,RIGHT,CENTRIST,Ricardo Jiménez Oreamuno,C
+Costa Rica,8041,Alfredo González,National Republican Party,1914-05-08,1917-01-27,RIGHT,LEFT,Alfredo González Flores,L
+Costa Rica,8042,Federico Tinoco Granados,Peliquista Party,1917-01-27,1919-08-13,RIGHT,RIGHT,Federico Tinoco Granados,R
+Costa Rica,8043,Juan Bautista Quirós Segura,Peliquista Party,1919-08-13,1919-09-02,RIGHT,UNRATED,,
+Costa Rica,8044,Francisco Aguilar Barquero,National Union Party,1919-09-02,1920-05-08,RIGHT,UNRATED,,
+Costa Rica,8045,Julio Acosta García,Constitutional Party,1920-05-08,1924-05-08,RIGHT,UNRATED,,O
+Costa Rica,8046,Ricardo Jiménez Oreamuno,National Republican Party,1924-05-08,1928-05-08,RIGHT,CENTRIST,Ricardo Jiménez Oreamuno,C
+Costa Rica,8047,Cleto González Víquez,National Union Party,1928-05-08,1932-05-08,RIGHT,CENTRIST,Cleto González Víquez,C
+Costa Rica,8048,Ricardo Jiménez Oreamuno,National Republican Party,1932-05-08,1936-05-08,RIGHT,CENTRIST,Ricardo Jiménez Oreamuno,C
+Costa Rica,8049,León Cortés Castro,National Republican Party,1936-05-08,1940-05-08,RIGHT,CENTRIST,Leon Cortes Castro,C
+Costa Rica,8050,Rafael Ángel Calderón,National Republican Party,1940-05-08,1944-05-08,RIGHT,LEFT,Dr. Rafael Angel Calderon Guardia,L
+Panama,20000,Viceroyalty of New Granada,Kingdom of Spain,1717-05-27,1810-05-22,MONARCHY,UNRATED,,
+Panama,20001,First Republic of New Granada,First Republic of New Granada,1810-05-22,1816-05-06,MILITARY,UNRATED,,
+Panama,20002,Viceroyalty of New Granada,Kingdom of Spain,1816-05-06,1819-02-15,MONARCHY,UNRATED,,
+Panama,20003,Simón Bolívar - Gran Colombia,Military,1819-02-15,1830-05-04,MILITARY,UNRATED,,
+Panama,20004,Joaquín de Mosquera y Arboleda - Gran Colombia,Military,1830-05-04,1830-09-04,MILITARY,UNRATED,,
+Panama,20005,Rafael Urdaneta y Faría - Gran Colombia,Military,1830-09-04,1831-04-30,MILITARY,UNRATED,,
+Panama,20006,Domingo Caycedo y Sanz de Santamaría - Gran Colombia,Military,1831-04-30,1831-11-21,MILITARY,UNRATED,,
+Panama,20007,José María Obando del Campo - Gran Colombia,Military,1831-11-21,1832-03-10,MILITARY,UNRATED,,
+Panama,20008,Francisco de Paula Santander y Omaña - Republic of New Granada,Military,1832-03-10,1837-04-01,MILITARY,UNRATED,,
+Panama,20009,José Ignacio de Márquez Barreto - Republic of New Granada,Military,1837-04-01,1841-04-01,MILITARY,UNRATED,,
+Panama,20010,Pedro Alcántara Herrán Martínez - Republic of New Granada,Military,1841-04-01,1845-04-01,MILITARY,UNRATED,,
+Panama,20011,Tomás Cipriano de Mosquera y Arboleda - Republic of New Granada,Military,1845-04-01,1849-04-01,MILITARY,UNRATED,,
+Panama,20012,José Hilario López Valdéz - Republic of New Granada,Colombian Liberal Party,1849-04-01,1853-04-01,LEFT,UNRATED,,
+Panama,20013,José María Obando del Campo - Republic of New Granada,Colombian Liberal Party,1853-04-01,1854-04-17,LEFT,UNRATED,,
+Panama,20014,José María Melo y Ortiz - Republic of New Granada,Colombian Liberal Party,1854-04-17,1854-12-04,LEFT,UNRATED,,
+Panama,20015,Manuel María Mallarino Ibargüen - Republic of New Granada,Colombian Conservative Party,1854-12-04,1857-04-01,RIGHT,UNRATED,,
+Panama,20016,Mariano Ospina Rodríguez - Granadine Confederation,Colombian Conservative Party,1857-04-01,1861-01-25,RIGHT,UNRATED,,
+Panama,20017,Juan José Nieto Gil - Granadine Confederation,Colombian Liberal Party,1861-01-25,1861-07-18,LEFT,UNRATED,,
+Panama,20018,Tomás Cipriano de Mosquera y Arboleda - Granadine Confederation,Colombian Liberal Party,1861-07-18,1863-05-14,LEFT,UNRATED,,
+Panama,20019,Tomás Cipriano de Mosquera y Arboleda - United States of Colombia,Colombian Liberal Party,1863-05-14,1864-04-01,LEFT,UNRATED,,
+Panama,20020,Manuel Murillo Toro - United States of Colombia,Colombian Liberal Party,1864-04-01,1866-04-01,LEFT,UNRATED,,
+Panama,20021,Tomás Cipriano de Mosquera y Arboleda - United States of Colombia,Colombian Liberal Party,1866-04-01,1867-05-23,LEFT,UNRATED,,
+Panama,20022,Santos Acosta Castillo - United States of Colombia,Colombian Liberal Party,1867-05-23,1868-04-01,LEFT,UNRATED,,
+Panama,20023,Santos Gutiérrez Prieto - United States of Colombia,Colombian Liberal Party,1868-04-01,1870-04-01,LEFT,UNRATED,,
+Panama,20024,Eustorgio Salgar Moreno - United States of Colombia,Colombian Liberal Party,1870-04-01,1872-04-01,LEFT,UNRATED,,
+Panama,20025,Manuel Murillo Toro - United States of Colombia,Colombian Liberal Party,1872-04-01,1874-04-01,LEFT,UNRATED,,
+Panama,20026,Santiago Pérez de Manosalbas - United States of Colombia,Colombian Liberal Party,1874-04-01,1876-04-01,LEFT,UNRATED,,
+Panama,20027,Aquileo Parra Gómez - United States of Colombia,Colombian Liberal Party,1876-04-01,1878-04-01,LEFT,UNRATED,,
+Panama,20028,Julián Trujillo Largacha - United States of Colombia,Colombian Liberal Party,1878-04-01,1880-04-01,LEFT,UNRATED,,
+Panama,20029,Rafael Núñez Moledo - United States of Colombia,Colombian Liberal Party,1880-04-01,1882-04-01,LEFT,UNRATED,,
+Panama,20030,Rafael Núñez MoledoFrancisco Javier Zaldúa y Racines - United States of Colombia,Colombian Liberal Party,1882-04-01,1882-12-21,LEFT,UNRATED,,
+Panama,20031,José Eusebio Otálora Martínez - United States of Colombia,Colombian Liberal Party,1882-12-21,1884-04-01,LEFT,UNRATED,,
+Panama,20032,Rafael Núñez Moledo - United States of Colombia,Colombian Liberal Party,1884-04-01,1886-04-01,LEFT,UNRATED,,
+Panama,20033,Rafael Núñez Moledo - United States of Colombia,National Party,1886-04-01,1894-09-18,CENTRIST,UNRATED,,
+Panama,20034,Miguel Antonio Caro Tobar - Republic of Colombia,National Party,1894-09-18,1898-08-07,CENTRIST,UNRATED,,
+Panama,20035,Manuel Antonio Sanclemente - Republic of Colombia,National Party,1898-08-07,1900-07-31,CENTRIST,UNRATED,,
+Panama,20036,José Manuel Marroquín - Republic of Colombia,Colombian Conservative Party,1900-07-31,1903-11-03,RIGHT,UNRATED,,
+Panama,20037,Republic of Panama,Independent,1903-11-03,1904-02-20,CENTRIST,UNRATED,,
+Panama,20038,Manuel Amador Guerrero,Conservative Party,1904-02-20,1907-06-24,RIGHT,UNRATED,,
+Panama,20039,José Domingo de Obaldía,National Liberal Party,1907-06-24,1907-12-29,CENTRIST,UNRATED,,
+Panama,20040,Manuel Amador Guerrero,Conservative Party,1907-12-29,1908-10-01,RIGHT,UNRATED,,
+Panama,20041,José Domingo de Obaldía,National Liberal Party,1908-10-01,1910-03-01,CENTRIST,UNRATED,,
+Panama,20042,Carlos Antonio Mendoza,National Liberal Party,1910-03-01,1910-10-01,CENTRIST,UNRATED,,
+Panama,20043,Federico Boyd,National Liberal Party,1910-10-01,1910-10-05,CENTRIST,UNRATED,,
+Panama,20044,Pablo Arosemena,National Liberal Party,1910-10-05,1912-10-01,CENTRIST,UNRATED,,
+Panama,20045,Belisario Porras Barahona,National Liberal Party,1912-10-01,1916-10-01,CENTRIST,UNRATED,,
+Panama,20046,Ramón Maximiliano Valdés,National Liberal Party,1916-10-01,1918-06-03,CENTRIST,UNRATED,,
+Panama,20047,Ciro Luis Urriola,National Liberal Party,1918-06-03,1918-10-01,CENTRIST,UNRATED,,
+Panama,20048,Pedro Antonio Díaz,Conservative Party,1918-10-01,1918-10-12,RIGHT,UNRATED,,
+Panama,20049,Belisario Porras Barahona,National Liberal Party,1918-10-12,1920-01-30,CENTRIST,UNRATED,,
+Panama,20050,Ernesto Tisdel Lefevre,National Liberal Party,1920-01-30,1920-10-01,CENTRIST,UNRATED,,
+Panama,20051,Belisario Porras Barahona,National Liberal Party,1920-10-01,1924-10-01,CENTRIST,UNRATED,,
+Panama,20052,Rodolfo Chiari,National Liberal Party,1924-10-01,1928-10-01,CENTRIST,UNRATED,,
+Panama,20053,Florencio Harmodio Arosemena,National Liberal Party,1928-10-01,1931-01-03,CENTRIST,UNRATED,,
+Panama,20054,Harmodio Arias Madrid,National Revolutionary Party,1931-01-03,1931-01-16,RIGHT,UNRATED,,
+Panama,20055,Ricardo Joaquín Alfaro Jované,National Liberal Party,1931-01-16,1932-06-05,CENTRIST,UNRATED,,
+Panama,20056,Harmodio Arias Madrid,National Revolutionary Party,1932-06-05,1936-10-01,RIGHT,UNRATED,,
+Panama,20057,Juan Demóstenes Arosemena,National Liberal Party,1936-10-01,1939-12-16,CENTRIST,UNRATED,,
+Panama,20058,Ezequiel Fernández,National Revolutionary Party,1939-12-16,1939-12-18,RIGHT,UNRATED,,
+Panama,20059,Augusto Samuel Boyd,National Revolutionary Party,1939-12-18,1940-10-01,RIGHT,UNRATED,,
+Panama,20060,Arnulfo Arias,Panameñista Party,1940-10-01,1941-10-09,RIGHT,UNRATED,,
+Panama,20061,Ricardo Adolfo de la Guardia Arango,Independent,1941-10-09,1945-06-15,CENTRIST,UNRATED,,
+Colombia,7000,Viceroyalty of New Granada,Kingdom of Spain,1717-05-27,1810-05-22,MONARCHY,UNRATED,,
+Colombia,7001,First Republic of New Granada,First Republic of New Granada,1810-05-22,1816-05-06,MILITARY,UNRATED,,
+Colombia,7002,Viceroyalty of New Granada,Kingdom of Spain,1816-05-06,1819-02-15,MONARCHY,UNRATED,,
+Colombia,7003,Simón Bolívar - Gran Colombia,Military,1819-02-15,1830-05-04,MILITARY,UNRATED,,
+Colombia,7004,Joaquín de Mosquera y Arboleda - Gran Colombia,Military,1830-05-04,1830-09-04,MILITARY,UNRATED,,
+Colombia,7005,Rafael Urdaneta y Faría - Gran Colombia,Military,1830-09-04,1831-04-30,MILITARY,UNRATED,,
+Colombia,7006,Domingo Caycedo y Sanz de Santamaría - Gran Colombia,Military,1831-04-30,1831-11-21,MILITARY,UNRATED,,
+Colombia,7007,José María Obando del Campo - Gran Colombia,Military,1831-11-21,1832-03-10,MILITARY,UNRATED,,
+Colombia,7008,Francisco de Paula Santander y Omaña - Republic of New Granada,Military,1832-03-10,1837-04-01,MILITARY,UNRATED,,
+Colombia,7009,José Ignacio de Márquez Barreto - Republic of New Granada,Military,1837-04-01,1841-04-01,MILITARY,UNRATED,,
+Colombia,7010,Pedro Alcántara Herrán Martínez - Republic of New Granada,Military,1841-04-01,1845-04-01,MILITARY,UNRATED,,
+Colombia,7011,Tomás Cipriano de Mosquera y Arboleda - Republic of New Granada,Military,1845-04-01,1849-04-01,MILITARY,UNRATED,,
+Colombia,7012,José Hilario López Valdéz - Republic of New Granada,Colombian Liberal Party,1849-04-01,1853-04-01,CENTRIST,UNRATED,,
+Colombia,7013,José María Obando del Campo - Republic of New Granada,Colombian Liberal Party,1853-04-01,1854-04-17,CENTRIST,UNRATED,,
+Colombia,7014,José María Melo y Ortiz - Republic of New Granada,Colombian Liberal Party,1854-04-17,1854-12-04,CENTRIST,UNRATED,,
+Colombia,7015,Manuel María Mallarino Ibargüen - Republic of New Granada,Colombian Conservative Party,1854-12-04,1857-04-01,RIGHT,UNRATED,,
+Colombia,7016,Mariano Ospina Rodríguez - Granadine Confederation,Colombian Conservative Party,1857-04-01,1861-01-25,RIGHT,UNRATED,,
+Colombia,7017,Juan José Nieto Gil - Granadine Confederation,Colombian Liberal Party,1861-01-25,1861-07-18,CENTRIST,UNRATED,,
+Colombia,7018,Tomás Cipriano de Mosquera y Arboleda - Granadine Confederation,Colombian Liberal Party,1861-07-18,1863-05-14,CENTRIST,UNRATED,,
+Colombia,7019,Tomás Cipriano de Mosquera y Arboleda - United States of Colombia,Colombian Liberal Party,1863-05-14,1864-04-01,CENTRIST,UNRATED,,
+Colombia,7020,Manuel Murillo Toro - United States of Colombia,Colombian Liberal Party,1864-04-01,1866-04-01,CENTRIST,UNRATED,,
+Colombia,7021,Tomás Cipriano de Mosquera y Arboleda - United States of Colombia,Colombian Liberal Party,1866-04-01,1867-05-23,CENTRIST,UNRATED,,
+Colombia,7022,Santos Acosta Castillo - United States of Colombia,Colombian Liberal Party,1867-05-23,1868-04-01,CENTRIST,UNRATED,,
+Colombia,7023,Santos Gutiérrez Prieto - United States of Colombia,Colombian Liberal Party,1868-04-01,1870-04-01,CENTRIST,UNRATED,,
+Colombia,7024,Eustorgio Salgar Moreno - United States of Colombia,Colombian Liberal Party,1870-04-01,1872-04-01,CENTRIST,CENTRIST,Eustorgio Salgar,C
+Colombia,7025,Manuel Murillo Toro - United States of Colombia,Colombian Liberal Party,1872-04-01,1874-04-01,CENTRIST,CENTRIST,Manuel Murillo Toro,C
+Colombia,7026,Santiago Pérez de Manosalbas - United States of Colombia,Colombian Liberal Party,1874-04-01,1876-04-01,CENTRIST,CENTRIST,Santiago Pérez,C
+Colombia,7027,Aquileo Parra Gómez - United States of Colombia,Colombian Liberal Party,1876-04-01,1878-04-01,CENTRIST,CENTRIST,Aguileo Parra,C
+Colombia,7028,Julián Trujillo Largacha - United States of Colombia,Colombian Liberal Party,1878-04-01,1880-04-01,CENTRIST,CENTRIST,Julián Trujillo Largacha,C
+Colombia,7029,Rafael Núñez Moledo - United States of Colombia,Colombian Liberal Party,1880-04-01,1882-04-01,CENTRIST,RIGHT,Rafael Nuñez,R
+Colombia,7030,"Rafael Núñez Moledo, Francisco Javier Zaldúa y Racines - United States of Colombia",Colombian Liberal Party,1882-04-01,1882-12-21,CENTRIST,CENTRIST,Francisco Javier Zaldúa,C
+Colombia,7031,José Eusebio Otálora Martínez - United States of Colombia,Colombian Liberal Party,1882-12-21,1884-04-01,CENTRIST,RIGHT,José Eusebio Otálora,R
+Colombia,7032,Rafael Núñez Moledo - United States of Colombia,Colombian Liberal Party,1884-04-01,1886-04-01,CENTRIST,RIGHT,Rafael Nuñez,R
+Colombia,7033,Rafael Núñez Moledo - United States of Colombia,National Party,1886-04-01,1894-09-18,CENTRIST,RIGHT,Rafael Nuñez,R
+Colombia,7034,Miguel Antonio Caro Tobar,National Party,1894-09-18,1898-08-07,CENTRIST,RIGHT,Miguel Antonio Caro,R
+Colombia,7035,Manuel Antonio Sanclemente,National Party,1898-08-07,1900-07-31,CENTRIST,RIGHT,Manuel Antonio Sanclemente,R
+Colombia,7036,José Manuel Marroquín,Colombian Conservative Party,1900-07-31,1904-08-07,RIGHT,RIGHT,José Manuel Marroquín,R
+Colombia,7037,Rafael Reyes Prieto,Colombian Conservative Party,1904-08-07,1909-07-27,RIGHT,RIGHT,Rafael Reyes,R
+Colombia,7038,Jorge Holguín Mallarino,Colombian Conservative Party,1909-07-27,1909-08-07,RIGHT,RIGHT,Jorge Holguín,R
+Colombia,7039,Ramón González Valencia,Colombian Conservative Party,1909-08-07,1910-08-07,RIGHT,RIGHT,Ramón González Valencia,R
+Colombia,7040,Carlos Eugenio Restrepo,Colombian Conservative Party,1910-08-07,1914-08-07,RIGHT,RIGHT,Carlos E. Restrepo,R
+Colombia,7041,José Vicente Concha,Colombian Conservative Party,1914-08-07,1918-08-07,RIGHT,RIGHT,José Vicente Concha,R
+Colombia,7042,Marco Fidel Suárez,Colombian Conservative Party,1918-08-07,1921-11-11,RIGHT,RIGHT,Marco Fidel Suárez,R
+Colombia,7043,Jorge Holguín,Colombian Conservative Party,1921-11-11,1922-08-07,RIGHT,RIGHT,Jorge Holguín,R
+Colombia,7044,Pedro Nel Ospina,Colombian Conservative Party,1922-08-07,1926-08-07,RIGHT,RIGHT,Pedro Nel Ospina,R
+Colombia,7045,Miguel Abadía Méndez,Colombian Conservative Party,1926-08-07,1930-08-07,RIGHT,RIGHT,Miguel Abadía Mendez,R
+Colombia,7046,Enrique Olaya Herrera,Colombian Liberal Party,1930-08-07,1934-08-07,CENTRIST,CENTRIST,Enrique Olaya Herrera,C
+Colombia,7047,Alfonso López Pumarejo,Colombian Liberal Party,1934-08-07,1938-08-07,CENTRIST,CENTRIST,Alfonso López Pumarejo,C
+Colombia,7048,Eduardo Santos Montejo,Colombian Liberal Party,1938-08-07,1942-08-07,CENTRIST,CENTRIST,Eduardo Santos Montejo,C
+Colombia,7049,Alfonso López Pumarejo,Colombian Liberal Party,1942-08-07,1946-08-07,CENTRIST,CENTRIST,Alfonso López Pumarejo,C
+Venezuela,27000,Viceroyalty of New Granada,Kingdom of Spain,1717-05-27,1811-07-05,MONARCHY,UNRATED,,
+Venezuela,27001,Cristóbal Mendoza,First Republic of Venezuela,1811-07-05,1812-04-03,MILITARY,UNRATED,,
+Venezuela,27002,Francisco Espejo,First Republic of Venezuela,1812-04-03,1812-07-25,MILITARY,UNRATED,,
+Venezuela,27003,Various Military Leaders,Venezuelan War of Independence,1812-07-25,1819-02-15,MILITARY,UNRATED,,
+Venezuela,27004,Simón Bolívar - Gran Colombia,Military,1819-02-15,1830-01-13,MILITARY,UNRATED,,
+Venezuela,27005,José Antonio Páez,Conservative Party,1830-01-13,1835-01-20,RIGHT,UNRATED,,
+Venezuela,27006,Andrés Narvarte,Conservative Party,1835-01-20,1835-02-09,RIGHT,UNRATED,,
+Venezuela,27007,José María Vargas,Conservative Party,1835-02-09,1835-07-27,RIGHT,UNRATED,,
+Venezuela,27008,José María Carreño,Conservative Party,1835-07-27,1835-08-20,RIGHT,UNRATED,,
+Venezuela,27009,José María Vargas,Conservative Party,1835-08-20,1836-04-24,RIGHT,UNRATED,,
+Venezuela,27010,Andrés Narvarte,Conservative Party,1836-04-24,1837-01-27,RIGHT,UNRATED,,
+Venezuela,27011,José María Carreño,Conservative Party,1837-01-27,1837-03-11,RIGHT,UNRATED,,
+Venezuela,27012,Carlos Soublette,Conservative Party,1837-03-11,1839-02-01,RIGHT,UNRATED,,
+Venezuela,27013,José Antonio Páez,Conservative Party,1839-02-01,1843-01-28,RIGHT,UNRATED,,
+Venezuela,27014,Carlos Soublette,Conservative Party,1843-01-28,1847-01-20,RIGHT,UNRATED,,
+Venezuela,27015,José Tadeo Monagas,Conservative Party,1847-01-20,1851-02-05,RIGHT,UNRATED,,
+Venezuela,27016,José Gregorio Monagas,Great Liberal Party of Venezuela,1851-02-05,1855-01-20,LEFT,UNRATED,,
+Venezuela,27017,José Tadeo Monagas,Great Liberal Party of Venezuela,1855-01-20,1858-03-15,LEFT,UNRATED,,
+Venezuela,27018,Pedro Gual Escandón,Great Liberal Party of Venezuela,1858-03-15,1858-03-18,LEFT,UNRATED,,
+Venezuela,27019,Julián Castro,Military,1858-03-18,1859-08-02,MILITARY,UNRATED,,
+Venezuela,27020,Pedro Gual Escandón,Independent,1859-08-02,1859-09-29,CENTRIST,UNRATED,,
+Venezuela,27021,Manuel Felipe de Tovar,Great Liberal Party of Venezuela,1859-09-29,1861-05-20,LEFT,UNRATED,,
+Venezuela,27022,Pedro Gual Escandón,Great Liberal Party of Venezuela,1861-05-20,1861-08-29,LEFT,UNRATED,,
+Venezuela,27023,José Antonio Páez,Military,1861-08-29,1863-06-15,MILITARY,UNRATED,,
+Venezuela,27024,Juan Crisóstomo Falcón,Military,1863-06-15,1868-04-25,MILITARY,UNRATED,,
+Venezuela,27025,Manuel Ezequiel Bruzual,Great Liberal Party of Venezuela,1868-04-25,1868-06-28,LEFT,UNRATED,,
+Venezuela,27026,Guillermo Tell Villegas,Great Liberal Party of Venezuela,1868-06-28,1869-02-20,LEFT,UNRATED,,
+Venezuela,27027,José Ruperto Monagas,Great Liberal Party of Venezuela,1869-02-20,1870-04-16,LEFT,UNRATED,,
+Venezuela,27028,Guillermo Tell Villegas,Great Liberal Party of Venezuela,1870-04-16,1870-04-27,LEFT,UNRATED,,
+Venezuela,27029,Antonio Guzmán Blanco,Great Liberal Party of Venezuela,1870-04-27,1877-02-27,LEFT,CENTRIST,Antonio Guzmán Blanco,C
+Venezuela,27030,Francisco Linares Alcántara,Great Liberal Party of Venezuela,1877-02-27,1878-11-30,LEFT,CENTRIST,Fransisco Linares Alcántara,C
+Venezuela,27031,José Gregorio Valera,Great Liberal Party of Venezuela,1878-11-30,1879-02-26,LEFT,UNRATED,,
+Venezuela,27032,Antonio Guzmán Blanco,Great Liberal Party of Venezuela,1879-02-26,1884-04-26,LEFT,CENTRIST,Antonio Guzmán Blanco,C
+Venezuela,27033,Joaquín Crespo,Great Liberal Party of Venezuela,1884-04-26,1886-09-15,LEFT,CENTRIST,Joaquín Crespo,C
+Venezuela,27034,Antonio Guzmán Blanco,Great Liberal Party of Venezuela,1886-09-15,1887-08-08,LEFT,CENTRIST,Antonio Guzmán Blanco,C
+Venezuela,27035,Hermógenes López,Independent,1887-08-08,1888-07-02,CENTRIST,UNRATED,,
+Venezuela,27036,Juan Pablo Rojas,Great Liberal Party of Venezuela,1888-07-02,1890-03-19,LEFT,CENTRIST,Juan Pablo Rojas Paúl,C
+Venezuela,27037,Raimundo Andueza,Great Liberal Party of Venezuela,1890-03-19,1892-06-17,LEFT,CENTRIST,Raimundo Andueza Palacio,C
+Venezuela,27038,Guillermo Tell Villegas,Great Liberal Party of Venezuela,1892-06-17,1892-08-31,LEFT,UNRATED,,
+Venezuela,27039,Guillermo Tell Villegas Pulido,Great Liberal Party of Venezuela,1892-08-31,1892-10-07,LEFT,UNRATED,,
+Venezuela,27040,Joaquín Crespo,Great Liberal Party of Venezuela,1892-10-07,1898-02-28,LEFT,CENTRIST,Joaquín Crespo,C
+Venezuela,27041,Ignacio Andrade,Great Liberal Party of Venezuela,1898-02-28,1899-10-20,LEFT,CENTRIST,Ignacio Andrade,C
+Venezuela,27042,Cipriano Castro,Armed Forces of Venezuela,1899-10-20,1908-12-19,RIGHT,UNRATED,,O
+Venezuela,27043,Juan Vicente Gómez,Armed Forces of Venezuela,1908-12-19,1913-08-05,RIGHT,RIGHT,Juan Vicente Gómez,R
+Venezuela,27044,José Gil Fortoul,Independent,1913-08-05,1914-04-19,RIGHT,UNRATED,,
+Venezuela,27045,Victorino Márquez,Independent,1914-04-19,1922-06-24,RIGHT,RIGHT,Victorino Márquez Bustillos,R
+Venezuela,27046,Juan Vicente Gómez,Armed Forces of Venezuela,1922-06-24,1929-05-30,RIGHT,RIGHT,Juan Vicente Gómez,R
+Venezuela,27047,Juan Bautista Pérez,Independent,1929-05-30,1931-06-13,RIGHT,RIGHT,Juan Bautista Pérez,R
+Venezuela,27048,Juan Vicente Gómez,Armed Forces of Venezuela,1931-06-13,1935-12-18,RIGHT,RIGHT,Juan Vicente Gómez,R
+Venezuela,27049,Eleazar López Contreras,Independent,1935-12-18,1941-05-05,CENTRIST,RIGHT,Eleazar López Contreras,R
+Venezuela,27050,Isaías Medina Angarita,Venezuelan Democratic Party,1941-05-05,1945-10-19,RIGHT,UNRATED,,O
+Ecuador,11000,Viceroyalty of New Granada,Kingdom of Spain,1717-05-27,1822-05-24,MONARCHY,UNRATED,,
+Ecuador,11001,Simón Bolívar - Gran Colombia,Military,1822-05-24,1830-05-03,MILITARY,UNRATED,,
+Ecuador,11002,Juan José Flores,Military,1830-05-03,1834-09-10,MILITARY,UNRATED,,
+Ecuador,11003,Vicente Rocafuerte,Military,1834-09-10,1839-02-01,MILITARY,UNRATED,,
+Ecuador,11004,Juan José Flores,Military,1839-02-01,1845-03-07,MILITARY,UNRATED,,
+Ecuador,11005,José Joaquín de Olmedo,Military,1845-03-07,1845-12-08,MILITARY,UNRATED,,
+Ecuador,11006,Vicente Ramón Roca,Military,1845-12-08,1849-10-15,MILITARY,UNRATED,,
+Ecuador,11007,Manuel de Ascásubi,Military,1849-10-15,1850-12-08,MILITARY,UNRATED,,
+Ecuador,11008,Diego Noboa,Military,1850-12-08,1851-07-24,MILITARY,UNRATED,,
+Ecuador,11009,José María Urvina,Military,1851-07-24,1856-10-16,MILITARY,UNRATED,,
+Ecuador,11010,Francisco Robles,Military,1856-10-16,1859-09-04,MILITARY,UNRATED,,
+Ecuador,11011,Governments of The Crisis,Mixed,1859-09-04,1861-01-17,CENTRIST,UNRATED,,
+Ecuador,11012,Gabriel García Moreno,Conservative Party,1861-01-17,1865-08-31,RIGHT,UNRATED,,
+Ecuador,11013,Rafael Carvajal,Conservative Party,1865-08-31,1865-09-07,RIGHT,UNRATED,,
+Ecuador,11014,Jerónimo Carrión,Conservative Party,1865-09-07,1867-11-07,RIGHT,UNRATED,,
+Ecuador,11015,Pedro José de Arteta,Conservative Party,1867-11-07,1868-01-20,RIGHT,UNRATED,,
+Ecuador,11016,Javier Espinosa,Conservative Party,1868-01-20,1869-01-19,RIGHT,UNRATED,,
+Ecuador,11017,Gabriel García Moreno,Conservative Party,1869-01-19,1869-05-19,RIGHT,RIGHT,Gabriel García Moreno,R
+Ecuador,11018,Manuel de Ascásubi,Conservative Party,1869-05-19,1869-08-10,RIGHT,UNRATED,,
+Ecuador,11019,Gabriel García Moreno,Conservative Party,1869-08-10,1875-08-06,RIGHT,RIGHT,Gabriel García Moreno,R
+Ecuador,11020,Francisco Xavier León,Conservative Party,1875-08-06,1875-09-15,RIGHT,UNRATED,,
+Ecuador,11021,José Javier Eguiguren,Conservative Party,1875-09-15,1875-12-09,RIGHT,UNRATED,,
+Ecuador,11022,Antonio Borrero,Conservative Party,1875-12-09,1876-09-08,RIGHT,CENTRIST,Antonio Borrero y Cortázar,C
+Ecuador,11023,Ignacio de Veintemilla,Military,1876-09-08,1883-01-14,MILITARY,RIGHT,Ignacio de Veintemilla,R
+Ecuador,11024,Pentevirato Quiteño,Bipartisan,1883-01-14,1883-10-15,CENTRIST,UNRATED,,
+Ecuador,11025,José Plácido Caamaño,Conservative Party,1883-10-15,1888-07-01,RIGHT,RIGHT,José María Plácido Caamaño,R
+Ecuador,11026,Pedro José Cevallos,Conservative Party,1888-07-01,1888-08-17,RIGHT,UNRATED,,
+Ecuador,11027,Antonio Flores Jijón,Progressive Party / Republican Union Party,1888-08-17,1892-06-10,RIGHT,RIGHT,Antonio Flores Jijón,R
+Ecuador,11028,Luis Cordero Crespo,Progressive Party / Republican Union Party,1892-06-10,1895-04-16,RIGHT,RIGHT,Luis Cordero Crespo,R
+Ecuador,11029,Vicente Lucio Salazar,Conservative Party,1895-04-16,1895-06-05,RIGHT,UNRATED,,
+Ecuador,11030,Eloy Alfaro,Ecuadorian Radical Liberal Party,1895-06-05,1901-09-01,CENTRIST,CENTRIST,Eloy Alfaro,C
+Ecuador,11031,Leónidas Plaza,Ecuadorian Radical Liberal Party,1901-09-01,1905-09-01,CENTRIST,CENTRIST,Leonidas Plaza Gutiérrez,C
+Ecuador,11032,Lizardo García,Ecuadorian Radical Liberal Party,1905-09-01,1906-01-16,CENTRIST,UNRATED,,
+Ecuador,11033,Eloy Alfaro,Ecuadorian Radical Liberal Party,1906-01-16,1911-08-11,CENTRIST,CENTRIST,Eloy Alfaro,C
+Ecuador,11034,Carlos Freile Zaldumbide,Ecuadorian Radical Liberal Party,1911-08-11,1911-09-01,CENTRIST,UNRATED,,
+Ecuador,11035,Emilio Estrada,Ecuadorian Radical Liberal Party,1911-09-01,1911-12-22,CENTRIST,UNRATED,,
+Ecuador,11036,Carlos Freile Zaldumbide,Ecuadorian Radical Liberal Party,1911-12-22,1912-03-06,CENTRIST,UNRATED,,
+Ecuador,11037,Francisco Andrade Marín,Ecuadorian Radical Liberal Party,1912-03-06,1912-08-01,CENTRIST,CENTRIST,Fransisco Andrade Marín/Alfredo Baquerizo Moreno/Leonidas Plaza Gutierrez,C
+Ecuador,11038,Alfredo Baquerizo,Ecuadorian Radical Liberal Party,1912-08-01,1912-09-01,CENTRIST,CENTRIST,Alfredo Baquerizo Moreno,C
+Ecuador,11039,Leónidas Plaza,Ecuadorian Radical Liberal Party,1912-09-01,1916-09-01,CENTRIST,CENTRIST,Leonidas Plaza Gutiérrez,C
+Ecuador,11040,Alfredo Baquerizo,Ecuadorian Radical Liberal Party,1916-09-01,1920-09-01,CENTRIST,CENTRIST,Alfredo Baquerizo Moreno,C
+Ecuador,11041,José Luis Tamayo,Ecuadorian Radical Liberal Party,1920-09-01,1924-09-01,CENTRIST,CENTRIST,José Luis Tamayo,C
+Ecuador,11042,Gonzalo Córdova,Ecuadorian Radical Liberal Party,1924-09-01,1925-07-10,CENTRIST,CENTRIST,Gonzalo S. Córdova,C
+Ecuador,11043,First Provisional Government,First Provisional Government,1925-07-10,1926-01-10,CENTRIST,UNRATED,,
+Ecuador,11044,Second Provisional Government,Second Provisional Government,1926-01-10,1926-04-03,CENTRIST,UNRATED,,
+Ecuador,11045,Isidro Ayora,Ecuadorian Radical Liberal Party,1926-04-03,1931-08-24,CENTRIST,LEFT,Isidro Ayora,L
+Ecuador,11046,Luis Larrea Alba,Ecuadorian Radical Liberal Party,1931-08-24,1931-10-15,CENTRIST,UNRATED,,
+Ecuador,11047,Alfredo Baquerizo,Ecuadorian Radical Liberal Party,1931-10-15,1932-08-28,CENTRIST,CENTRIST,Alfredo Baquerizo Moreno,C
+Ecuador,11048,Carlos Freile Larrea,Ecuadorian Radical Liberal Party,1932-08-28,1932-09-02,CENTRIST,UNRATED,,
+Ecuador,11049,Alberto Guerrero Martínez,Ecuadorian Radical Liberal Party,1932-09-02,1932-12-05,CENTRIST,UNRATED,,
+Ecuador,11050,Juan de Dios Martínez,Ecuadorian Radical Liberal Party,1932-12-05,1933-10-20,CENTRIST,CENTRIST,Juan de Dios Martínez Mera,C
+Ecuador,11051,Abelardo Montalvo,Ecuadorian Radical Liberal Party,1933-10-20,1934-09-01,CENTRIST,CENTRIST,Abelardo Montalvo,C
+Ecuador,11052,José María Velasco Ibarra,Conservative Party,1934-09-01,1935-08-21,RIGHT,RIGHT,José Maria Velasco Ibarra,R
+Ecuador,11053,Antonio Pons,Conservative Party,1935-08-21,1935-09-26,RIGHT,UNRATED,,
+Ecuador,11054,Federico Páez Chiriboga,Ecuadorian Socialist Party,1935-09-26,1937-10-23,LEFT,UNRATED,,O
+Ecuador,11055,Alberto Enríquez Gallo,Ecuadorian Socialist Party,1937-10-23,1938-08-10,LEFT,LEFT,Gil Alberto Enríquez Gallo,L
+Ecuador,11056,Manuel María Borrero,Ecuadorian Radical Liberal Party,1938-08-10,1938-12-02,CENTRIST,UNRATED,,
+Ecuador,11057,Aurelio Mosquera,Ecuadorian Radical Liberal Party,1938-12-02,1939-11-18,CENTRIST,CENTRIST,Aurelio Mosquera Narváez,C
+Ecuador,11058,Carlos Alberto Arroyo del Río,Ecuadorian Radical Liberal Party,1939-11-18,1939-12-11,CENTRIST,CENTRIST,Carlos Alberto Arroyo del Río,C
+Ecuador,11059,Andrés Córdova,Ecuadorian Radical Liberal Party,1939-12-11,1940-08-10,CENTRIST,CENTRIST,Andrés F. Córdova Nieto,C
+Ecuador,11060,Julio Enrique Moreno,Ecuadorian Radical Liberal Party,1940-08-10,1940-09-01,CENTRIST,UNRATED,,
+Ecuador,11061,Carlos Alberto Arroyo del Río,Ecuadorian Radical Liberal Party,1940-09-01,1944-05-29,CENTRIST,CENTRIST,Carlos Alberto Arroyo del Río,C
+Ecuador,11062,Julio Teodoro Salem,Ecuadorian Radical Liberal Party,1944-05-29,1944-06-01,CENTRIST,UNRATED,,
+Peru,22000,Viceroyalty of Peru,Kingdom of Spain,1542-01-01,1821-08-03,MONARCHY,UNRATED,,
+Peru,22001,José de San Martín,Military,1821-08-03,1822-09-20,MILITARY,UNRATED,,
+Peru,22002,"Supreme Governing Junta - José de La Mar, Felipe Antonio Alvarado, Manuel Salazar y Baquíjano",Constituent Congress,1822-09-20,1823-02-28,CENTRIST,UNRATED,,
+Peru,22003,José de la Riva Agüero,Military,1823-02-28,1823-06-23,MILITARY,UNRATED,,
+Peru,22004,José Bernardo de Tagle,Military,1823-06-23,1824-02-10,MILITARY,UNRATED,,
+Peru,22005,Simón Bolívar,Military,1824-02-10,1827-06-10,MILITARY,UNRATED,,
+Peru,22006,José de La Mar,Military,1827-06-10,1829-06-07,MILITARY,UNRATED,,
+Peru,22007,Agustín Gamarra,Military,1829-06-07,1833-12-21,MILITARY,UNRATED,,
+Peru,22008,Luis José de Orbegoso,Military,1833-12-21,1835-02-25,MILITARY,UNRATED,,
+Peru,22009,Felipe Salaverry,Military,1835-02-25,1836-02-07,MILITARY,UNRATED,,
+Peru,22010,Andrés de Santa Cruz,Peru–Bolivian Confederation,1836-02-07,1839-01-20,CENTRIST,UNRATED,,
+Peru,22011,Agustín Gamarra,Military,1839-01-20,1841-11-18,MILITARY,UNRATED,,
+Peru,22012,Manuel Menéndez,Independent,1841-11-18,1842-08-16,CENTRIST,UNRATED,,
+Peru,22013,Juan Crisóstomo Torrico,Military,1842-08-16,1842-10-20,MILITARY,UNRATED,,
+Peru,22014,Juan Francisco de Vidal,Military,1842-10-20,1843-03-27,MILITARY,UNRATED,,
+Peru,22015,Manuel Ignacio de Vivanco,Military,1843-03-27,1844-06-17,MILITARY,UNRATED,,
+Peru,22016,Manuel Menéndez,Independent,1844-06-17,1845-04-20,CENTRIST,UNRATED,,
+Peru,22017,Ramón Castilla,Military,1845-04-20,1851-04-20,LEFT,UNRATED,,
+Peru,22018,José Rufino Echenique,Military,1851-04-20,1855-01-05,MILITARY,UNRATED,,
+Peru,22019,Ramón Castilla,Military,1855-01-05,1862-10-24,RIGHT,UNRATED,,
+Peru,22020,Miguel de San Román,Military,1862-10-24,1863-04-03,MILITARY,UNRATED,,
+Peru,22021,Pedro Diez Canseco,Military,1863-04-03,1863-08-05,MILITARY,UNRATED,,
+Peru,22022,Juan Antonio Pezet,Military,1863-08-05,1865-11-08,MILITARY,UNRATED,,
+Peru,22023,Pedro Diez Canseco,Military,1865-11-08,1865-11-28,MILITARY,UNRATED,,
+Peru,22024,Mariano Ignacio Prado,Military,1865-11-28,1867-02-15,MILITARY,UNRATED,,
+Peru,22025,Mariano Ignacio Prado,Military,1867-02-15,1867-08-31,MILITARY,UNRATED,,
+Peru,22026,Mariano Ignacio Prado,Military,1867-08-31,1868-01-07,MILITARY,UNRATED,,
+Peru,22027,Mariano Ignacio Prado,Military,1868-01-07,1868-08-02,MILITARY,UNRATED,,
+Peru,22028,José Balta,Military,1868-08-02,1872-07-22,MILITARY,RIGHT,José Balta,R
+Peru,22029,Tomás Gutiérrez,Military,1872-07-22,1872-07-27,MILITARY,UNRATED,,
+Peru,22030,Mariano Herencia Zevallos,Civilista Party,1872-07-27,1872-08-02,RIGHT,UNRATED,,
+Peru,22031,Manuel Pardo y Lavalle,Civilista Party,1872-08-02,1876-08-02,RIGHT,CENTRIST,Manuel Pardo,C
+Peru,22032,Mariano Ignacio Prado,Civilista Party,1876-08-02,1879-12-18,RIGHT,CENTRIST,Mariano Ignacio Prado,C
+Peru,22033,Luis La Puerta,Military,1879-12-18,1879-12-23,MILITARY,UNRATED,,
+Peru,22034,Nicolás de Piérola,Independent,1879-12-23,1881-03-12,CENTRIST,RIGHT,Nicolás de Piérola,R
+Peru,22035,Francisco García Calderón,Independent,1881-03-12,1881-11-06,CENTRIST,UNRATED,,
+Peru,22036,Lizardo Montero,Civilista Party,1881-11-06,1882-12-30,RIGHT,UNRATED,,O
+Peru,22037,Miguel Iglesias,Military,1882-12-30,1885-12-03,MILITARY,UNRATED,,O
+Peru,22038,Antonio Arenas,President of the Government Junta of Peru,1885-12-03,1886-06-05,CENTRIST,UNRATED,,
+Peru,22039,Andrés Avelino Cáceres,Constitutional Party,1886-06-05,1890-08-10,RIGHT,UNRATED,,O
+Peru,22040,Remigio Morales Bermúdez,Constitutional Party,1890-08-10,1894-04-01,RIGHT,UNRATED,,O
+Peru,22041,Justiniano Borgoño Castañeda,Constitutional Party,1894-04-01,1894-08-10,RIGHT,UNRATED,,
+Peru,22042,Andrés Avelino Cáceres,Constitutional Party,1894-08-10,1895-03-20,RIGHT,UNRATED,,O
+Peru,22043,Manuel Candamo,Civilista Party,1895-03-20,1895-09-08,RIGHT,UNRATED,,O
+Peru,22044,Nicolás de Piérola,Democratic Party of Peru,1895-09-08,1899-09-08,LEFT,RIGHT,Nicolás de Piérola,R
+Peru,22045,Eduardo López de Romaña,Civilista Party,1899-09-08,1903-09-08,RIGHT,CENTRIST,Eduardo López de Romaña,C
+Peru,22046,Manuel Candamo,Civilista Party,1903-09-08,1904-05-07,RIGHT,UNRATED,,O
+Peru,22047,Serapio Calderón,Civilista Party,1904-05-07,1904-09-24,RIGHT,CENTRIST,Manuel Candamo/Serapio Calderón/José Pardo y Barreda,C
+Peru,22048,José Pardo,Civilista Party,1904-09-24,1908-09-24,RIGHT,CENTRIST,José Pardo y Barreda,C
+Peru,22049,Augusto B. Leguía,Civilista Party,1908-09-24,1912-09-24,RIGHT,CENTRIST,Augusto B. Leguía y Salcedo,C
+Peru,22050,Guillermo Billinghurst,Democratic Party of Peru,1912-09-24,1914-02-04,LEFT,LEFT,Guillermo E. Billinghurst,L
+Peru,22051,Óscar R. Benavides,Peruvian Armed Forces,1914-02-04,1915-08-18,LEFT,UNRATED,,O
+Peru,22052,José Pardo,Civilista Party,1915-08-18,1919-07-04,RIGHT,CENTRIST,José Pardo y Barreda,C
+Peru,22053,Augusto B. Leguía,Reformist Democratic Party,1919-07-04,1930-08-25,RIGHT,LEFT,Augusto B. Leguía y Salcedo,L
+Peru,22054,Manuel María Ponce Brousset,Peruvian Armed Forces,1930-08-25,1930-08-27,RIGHT,UNRATED,,
+Peru,22055,Luis Miguel Sánchez Cerro,Revolutionary Union,1930-08-27,1931-03-01,RIGHT,RIGHT,Luis M. Sánchez Cerro,R
+Peru,22056,Ricardo Leoncio Elías Arias,Peruvian Armed Forces,1931-03-01,1931-03-05,RIGHT,UNRATED,,
+Peru,22057,Gustavo Jiménez,Peruvian Armed Forces,1931-03-05,1931-03-11,RIGHT,UNRATED,,
+Peru,22058,David Samanez Ocampo,Democratic Party of Peru,1931-03-11,1931-12-08,LEFT,UNRATED,,O
+Peru,22059,Luis Miguel Sánchez Cerro,Revolutionary Union,1931-12-08,1933-04-30,RIGHT,RIGHT,Luis M. Sánchez Cerro,R
+Peru,22060,Óscar R. Benavides,Peruvian Armed Forces,1933-04-30,1939-12-08,LEFT,RIGHT,Óscar Raymundo Benavides Larrea,R
+Peru,22061,Manuel Prado,Pradist Democratic Movement,1939-12-08,1945-07-28,RIGHT,RIGHT,Manuel Prado y Ugarteche,R
+Bolivia,3000,Viceroyalty of the Río de la Plata,Kingdom of Spain,1776-08-01,1825-08-06,MONARCHY,UNRATED,,
+Bolivia,3001,José Mariano Serrano,Independent,1825-08-06,1825-08-11,CENTRIST,UNRATED,,
+Bolivia,3002,Antonio José de Sucre,Independent,1825-08-11,1825-08-12,CENTRIST,UNRATED,,
+Bolivia,3003,Simón Bolívar,Independent,1825-08-12,1825-12-29,CENTRIST,UNRATED,,
+Bolivia,3004,Antonio José de Sucre,Independent,1825-12-29,1826-05-25,CENTRIST,UNRATED,,
+Bolivia,3005,Antonio José de Sucre,Independent,1826-05-25,1828-04-18,CENTRIST,UNRATED,,
+Bolivia,3006,José María Pérez de Urdininea,Independent,1828-04-18,1828-08-02,CENTRIST,UNRATED,,
+Bolivia,3007,José Miguel de Velasco,Independent,1828-08-02,1828-12-26,CENTRIST,UNRATED,,
+Bolivia,3008,Pedro Blanco Soto,Independent,1828-12-26,1829-01-01,CENTRIST,UNRATED,,
+Bolivia,3009,José Miguel de Velasco,Independent,1829-01-01,1829-05-24,CENTRIST,UNRATED,,
+Bolivia,3010,Andrés de Santa Cruz,Independent,1829-05-24,1839-02-22,CENTRIST,UNRATED,,
+Bolivia,3011,José Miguel de Velasco,Military,1839-02-22,1841-06-10,MILITARY,UNRATED,,
+Bolivia,3012,Sebastián Ágreda,Military,1841-06-10,1841-07-09,MILITARY,UNRATED,,
+Bolivia,3013,Mariano Enrique Calvo,Military,1841-07-09,1841-09-27,MILITARY,UNRATED,,
+Bolivia,3014,José Ballivián,Military,1841-09-27,1847-12-23,MILITARY,UNRATED,,
+Bolivia,3015,Eusebio Guilarte,Independent,1847-12-23,1848-01-18,CENTRIST,UNRATED,,
+Bolivia,3016,José Miguel de Velasco,Military,1848-01-18,1848-12-06,MILITARY,UNRATED,,
+Bolivia,3017,Manuel Isidoro Belzu,Military,1848-12-06,1855-08-15,LEFT,UNRATED,,
+Bolivia,3018,Jorge Córdova,Independent,1855-08-15,1857-09-09,CENTRIST,UNRATED,,
+Bolivia,3019,José María Linares,Independent,1857-09-09,1861-01-14,CENTRIST,UNRATED,,
+Bolivia,3020,"Government Junta - José María de Achá, Manuel Antonio Sánchez, Ruperto Fernández",Armed Forces of Bolivia,1861-01-14,1861-05-04,MILITARY,UNRATED,,
+Bolivia,3021,José María de Achá,Independent,1861-05-04,1864-12-28,CENTRIST,UNRATED,,
+Bolivia,3022,Mariano Melgarejo,Military,1864-12-28,1871-01-15,RIGHT,UNRATED,,O
+Bolivia,3023,Agustín Morales,Military,1871-01-15,1872-11-28,RIGHT,RIGHT,Agustín Morales,R
+Bolivia,3024,Tomás Frías,Independent,1872-11-28,1873-05-09,CENTRIST,RIGHT,Tomás Frías,R
+Bolivia,3025,Adolfo Ballivián,Red Party,1873-05-09,1874-02-14,CENTRIST,RIGHT,Adolfo Ballivián,R
+Bolivia,3026,Tomás Frías,Independent,1874-02-14,1876-05-04,CENTRIST,RIGHT,Tomás Frías,R
+Bolivia,3027,Hilarión Daza,Military,1876-05-04,1880-01-19,CENTRIST,RIGHT,Hilarion Daza,R
+Bolivia,3028,Narciso Campero,Independent,1880-01-19,1884-09-04,CENTRIST,RIGHT,Narciso Campero,R
+Bolivia,3029,Gregorio Pacheco,Conservative Party,1884-09-04,1888-08-15,RIGHT,RIGHT,Gregorio Pacheco,R
+Bolivia,3030,Aniceto Arce,Conservative Party,1888-08-15,1892-08-11,RIGHT,RIGHT,Aniceto Arce,R
+Bolivia,3031,Mariano Baptista,Conservative Party,1892-08-11,1896-08-19,RIGHT,RIGHT,Mariano Baptista,R
+Bolivia,3032,Severo Fernández,Conservative Party,1896-08-19,1899-04-12,RIGHT,RIGHT,Severo Fernández Alonso,R
+Bolivia,3033,Government Junta,Bolivian Civil War,1899-04-12,1899-10-25,LEFT,UNRATED,,
+Bolivia,3034,José Manuel Pando,Liberal Party,1899-10-25,1904-08-14,LEFT,CENTRIST,Manuel Pando,C
+Bolivia,3035,Ismael Montes,Liberal Party,1904-08-14,1909-08-12,LEFT,CENTRIST,Ismael Montes,C
+Bolivia,3036,Eliodoro Villazón,Liberal Party,1909-08-12,1913-08-14,LEFT,CENTRIST,Eliodoro Villazón,C
+Bolivia,3037,Ismael Montes II,Liberal Party,1913-08-14,1917-08-15,LEFT,CENTRIST,Ismael Montes,C
+Bolivia,3038,José Gutiérrez Guerra,Liberal Party,1917-08-15,1920-07-13,LEFT,CENTRIST,José Gutiérrez Guerra,C
+Bolivia,3039,"Military Junta - Bautista Saavedra, José María Escalier, José Manuel Ramírez",Armed Forces of Bolivia,1920-07-13,1920-07-16,RIGHT,CENTRIST,Bautista Saavedra,C
+Bolivia,3040,"Military Junta - Bautista Saavedra, José María Escalier, José Manuel Ramírez, Juan José Fernández",Armed Forces of Bolivia,1920-07-16,1921-01-28,RIGHT,CENTRIST,Bautista Saavedra,C
+Bolivia,3041,Bautista Saavedra,Republican Party,1921-01-28,1925-09-03,RIGHT,CENTRIST,Bautista Saavedra,C
+Bolivia,3042,Felipe Segundo Guzmán,Republican Party,1925-09-03,1926-01-10,RIGHT,UNRATED,,
+Bolivia,3043,Hernando Siles Reyes,Republican Party,1926-01-10,1930-05-28,RIGHT,CENTRIST,Hernando Siles Reyes,C
+Bolivia,3044,Council of Ministers,Independent,1930-05-28,1930-06-28,CENTRIST,UNRATED,,
+Bolivia,3045,Carlos Blanco Galindo,Armed Forces of Bolivia,1930-06-28,1931-03-05,RIGHT,UNRATED,,O
+Bolivia,3046,Daniel Salamanca,Genuine Republican Party,1931-03-05,1934-11-28,RIGHT,RIGHT,Daniel Domingo Salamanca,R
+Bolivia,3047,José Luis Tejada Sorzano,Liberal Party,1934-11-28,1936-05-17,LEFT,CENTRIST,José Luis Tejada Sorzano,C
+Bolivia,3048,Germán Busch,Armed Forces of Bolivia - Socialist,1936-05-17,1936-05-22,RIGHT,UNRATED,,
+Bolivia,3049,David Toro,Armed Forces of Bolivia - Socialist,1936-05-22,1937-07-13,RIGHT,LEFT,José David Toro,L
+Bolivia,3050,Germán Busch,Armed Forces of Bolivia - Socialist,1937-07-13,1939-08-23,RIGHT,LEFT,Germán Busch,L
+Bolivia,3051,Carlos Quintanilla,Armed Forces of Bolivia,1939-08-23,1940-04-15,RIGHT,UNRATED,,
+Bolivia,3052,Enrique Peñaranda,Concordance Party,1940-04-15,1943-12-20,RIGHT,RIGHT,Enrique Peñaranda,R
+Brazil,4000,Colonial Brazil,Portuguese Empire,1500-04-01,1822-10-12,MONARCHY,UNRATED,,
+Brazil,4001,Dom Pedro I,Empire of Brazil,1822-10-12,1831-04-07,MONARCHY,UNRATED,,
+Brazil,4002,Dom Pedro II,Empire of Brazil,1831-04-07,1889-11-15,MONARCHY,UNRATED,,
+Brazil,4003,Deodoro da Fonseca,Brazilian Armed Forces,1889-11-15,1891-11-23,RIGHT,RIGHT,Manuel Deodoro da Fonseca,R
+Brazil,4004,Floriano Peixoto,Brazilian Armed Forces,1891-11-23,1894-11-15,RIGHT,RIGHT,Floriano Peixoto,R
+Brazil,4005,Prudente de Morais,Federal Republican Party,1894-11-15,1898-11-15,RIGHT,RIGHT,Prudente José de Morais Barros,R
+Brazil,4006,Manuel Ferraz de Campos Sales,Paulista Republican Party,1898-11-15,1902-11-15,RIGHT,RIGHT,Manuel Ferraz de Campos Salas,R
+Brazil,4007,Francisco de Paula Rodrigues Alves,Paulista Republican Party,1902-11-15,1906-11-15,RIGHT,RIGHT,Fransisco de Paula Rodrigues Alves,R
+Brazil,4008,Afonso Pena,Minas Republican Party,1906-11-15,1909-06-14,RIGHT,RIGHT,Afonso Augusto Moreira Pena,R
+Brazil,4009,Nilo Peçanha,Fluminense Republican Party,1909-06-14,1910-11-15,RIGHT,RIGHT,Nilo Pecanha,R
+Brazil,4010,Hermes da Fonseca,Conservative Republican Party,1910-11-15,1914-11-15,RIGHT,RIGHT,Hermes Rodrigues da Fonseca,R
+Brazil,4011,Venceslau Brás,Minas Republican Party,1914-11-15,1918-11-15,RIGHT,RIGHT,Venceslau Brás Pereira Gomes,R
+Brazil,4012,Delfim Moreira,Minas Republican Party,1918-11-15,1919-07-28,RIGHT,RIGHT,Delfim Moreira,R
+Brazil,4013,Epitacio Pessoa,Minas Republican Party,1919-07-28,1922-11-15,RIGHT,RIGHT,Epitacio da Silva Pessoa,R
+Brazil,4014,Artur Bernardes,Minas Republican Party,1922-11-15,1926-11-15,RIGHT,RIGHT,Artur da Silva Bernardes,R
+Brazil,4015,Washington Luís,Paulista Republican Party,1926-11-15,1930-10-24,RIGHT,RIGHT,Washington Luís Pereira de Sousa,R
+Brazil,4016,"Augusto Tasso Fragoso, Isaías de Noronha, João de Deus Mena Barreto",Brazilian Military Junta of 1930,1930-10-24,1930-11-03,RIGHT,UNRATED,,
+Brazil,4017,Getúlio Vargas,Independent,1930-11-03,1937-11-10,CENTRIST,LEFT,Getúlio Vargas,L
+Brazil,4018,Getúlio Vargas,Estado Novo,1937-11-10,1945-10-29,RIGHT,LEFT,Getúlio Vargas,L
+Argentina,1000,Viceroyalty of the Río de la Plata - United Provinces of the Rio de la Plata,Kingdom of Spain,1776-08-01,1810-05-25,MONARCHY,UNRATED,,
+Argentina,1001,Cornelio Saavedra - United Provinces of the Rio de la Plata,Junta President - United Provinces of the Rio de la Plata,1810-05-25,1811-08-26,CENTRIST,UNRATED,,
+Argentina,1002,Domingo Matheu - United Provinces of the Rio de la Plata,Junta President - United Provinces of the Rio de la Plata,1811-08-26,1811-09-23,CENTRIST,UNRATED,,
+Argentina,1003,"First Triumvirate - Feliciano Chiclana, Manuel de Sarratea, Juan José Paso, Juan Martín de Pueyrredón - United Provinces of the Rio de la Plata",First Triumvirate - United Provinces of the Rio de la Plata,1811-09-23,1812-10-08,CENTRIST,UNRATED,,
+Argentina,1004,"Second Triumvirate - Nicolás Rodríguez Peña, Antonio Álvarez Jonte, Juan José Paso, Gervasio Antonio de Posadas, Juan Larrea - United Provinces of the Rio de la Plata",Second Triumvirate,1812-10-08,1814-01-31,CENTRIST,UNRATED,,
+Argentina,1005,Gervasio Antonio de Posadas - United Provinces of the Rio de la Plata,Supreme Director,1814-01-31,1815-01-09,CENTRIST,UNRATED,,
+Argentina,1006,Carlos María de Alvear - United Provinces of the Rio de la Plata,Supreme Director,1815-01-09,1815-04-18,CENTRIST,UNRATED,,
+Argentina,1007,"Junta of Observation - José de San Martín, Matías de Irigoyen, Manuel de Sarratea - United Provinces of the Rio de la Plata",Supreme Director,1815-04-18,1815-04-20,CENTRIST,UNRATED,,
+Argentina,1008,José Rondeau - United Provinces of the Rio de la Plata,Supreme Director,1815-04-20,1815-04-21,CENTRIST,UNRATED,,
+Argentina,1009,Ignacio Álvarez Thomas - United Provinces of the Rio de la Plata,Supreme Director,1815-04-21,1816-04-16,CENTRIST,UNRATED,,
+Argentina,1010,Antonio González de Balcarce - United Provinces of the Rio de la Plata,Supreme Director,1816-04-16,1816-07-09,CENTRIST,UNRATED,,
+Argentina,1011,Juan Martín de Pueyrredón - United Provinces of the Rio de la Plata,Supreme Director,1816-07-09,1819-06-09,CENTRIST,UNRATED,,
+Argentina,1012,José Rondeau - United Provinces of the Rio de la Plata,Supreme Director,1819-06-09,1820-02-01,CENTRIST,UNRATED,,
+Argentina,1013,Juan Pedro Aguirre - United Provinces of the Rio de la Plata,Supreme Director,1820-02-01,1820-02-11,CENTRIST,UNRATED,,
+Argentina,1014,Matías de Irigoyen - United Provinces of the Rio de la Plata,Governor of Buenos Aires,1820-02-11,1820-02-18,CENTRIST,UNRATED,,
+Argentina,1015,Manuel de Sarratea - United Provinces of the Rio de la Plata,Governor of Buenos Aires,1820-02-18,1820-03-06,CENTRIST,UNRATED,,
+Argentina,1016,Juan Ramón Balcarce - United Provinces of the Rio de la Plata,Governor of Buenos Aires,1820-03-06,1820-03-11,CENTRIST,UNRATED,,
+Argentina,1017,Manuel de Sarratea - United Provinces of the Rio de la Plata,Governor of Buenos Aires,1820-03-11,1820-05-02,CENTRIST,UNRATED,,
+Argentina,1018,Ildefonso Ramos Mexía - United Provinces of the Rio de la Plata,Governor of Buenos Aires,1820-05-02,1820-06-20,CENTRIST,UNRATED,,
+Argentina,1019,Ildefonso Ramos Mexía and Miguel Estanislao Soler - United Provinces of the Rio de la Plata,Governor of Buenos Aires,1820-06-20,1820-06-23,CENTRIST,UNRATED,,
+Argentina,1020,Miguel Estanislao Soler - United Provinces of the Rio de la Plata,Governor of Buenos Aires,1820-06-23,1820-06-29,CENTRIST,UNRATED,,
+Argentina,1021,Manuel Dorrego - United Provinces of the Rio de la Plata,Governor of Buenos Aires,1820-06-29,1820-09-20,CENTRIST,UNRATED,,
+Argentina,1022,Martín Rodríguez - United Provinces of the Rio de la Plata,Governor of Buenos Aires,1820-09-20,1824-04-02,CENTRIST,UNRATED,,
+Argentina,1023,Juan Gregorio de las Heras - United Provinces of the Rio de la Plata,Governor of Buenos Aires,1824-04-02,1826-02-08,CENTRIST,UNRATED,,
+Argentina,1024,Bernardino Rivadavia - United Provinces of the Rio de la Plata,Unitarian Party,1826-02-08,1827-06-27,LEFT,UNRATED,,
+Argentina,1026,Vicente López y Planes - United Provinces of the Rio de la Plata,Unitarian Party,1827-07-07,1827-08-18,LEFT,UNRATED,,
+Argentina,1027,Manuel Dorrego - United Provinces of the Rio de la Plata,Federalist Party,1827-08-18,1828-12-01,RIGHT,UNRATED,,
+Argentina,1028,Juan Lavalle - United Provinces of the Rio de la Plata,Unitarian Party,1828-12-01,1829-06-26,LEFT,UNRATED,,
+Argentina,1029,Juan José Viamonte - United Provinces of the Rio de la Plata,Federalist Party,1829-06-26,1829-12-06,RIGHT,UNRATED,,
+Argentina,1030,Juan Manuel de Rosas - United Provinces of the Rio de la Plata,Federalist Party,1829-12-06,1831-01-04,RIGHT,UNRATED,,
+Argentina,1031,Juan Manuel de Rosas,Federalist Party,1831-01-04,1832-12-05,RIGHT,UNRATED,,
+Argentina,1032,Juan Ramón Balcarce,Federalist Party,1832-12-05,1833-11-04,RIGHT,UNRATED,,
+Argentina,1033,Juan José Viamonte,Federalist Party,1833-11-04,1834-06-27,RIGHT,UNRATED,,
+Argentina,1034,Manuel Vicente Maza,Federalist Party,1834-06-27,1835-03-07,RIGHT,UNRATED,,
+Argentina,1035,Juan Manuel de Rosas,Federalist Party,1835-03-07,1852-02-03,RIGHT,UNRATED,,
+Argentina,1036,Vicente López y Planes,Independent,1852-02-03,1852-04-06,CENTRIST,UNRATED,,
+Argentina,1037,Justo José de Urquiza,Federalist Party,1852-04-06,1852-05-31,RIGHT,UNRATED,,
+Argentina,1038,Justo José de Urquiza,Federalist Party,1852-05-31,1854-03-05,RIGHT,UNRATED,,
+Argentina,1039,Justo José de Urquiza,Federalist Party,1854-03-05,1860-03-05,RIGHT,UNRATED,,
+Argentina,1040,Santiago Derqui,Federalist Party,1860-03-05,1861-11-05,RIGHT,UNRATED,,
+Argentina,1041,Juan Esteban Pedernera,Unitarian Party,1861-11-05,1861-12-12,LEFT,UNRATED,,
+Argentina,1042,Bartolomé Mitre,Liberal Party,1861-12-12,1868-10-12,CENTRIST,UNRATED,,
+Argentina,1043,Domingo Faustino Sarmiento,Independent,1868-10-12,1874-10-12,CENTRIST,CENTRIST,Domingo Faustino Sarmiento,C
+Argentina,1044,Nicolás Avellaneda,National Autonomist Party,1874-10-12,1880-10-12,RIGHT,RIGHT,Nicolás Avellaneda,R
+Argentina,1045,Alejo Julio Argentino Roca,National Autonomist Party,1880-10-12,1886-10-12,RIGHT,RIGHT,Julio A. Roca,R
+Argentina,1046,Miguel Ángel Juárez Celman,National Autonomist Party,1886-10-12,1890-08-06,RIGHT,RIGHT,Miguel Juárez Celman,R
+Argentina,1047,Carlos Pellegrini,National Autonomist Party,1890-08-06,1892-10-12,RIGHT,RIGHT,Carlos Pellegrini,R
+Argentina,1048,Luis Sáenz Peña,National Autonomist Party,1892-10-12,1895-01-22,RIGHT,RIGHT,Luis Sáenz Peña,R
+Argentina,1049,José Evaristo Uriburu,National Autonomist Party,1895-01-22,1898-10-12,RIGHT,RIGHT,José Evaristo Uriburu,R
+Argentina,1050,Julio Argentino Roca,National Autonomist Party,1898-10-12,1904-10-12,RIGHT,RIGHT,Julio A. Roca,R
+Argentina,1051,Manuel Quintana,National Autonomist Party,1904-10-12,1906-03-12,RIGHT,RIGHT,Manuel Quintana,R
+Argentina,1052,José Figueroa Alcorta,National Autonomist Party,1906-03-12,1910-10-12,RIGHT,RIGHT,José Figueroa Alcorta,R
+Argentina,1053,Roque Sáenz Peña,National Autonomist Party (Modernist),1910-10-12,1914-08-09,RIGHT,RIGHT,Roque Sáenz Peña,R
+Argentina,1054,Victorino de la Plaza,National Autonomist Party (Modernist),1914-08-09,1916-10-12,RIGHT,RIGHT,Victorino de la Plaza,R
+Argentina,1055,Hipólito Yrigoyen,Radical Civic Union,1916-10-12,1922-10-12,LEFT,CENTRIST,Hipólito Irigoyen,C
+Argentina,1056,Marcelo Torcuato de Alvear,Radical Civic Union,1922-10-12,1928-10-12,LEFT,CENTRIST,Marcelo T. De Alvear,C
+Argentina,1057,Hipólito Yrigoyen,Radical Civic Union,1928-10-12,1930-09-06,LEFT,CENTRIST,Hipólito Irigoyen,C
+Argentina,1058,José Félix Uriburu,Argentine Armed Forces,1930-09-06,1932-02-20,RIGHT,RIGHT,José Félix Uriburu,R
+Argentina,1059,Agustín Pedro Justo,Radical Civic Union (Concordancia),1932-02-20,1938-02-20,RIGHT,RIGHT,Agustín P. Justo,R
+Argentina,1060,Roberto María Ortiz,Radical Civic Union (Concordancia),1938-02-20,1942-06-27,RIGHT,RIGHT,Roberto M. Ortiz,R
+Argentina,1061,Ramón Castillo,National Democratic Party (Concordancia),1942-06-27,1943-06-04,RIGHT,RIGHT,Ramón S. Castillo,R
+Argentina,1062,Arturo Franklin Rawson,Argentine Armed Forces,1943-06-04,1943-06-07,RIGHT,UNRATED,,
+Argentina,1063,Pedro Pablo Ramírez,Argentine Armed Forces,1943-06-07,1944-03-09,RIGHT,UNRATED,,O
+Chile,6000,Viceroyalty of Peru,Kingdom of Spain,1541-01-01,1810-09-18,MONARCHY,UNRATED,,
+Chile,6001,Mateo de Toro y Zambrano,President of the First Government Junta,1810-09-18,1811-02-27,CENTRIST,UNRATED,,
+Chile,6002,Juan Martínez de Rozas,Interim President of the First Government Junta,1811-02-27,1811-04-02,CENTRIST,UNRATED,,
+Chile,6003,Fernando Márquez de la Plata,President of the First Government Junta,1811-04-02,1811-07-04,CENTRIST,UNRATED,,
+Chile,6004,Juan Antonio Ovalle,President of the First National Congress,1811-07-04,1811-07-20,CENTRIST,UNRATED,,
+Chile,6005,Martín Calvo Encalada,President of the Provisional Executive Authority,1811-07-20,1811-09-04,CENTRIST,UNRATED,,
+Chile,6006,Juan Enrique Rosales,President of the Executive Court,1811-09-04,1811-11-16,CENTRIST,UNRATED,,
+Chile,6007,José Miguel Carrera,President of the Provisional Government Junta,1811-11-16,1812-04-08,CENTRIST,UNRATED,,
+Chile,6008,José Santiago Portales y Larraín,President of the Provisional Government Junta,1812-04-08,1812-08-06,CENTRIST,UNRATED,,
+Chile,6009,Pedro José Prado Jaraquemada,President of the Provisional Government Junta,1812-08-06,1812-12-06,CENTRIST,UNRATED,,
+Chile,6010,José Miguel Carrera,President of the Provisional Government Junta,1812-12-06,1813-03-30,CENTRIST,UNRATED,,
+Chile,6011,Juan José Carrera,President of the Provisional Government Junta,1813-03-30,1813-04-13,CENTRIST,UNRATED,,
+Chile,6012,Francisco Antonio Pérez,President of the Superior Governmental Junta,1813-04-13,1813-08-23,CENTRIST,UNRATED,,
+Chile,6013,José Miguel Infante,President of the Superior Governmental Junta,1813-08-23,1814-01-11,CENTRIST,UNRATED,,
+Chile,6014,Agustín Eyzaguirre,President of the Superior Governmental Junta,1814-01-11,1814-03-07,CENTRIST,UNRATED,,
+Chile,6015,Antonio José de Irisarri,Interim Supreme Director,1814-03-07,1814-03-14,CENTRIST,UNRATED,,
+Chile,6016,Francisco de la Lastra,Supreme Director,1814-03-14,1814-07-23,CENTRIST,UNRATED,,
+Chile,6017,José Miguel Carrera,President of the Government Junta,1814-07-23,1814-10-03,CENTRIST,UNRATED,,
+Chile,6018,Mariano Osorio,Royal Governor,1814-10-03,1815-12-26,CENTRIST,UNRATED,,
+Chile,6019,Casimiro Marcó del Pont,Royal Governor,1815-12-26,1817-02-16,CENTRIST,UNRATED,,
+Chile,6020,Bernardo O'Higgins,Supreme Director,1817-02-16,1823-01-28,CENTRIST,UNRATED,,
+Chile,6021,Agustín Eyzaguirre,President of the Government Junta,1823-01-28,1823-04-04,CENTRIST,UNRATED,,
+Chile,6022,Ramón Freire,Interim Supreme Director,1823-04-04,1826-07-09,LEFT,UNRATED,,
+Chile,6023,Manuel Blanco Encalada,Independent,1826-07-09,1826-09-09,CENTRIST,UNRATED,,
+Chile,6024,Agustín Eyzaguirre,Independent,1826-09-09,1827-01-25,CENTRIST,UNRATED,,
+Chile,6025,Ramón Freire,Pipiolos,1827-01-25,1827-05-08,LEFT,UNRATED,,
+Chile,6026,Francisco Antonio Pinto,Pipiolos,1827-05-08,1829-07-16,LEFT,UNRATED,,
+Chile,6027,Francisco Ramón Vicuña,Pipiolos,1829-07-16,1829-10-19,LEFT,UNRATED,,
+Chile,6028,Francisco Antonio Pinto,Pipiolos,1829-10-19,1829-11-02,LEFT,UNRATED,,
+Chile,6029,Francisco Ramón Vicuña,Pipiolos,1829-11-02,1829-11-07,LEFT,UNRATED,,
+Chile,6030,Ramón Freire,Pipiolos,1829-11-07,1829-11-08,LEFT,UNRATED,,
+Chile,6031,Francisco Ramón Vicuña,Pipiolos,1829-11-08,1829-12-24,LEFT,UNRATED,,
+Chile,6032,José Tomás Ovalle y Bezanilla,Pelucones,1829-12-24,1830-02-18,RIGHT,UNRATED,,
+Chile,6033,Francisco Ruiz-Tagle Portales,Pelucones,1830-02-18,1830-04-01,RIGHT,UNRATED,,
+Chile,6034,José Tomás Ovalle y Bezanilla,Pelucones,1830-04-01,1831-03-08,RIGHT,UNRATED,,
+Chile,6035,Fernando Errázuriz Aldunate,Pelucones,1831-03-08,1831-09-18,RIGHT,UNRATED,,
+Chile,6036,Joaquín Prieto,Pelucones,1831-09-18,1836-09-18,RIGHT,UNRATED,,
+Chile,6037,Joaquín Prieto,Conservative Party,1836-09-18,1841-09-18,RIGHT,UNRATED,,
+Chile,6038,Manuel Bulnes,Conservative Party,1841-09-18,1851-09-18,RIGHT,UNRATED,,
+Chile,6039,Manuel Montt,Conservative Party,1851-09-18,1856-09-18,RIGHT,UNRATED,,
+Chile,6040,Manuel Montt,National Party,1856-09-18,1861-09-18,RIGHT,UNRATED,,
+Chile,6041,José Joaquín Pérez,National Party,1861-09-18,1871-09-18,RIGHT,RIGHT,José Joaquín Pérez,R
+Chile,6042,Federico Errázuriz Zañartu,Liberal Party,1871-09-18,1876-09-18,RIGHT,CENTRIST,Federico Errázuriz Zañartu,C
+Chile,6043,Aníbal Pinto,Liberal Party,1876-09-18,1881-09-18,RIGHT,CENTRIST,Aníbal Pinto,C
+Chile,6044,Domingo Santa María,Liberal Party,1881-09-18,1886-09-18,RIGHT,CENTRIST,Domingo Santa María,C
+Chile,6045,José Manuel Balmaceda,Liberal Party,1886-09-18,1891-08-29,RIGHT,CENTRIST,José Manuel Balcameda,C
+Chile,6046,Claudio Vicuña Guerrero,Liberal Party,1891-08-29,1891-08-29,RIGHT,UNRATED,,
+Chile,6047,Manuel Baquedano,Military,1891-08-29,1891-08-31,MILITARY,UNRATED,,
+Chile,6048,Jorge Montt,Military,1891-08-31,1891-12-26,MILITARY,UNRATED,,O
+Chile,6049,Jorge Montt,Independent,1891-12-26,1896-09-18,CENTRIST,UNRATED,,O
+Chile,6050,Federico Errázuriz Echaurren,Liberal Party,1896-09-18,1901-07-12,RIGHT,RIGHT,Federico Errázuriz Echaurren,R
+Chile,6051,Aníbal Zañartu,Liberal Party,1901-07-12,1901-09-18,RIGHT,UNRATED,,
+Chile,6052,Germán Riesco,Liberal Party,1901-09-18,1906-09-18,RIGHT,CENTRIST,Germán Riesco,C
+Chile,6053,Pedro Montt,National Party,1906-09-18,1910-08-16,RIGHT,RIGHT,Pedro Montt,R
+Chile,6054,Elías Fernández Albano,National Party,1910-08-16,1910-09-06,RIGHT,UNRATED,,
+Chile,6055,Emiliano Figueroa,Liberal Democratic Party,1910-09-06,1910-12-23,CENTRIST,CENTRIST,Emiliano Figueroa Larraín,C
+Chile,6056,Ramón Barros Luco,Liberal Party,1910-12-23,1915-12-23,RIGHT,CENTRIST,Ramón Barros Luco,C
+Chile,6057,Juan Luis Sanfuentes,Liberal Democratic Party,1915-12-23,1920-12-23,CENTRIST,RIGHT,Juan Luis Sanfuentes,R
+Chile,6058,Arturo Alessandri,Liberal Party,1920-12-23,1924-09-12,RIGHT,LEFT,Arturo Alessandri Palma,L
+Chile,6059,Luis Altamirano,Military,1924-09-12,1925-01-23,RIGHT,UNRATED,,
+Chile,6060,Pedro Dartnell,Military,1925-01-23,1925-01-27,RIGHT,UNRATED,,
+Chile,6061,Emilio Bello Codesido,Liberal Democratic Party,1925-01-27,1925-03-12,CENTRIST,UNRATED,,
+Chile,6062,Arturo Alessandri,Liberal Party,1925-03-12,1925-10-01,RIGHT,LEFT,Arturo Alessandri Palma,L
+Chile,6063,Luis Barros Borgoño,Liberal Party,1925-10-01,1925-12-23,RIGHT,UNRATED,,
+Chile,6064,Emiliano Figueroa,Liberal Democratic Party,1925-12-23,1927-05-10,CENTRIST,CENTRIST,Emiliano Figueroa Larraín,C
+Chile,6065,Carlos Ibáñez del Campo,Independent,1927-05-10,1931-07-26,CENTRIST,UNRATED,,O
+Chile,6066,Pedro Opaso,Liberal Democratic Party,1931-07-26,1931-07-27,CENTRIST,UNRATED,,
+Chile,6067,Juan Esteban Montero,Radical Party,1931-07-27,1931-08-20,LEFT,CENTRIST,Juan Esteban Montero Rodriguez,C
+Chile,6068,Manuel Trucco,Radical Party,1931-08-20,1931-11-15,LEFT,UNRATED,,
+Chile,6069,Juan Esteban Montero,Radical Party,1931-11-15,1932-06-04,LEFT,CENTRIST,Juan Esteban Montero Rodriguez,C
+Chile,6070,Arturo Puga,Military,1932-06-04,1932-06-16,MILITARY,UNRATED,,
+Chile,6071,Carlos Dávila,Socialist Party,1932-06-16,1932-09-13,LEFT,UNRATED,,
+Chile,6072,Bartolomé Blanche,Military,1932-09-13,1932-10-02,MILITARY,UNRATED,,
+Chile,6073,Abraham Oyanedel,Independent,1932-10-02,1932-12-24,CENTRIST,UNRATED,,
+Chile,6074,Arturo Alessandri,Liberal Party,1932-12-24,1938-12-24,RIGHT,RIGHT,Arturo Alessandri Palma,R
+Chile,6075,Pedro Aguirre Cerda,Radical Party,1938-12-24,1941-11-25,LEFT,LEFT,Pedro Aguirre Cerda,L
+Chile,6076,Jerónimo Méndez,Radical Party,1941-11-25,1942-04-02,LEFT,LEFT,Jerónimo Méndez Arancibia,L
+Paraguay,21000,Viceroyalty of the Río de la Plata,Kingdom of Spain,1776-08-01,1811-05-14,MONARCHY,UNRATED,,
+Paraguay,21001,Governor Intendants,Independent,1811-05-14,1811-06-17,CENTRIST,UNRATED,,
+Paraguay,21002,Fulgencio Yegros,President of the Superior Governing Junta,1811-06-17,1813-10-12,CENTRIST,UNRATED,,
+Paraguay,21003,José Gaspar Rodríguez de Francia,Consul of the Republic,1813-10-12,1814-02-12,CENTRIST,UNRATED,,
+Paraguay,21004,Fulgencio Yegros,Consul of the Republic,1814-02-12,1814-06-12,CENTRIST,UNRATED,,
+Paraguay,21005,José Gaspar Rodríguez de Francia,Supreme & Perpetual Dictator,1814-06-12,1840-09-20,LEFT,UNRATED,,
+Paraguay,21006,Manuel Antonio Ortiz,President of the Provisional Junta,1840-09-20,1841-01-21,CENTRIST,UNRATED,,
+Paraguay,21007,Triumvirate,Triumvirate,1841-01-21,1841-02-09,CENTRIST,UNRATED,,
+Paraguay,21008,Mariano Roque Alonso,General Commander of Arms,1841-02-09,1841-03-12,CENTRIST,UNRATED,,
+Paraguay,21009,Carlos Antonio López & Mariano Roque Alonso,Consuls of the Republic,1841-03-12,1844-03-13,CENTRIST,UNRATED,,
+Paraguay,21010,Carlos Antonio López,Independent,1844-03-13,1862-09-10,RIGHT,UNRATED,,
+Paraguay,21011,Francisco Solano López,Independent,1862-09-10,1870-03-01,RIGHT,UNRATED,,
+Paraguay,21012,Cirilo Antonio Rivarola,Brazilian Provisional Government,1870-03-01,1870-08-31,RIGHT,UNRATED,,O
+Paraguay,21013,Facundo Machaín,Independent,1870-08-31,1870-09-01,CENTRIST,UNRATED,,
+Paraguay,21014,Cirilo Antonio Rivarola,Independent,1870-09-01,1871-12-18,RIGHT,UNRATED,,O
+Paraguay,21015,Salvador Jovellanos,Independent,1871-12-18,1874-11-25,CENTRIST,UNRATED,,O
+Paraguay,21016,Juan Bautista Gill,Independent,1874-11-25,1877-04-12,CENTRIST,UNRATED,,O
+Paraguay,21017,Higinio Uriarte,Independent,1877-04-12,1878-11-25,CENTRIST,UNRATED,,O
+Paraguay,21018,Cándido Bareiro,Independent,1878-11-25,1880-09-04,RIGHT,UNRATED,,O
+Paraguay,21019,Bernardino Caballero,Independent,1880-09-04,1886-11-25,RIGHT,RIGHT,Berardino Caballero,R
+Paraguay,21020,Patricio Escobar,Colorado Party,1886-11-25,1890-11-25,RIGHT,RIGHT,Patricio Escobar,R
+Paraguay,21021,Juan Gualberto González,Colorado Party,1890-11-25,1894-06-09,RIGHT,RIGHT,Juan Gualberto González,R
+Paraguay,21022,Marcos Morínigo,Colorado Party,1894-06-09,1894-11-25,RIGHT,RIGHT,Juan Gualberto González/Marcos A. Morínigo/Juan Bautista Egusquiza,R
+Paraguay,21023,Juan Bautista Egusquiza,Colorado Party,1894-11-25,1898-11-25,RIGHT,RIGHT,Juan Bautista Egusquiza,R
+Paraguay,21024,Emilio Aceval,Colorado Party,1898-11-25,1902-01-09,RIGHT,RIGHT,Emilio Aceval,R
+Paraguay,21025,Andrés Héctor Carvallo,Colorado Party,1902-01-09,1902-11-25,RIGHT,RIGHT,Andrés Héctor Carvallo,R
+Paraguay,21026,Juan Antonio Escurra,Colorado Party,1902-11-25,1904-12-19,RIGHT,RIGHT,Juan Antonio Escurra,R
+Paraguay,21027,Juan Bautista Gaona,Liberal Party,1904-12-19,1905-12-09,RIGHT,CENTRIST,Juan Bautista Gaona,C
+Paraguay,21028,Cecilio Báez,Liberal Party,1905-12-09,1906-11-25,RIGHT,CENTRIST,Cecilio Báez,C
+Paraguay,21029,Benigno Ferreira,Liberal Party,1906-11-25,1908-07-04,RIGHT,CENTRIST,Benigno Ferreira,C
+Paraguay,21030,Emiliano González Navero,Liberal Party,1908-07-04,1910-11-25,RIGHT,CENTRIST,Emiliano González Navero,C
+Paraguay,21031,Manuel Gondra,Liberal Party,1910-11-25,1911-01-17,RIGHT,CENTRIST,Manuel Gondra,C
+Paraguay,21032,Albino Jara,Liberal Party,1911-01-17,1911-07-05,RIGHT,UNRATED,,
+Paraguay,21033,Liberato Marcial Rojas,Liberal Party,1911-07-05,1912-02-28,RIGHT,CENTRIST,Liberato Marcial Rojas,C
+Paraguay,21034,Pedro Peña,Liberal Party,1912-02-28,1912-03-22,RIGHT,UNRATED,,
+Paraguay,21035,Emiliano González Navero,Liberal Party,1912-03-22,1912-08-15,RIGHT,CENTRIST,Emiliano González Navero,C
+Paraguay,21036,Eduardo Schaerer,Liberal Party,1912-08-15,1916-08-15,RIGHT,CENTRIST,Eduardo Schaerer,C
+Paraguay,21037,Manuel Franco,Liberal Party,1916-08-15,1919-06-06,RIGHT,CENTRIST,Manuel Franco,C
+Paraguay,21038,José Pedro Montero,Liberal Party,1919-06-06,1920-08-15,RIGHT,CENTRIST,José Pedro Montero,C
+Paraguay,21039,Manuel Gondra,Liberal Party,1920-08-15,1921-11-07,RIGHT,CENTRIST,Manuel Gondra,C
+Paraguay,21040,Eusebio Ayala,Liberal Party,1921-11-07,1923-04-12,RIGHT,CENTRIST,Eusebio Ayala,C
+Paraguay,21041,José Eligio Ayala,Liberal Party,1923-04-12,1924-03-17,RIGHT,CENTRIST,Eligio Ayala,C
+Paraguay,21042,Luis Alberto Riart,Liberal Party,1924-03-17,1924-08-15,RIGHT,UNRATED,,
+Paraguay,21043,José Eligio Ayala,Liberal Party,1924-08-15,1928-08-15,RIGHT,CENTRIST,Eligio Ayala,C
+Paraguay,21044,José Patricio Guggiari,Liberal Party,1928-08-15,1932-08-15,RIGHT,CENTRIST,José Patricio Guggiari,C
+Paraguay,21045,Eusebio Ayala,Liberal Party,1932-08-15,1936-02-17,RIGHT,CENTRIST,Eusebio Ayala,C
+Paraguay,21046,Rafael Franco Ojeda,Revolutionary Febrerista Party,1936-02-17,1937-08-15,LEFT,LEFT,Rafael Franco,L
+Paraguay,21047,Félix Paiva,Liberal Party,1937-08-15,1939-08-15,RIGHT,CENTRIST,Félix Paiva,C
+Paraguay,21048,José Félix Estigarribia,Liberal Party,1939-08-15,1940-09-07,RIGHT,CENTRIST,José Félix Estigarribia,C
+Uruguay,25000,Viceroyalty of the Río de la Plata,Kingdom of Spain,1776-08-01,1814-07-09,MONARCHY,UNRATED,,
+Uruguay,25001,Nicolás Rodríguez Peña - United Provinces of the Rio de la Plata,Independent,1814-07-09,1814-08-25,CENTRIST,UNRATED,,
+Uruguay,25002,Miguel Estanislao Soler - United Provinces of the Rio de la Plata,Independent,1814-08-25,1815-02-26,CENTRIST,UNRATED,,
+Uruguay,25003,Fernando Otorgués - United Provinces of the Rio de la Plata,Independent,1815-02-26,1815-07-01,CENTRIST,UNRATED,,
+Uruguay,25004,Miguel Barreiro - United Provinces of the Rio de la Plata,Independent,1815-07-01,1817-01-20,CENTRIST,UNRATED,,
+Uruguay,25005,"Carlos Frederico Lecor - United Kingdom of Portugal, Brazil and the Algarves",Independent,1817-01-20,1825-09-19,CENTRIST,UNRATED,,
+Uruguay,25006,Juan Antonio Lavalleja - United Provinces of the Rio de la Plata,Independent,1825-09-19,1826-07-05,CENTRIST,UNRATED,,
+Uruguay,25007,Joaquín Suárez - United Provinces of the Rio de la Plata,Independent,1826-07-05,1827-10-12,CENTRIST,UNRATED,,
+Uruguay,25008,Luis Eduardo Pérez - United Provinces of the Rio de la Plata,Independent,1827-10-12,1828-08-27,CENTRIST,UNRATED,,
+Uruguay,25009,Luis Eduardo Pérez,Independent,1828-08-27,1828-12-02,CENTRIST,UNRATED,,
+Uruguay,25010,Joaquín Suárez,Independent,1828-12-02,1828-12-22,CENTRIST,UNRATED,,
+Uruguay,25011,José Rondeau,Independent,1828-12-22,1830-04-17,CENTRIST,UNRATED,,
+Uruguay,25012,Juan Antonio Lavalleja,Independent,1830-04-17,1830-06-28,CENTRIST,UNRATED,,
+Uruguay,25013,Juan Antonio Lavalleja,Independent,1830-06-28,1830-10-24,CENTRIST,UNRATED,,
+Uruguay,25014,Luis Eduardo Pérez,Independent,1830-10-24,1830-11-06,CENTRIST,UNRATED,,
+Uruguay,25015,Fructuoso Rivera,Independent,1830-11-06,1834-10-24,CENTRIST,UNRATED,,
+Uruguay,25016,Carlos Anaya,Colorado Party,1834-10-24,1835-03-01,CENTRIST,UNRATED,,
+Uruguay,25017,Manuel Oribe,National Party / White Party,1835-03-01,1838-10-24,RIGHT,UNRATED,,
+Uruguay,25018,Gabriel Antonio Pereira,Colorado Party,1838-10-24,1839-03-01,CENTRIST,UNRATED,,
+Uruguay,25019,Fructuoso Rivera,Colorado Party,1839-03-01,1843-03-01,CENTRIST,UNRATED,,
+Uruguay,25020,Joaquín Suárez,Colorado Party,1843-03-01,1852-02-15,CENTRIST,UNRATED,,
+Uruguay,25021,Bernardo Prudencio Berro,National Party / White Party,1852-02-15,1852-03-01,RIGHT,UNRATED,,
+Uruguay,25022,Juan Francisco Giró,National Party / White Party,1852-03-01,1853-09-25,RIGHT,UNRATED,,
+Uruguay,25023,"Triumvirate of Venancio Flores, Fructuoso Rivera, and Juan Antonio Lavalleja",Colorado Party,1853-09-25,1854-03-12,CENTRIST,UNRATED,,
+Uruguay,25024,Venancio Flores,Colorado Party,1854-03-12,1855-09-10,CENTRIST,UNRATED,,
+Uruguay,25025,Manuel Basilio Bustamante,Colorado Party,1855-09-10,1856-02-15,CENTRIST,UNRATED,,
+Uruguay,25026,José María Plá,Colorado Party,1856-02-15,1856-03-01,CENTRIST,UNRATED,,
+Uruguay,25027,Gabriel Antonio Pereira,Colorado Party,1856-03-01,1860-03-01,CENTRIST,UNRATED,,
+Uruguay,25028,Bernardo Prudencio Berro,National Party / White Party,1860-03-01,1864-03-01,RIGHT,UNRATED,,
+Uruguay,25029,Atanasio Cruz Aguirre,National Party / White Party,1864-03-01,1865-02-15,RIGHT,UNRATED,,
+Uruguay,25030,Tomás Villalba,National Party / White Party,1865-02-15,1865-02-20,RIGHT,UNRATED,,
+Uruguay,25031,Venancio Flores,Colorado Party,1865-02-20,1868-02-15,CENTRIST,UNRATED,,
+Uruguay,25032,Pedro Varela,Colorado Party,1868-02-15,1868-03-01,CENTRIST,UNRATED,,
+Uruguay,25033,Lorenzo Batlle,Colorado Party,1868-03-01,1872-03-01,CENTRIST,CENTRIST,Lorenzo Batlle,C
+Uruguay,25034,Tomás Gomensoro Albín,Colorado Party,1872-03-01,1873-03-01,CENTRIST,CENTRIST,Tomás Gomensoro,C
+Uruguay,25035,José Eugenio Ellauri,Colorado Party,1873-03-01,1875-01-22,CENTRIST,CENTRIST,José Eugenio Ellauri,C
+Uruguay,25036,Pedro Varela,Colorado Party,1875-01-22,1876-03-10,CENTRIST,CENTRIST,Pedro Varela,C
+Uruguay,25037,Lorenzo Latorre,Colorado Party,1876-03-10,1879-03-01,CENTRIST,CENTRIST,Lorenzo Latorre,C
+Uruguay,25038,Lorenzo Latorre,Colorado Party,1879-03-01,1880-03-15,CENTRIST,CENTRIST,Lorenzo Latorre,C
+Uruguay,25039,Francisco Antonino Vidal,Colorado Party,1880-03-15,1882-03-01,CENTRIST,CENTRIST,Fransisco Antonio Vidal,C
+Uruguay,25040,Máximo Santos,Colorado Party,1882-03-01,1886-03-01,CENTRIST,CENTRIST,Máximo Santos,C
+Uruguay,25041,Francisco Antonino Vidal,Colorado Party,1886-03-01,1886-05-24,CENTRIST,CENTRIST,Fransisco Antonio Vidal,C
+Uruguay,25042,Máximo Santos,Colorado Party,1886-05-24,1886-11-18,CENTRIST,CENTRIST,Máximo Santos,C
+Uruguay,25043,Máximo Tajes,Colorado Party,1886-11-18,1890-03-01,CENTRIST,CENTRIST,Máximo Tajes,C
+Uruguay,25044,Julio Herrera y Obes,Colorado Party,1890-03-01,1894-03-01,CENTRIST,CENTRIST,Julio Herrera y Obes,C
+Uruguay,25045,Duncan Stewart,Colorado Party,1894-03-01,1894-03-21,CENTRIST,UNRATED,,
+Uruguay,25046,Juan Idiarte Borda,Colorado Party,1894-03-21,1897-08-25,CENTRIST,CENTRIST,Juan Idiarte Borda,C
+Uruguay,25047,Juan Lindolfo Cuestas,Colorado Party,1897-08-25,1899-02-05,CENTRIST,CENTRIST,Juan Lindolfo Cuestas,C
+Uruguay,25048,José Batlle y Ordoñez,Colorado Party,1899-02-05,1899-03-01,CENTRIST,UNRATED,,
+Uruguay,25049,Juan Lindolfo Cuestas,Colorado Party,1899-03-01,1903-03-01,CENTRIST,CENTRIST,Juan Lindolfo Cuestas,C
+Uruguay,25050,José Batlle y Ordoñez,Colorado Party,1903-03-01,1907-03-01,CENTRIST,LEFT,José Batlle y Ordoñez,L
+Uruguay,25051,Claudio Wílliman,Colorado Party,1907-03-01,1911-03-01,CENTRIST,LEFT,Claudio Wílliman,L
+Uruguay,25052,José Batlle y Ordoñez,Colorado Party,1911-03-01,1915-03-01,CENTRIST,LEFT,José Batlle y Ordoñez,L
+Uruguay,25053,Feliciano Viera,Colorado Party,1915-03-01,1919-03-01,CENTRIST,CENTRIST,Feliciano Viera,C
+Uruguay,25054,Baltasar Brum,Colorado Party,1919-03-01,1923-03-01,CENTRIST,LEFT,Baltasar Brum,L
+Uruguay,25055,José Serrato,Colorado Party,1923-03-01,1927-03-01,CENTRIST,LEFT,José Serrato,L
+Uruguay,25056,Juan Campisteguy,Colorado Party,1927-03-01,1931-03-01,CENTRIST,LEFT,Juan Campisteguy,L
+Uruguay,25057,Gabriel Terra,Colorado Party,1931-03-01,1938-06-19,CENTRIST,RIGHT,Gabriel Terra,R
+Uruguay,25058,Alfredo Baldomir Ferrari,Colorado Party,1938-06-19,1943-03-01,CENTRIST,CENTRIST,Alfredo Baldomir,C
+Cuba,9000,Captaincy General of Cuba,Kingdom of Spain,1607-01-01,1899-01-01,MONARCHY,UNRATED,,
+Cuba,9001,United States Occupation,John R. Brooke,1899-01-01,1902-05-20,RIGHT,UNRATED,,
+Cuba,9002,Tomás Estrada Palma,Republican Party of Havana,1902-05-20,1906-09-28,RIGHT,UNRATED,,
+Cuba,9003,William H. Taft,United States Government,1906-09-28,1906-10-13,RIGHT,UNRATED,,
+Cuba,9004,Charles Edward Magoon,United States Government,1906-10-13,1909-01-28,RIGHT,UNRATED,,
+Cuba,9005,José Miguel Gómez,Liberal Party,1909-01-28,1913-05-20,RIGHT,UNRATED,,
+Cuba,9006,Mario García Menocal,National Conservative Party,1913-05-20,1921-05-20,RIGHT,UNRATED,,
+Cuba,9007,Alfredo Zayas y Alfonso,National Conservative Party,1921-05-20,1925-05-20,RIGHT,UNRATED,,
+Cuba,9008,Gerardo Machado,National Conservative Party,1925-05-20,1933-08-12,RIGHT,UNRATED,,
+Cuba,9009,Alberto Herrera Franchi,Military,1933-08-12,1933-08-13,MILITARY,UNRATED,,
+Cuba,9010,Carlos Manuel de Céspedes y Quesada,Liberal Party,1933-08-13,1933-09-05,RIGHT,UNRATED,,
+Cuba,9011,Pentarchy of 1933,Non-partisan,1933-09-05,1933-09-10,CENTRIST,UNRATED,,
+Cuba,9012,Ramón Grau,Authentic Party,1933-09-10,1934-01-15,LEFT,UNRATED,,
+Cuba,9013,Carlos Hevia,Authentic Party,1934-01-15,1934-01-18,LEFT,UNRATED,,
+Cuba,9014,Manuel Márquez Sterling,Independent,1934-01-18,1934-01-18,CENTRIST,UNRATED,,
+Cuba,9015,Carlos Mendieta,National Union,1934-01-18,1935-12-11,CENTRIST,UNRATED,,
+Cuba,9016,José Agripino Barnet,National Union,1935-12-11,1936-05-20,CENTRIST,UNRATED,,
+Cuba,9017,Miguel Mariano Gómez,National Union,1936-05-20,1936-12-24,CENTRIST,UNRATED,,
+Cuba,9018,Federico Laredo Brú,National Union,1936-12-24,1940-10-10,CENTRIST,UNRATED,,
+Cuba,9019,Fulgencio Batista,Democratic Socialist Coalition,1940-10-10,1944-10-10,LEFT,UNRATED,,
+Haiti,15000,French Saint-Domingue,French Empire,1625-01-01,1791-01-01,MONARCHY,UNRATED,,
+Haiti,15001,Toussaint Louverture,Independent / Military,1791-01-01,1802-05-06,MILITARY,UNRATED,,
+Haiti,15002,Vacant Presidency,French Invasion - Total War,1802-05-06,1804-01-01,MILITARY,UNRATED,,
+Haiti,15003,Jean-Jacques Dessalines,Independent,1804-01-01,1804-09-22,CENTRIST,UNRATED,,
+Haiti,15004,Jacques I,First Empire of Haiti,1804-09-22,1806-10-17,MONARCHY,UNRATED,,
+Haiti,15005,Henri Christophe,Independent,1806-10-17,1811-03-28,CENTRIST,UNRATED,,
+Haiti,15006,Henry I,Kingdom of Haiti,1811-03-28,1820-10-18,MONARCHY,UNRATED,,
+Haiti,15007,Jean-Pierre Boyer,Independent,1820-10-18,1843-02-13,CENTRIST,UNRATED,,
+Haiti,15008,Provisional Government Council,None,1843-02-13,1843-04-04,CENTRIST,UNRATED,,
+Haiti,15009,Charles Rivière-Hérard,Independent,1843-04-04,1844-05-03,CENTRIST,UNRATED,,
+Haiti,15010,Philippe Guerrier,Independent,1844-05-03,1845-04-16,CENTRIST,UNRATED,,
+Haiti,15011,Jean-Louis Pierrot,Independent,1845-04-16,1846-03-24,CENTRIST,UNRATED,,
+Haiti,15012,Jean-Baptiste Riché,Independent,1846-03-24,1847-03-02,CENTRIST,UNRATED,,
+Haiti,15013,Faustin Soulouque,Independent,1847-03-02,1849-08-26,CENTRIST,UNRATED,,
+Haiti,15014,Faustin I,Second Empire of Haiti,1849-08-26,1859-01-22,MONARCHY,UNRATED,,
+Haiti,15015,Fabre Geffrard,Independent,1859-01-22,1867-03-20,CENTRIST,UNRATED,,
+Haiti,15016,Jean-Nicolas Nissage Saget,Independent,1867-03-20,1867-05-04,CENTRIST,UNRATED,,
+Haiti,15017,Sylvain Salnave,Independent,1867-05-04,1869-12-27,CENTRIST,UNRATED,,
+Haiti,15018,Jean-Nicolas Nissage Saget,Liberal Party,1869-12-27,1874-05-14,LEFT,UNRATED,,
+Haiti,15019,Council of Secretaries of State,Independent,1874-05-14,1874-06-14,CENTRIST,UNRATED,,
+Haiti,15020,Michel Domingue,Independent,1874-06-14,1876-04-23,CENTRIST,UNRATED,,
+Haiti,15021,Pierre Théoma Boisrond-Canal,Liberal Party,1876-04-23,1879-07-26,LEFT,UNRATED,,
+Haiti,15022,Joseph Lamothe,Independent,1879-07-26,1879-10-02,CENTRIST,UNRATED,,
+Haiti,15023,Lysius Salomon,National Party,1879-10-02,1888-08-10,CENTRIST,UNRATED,,
+Haiti,15024,Pierre Théoma Boisrond-Canal,Liberal Party,1888-08-10,1888-10-16,LEFT,UNRATED,,
+Haiti,15025,François Denys Légitime,Liberal Party,1888-10-16,1889-08-23,LEFT,UNRATED,,
+Haiti,15026,Monpoint Jeune,Independent,1889-08-23,1889-10-17,CENTRIST,UNRATED,,
+Haiti,15027,Florvil Hyppolite,National Party,1889-10-17,1896-03-31,CENTRIST,UNRATED,,
+Haiti,15028,Tirésias Simon Sam,National Party,1896-03-31,1902-05-12,CENTRIST,UNRATED,,
+Haiti,15029,Pierre Théoma Boisrond-Canal,Liberal Party,1902-05-12,1902-12-21,LEFT,UNRATED,,
+Haiti,15030,Pierre Nord Alexis,Military,1902-12-21,1908-12-06,MILITARY,UNRATED,,
+Haiti,15031,François C. Antoine Simon,Liberal Party,1908-12-06,1911-08-15,LEFT,UNRATED,,
+Haiti,15032,Cincinnatus Leconte,National Party,1911-08-15,1912-08-08,CENTRIST,UNRATED,,
+Haiti,15033,Tancrède Auguste,National Party,1912-08-08,1913-05-12,CENTRIST,UNRATED,,
+Haiti,15034,Michel Oreste,Independent,1913-05-12,1914-02-08,CENTRIST,UNRATED,,
+Haiti,15035,Oreste Zamor,Military,1914-02-08,1914-11-07,MILITARY,UNRATED,,
+Haiti,15036,Joseph Davilmar Théodore,Military,1914-11-07,1915-02-25,MILITARY,UNRATED,,
+Haiti,15037,Vilbrun Guillaume Sam,Military,1915-02-25,1915-08-12,MILITARY,UNRATED,,
+Haiti,15038,Philippe Sudré Dartiguenave,Independent,1915-08-12,1922-05-15,CENTRIST,UNRATED,,
+Haiti,15039,Louis Borno,Independent,1922-05-15,1930-05-15,CENTRIST,UNRATED,,
+Haiti,15040,Louis Eugène Roy,Independent,1930-05-15,1930-11-18,CENTRIST,UNRATED,,
+Haiti,15041,Sténio Vincent,Independent,1930-11-18,1941-05-15,CENTRIST,UNRATED,,
+Haiti,15043,Franck Lavaud,Military,1946-01-11,1946-08-16,MILITARY,UNRATED,,
+Haiti,15045,Franck Lavaud,Military,1950-05-10,1950-12-06,MILITARY,UNRATED,,
+Haiti,15051,Antonio Thrasybule Kébreau,Military,1957-06-14,1957-10-22,MILITARY,UNRATED,,
+Dominican Republic,10000,Captaincy General of Santo Domingo,Kingdom of Spain,1535-01-01,1795-07-22,MONARCHY,UNRATED,,
+Dominican Republic,10001,French Santo Domingo,French Empire,1795-07-22,1809-07-09,MONARCHY,UNRATED,,
+Dominican Republic,10002,España Boba,Kingdom of Spain,1809-07-09,1821-12-01,MONARCHY,UNRATED,,
+Dominican Republic,10003,Independent State of Spanish Haiti,Independent,1821-12-01,1822-02-09,CENTRIST,UNRATED,,
+Dominican Republic,10004,Haitian Occupation of Santo Domingo,Republic of Haiti,1822-02-09,1844-02-27,MILITARY,UNRATED,,
+Dominican Republic,10005,Tomás Bobadilla,Independent,1844-02-27,1844-06-09,CENTRIST,UNRATED,,
+Dominican Republic,10006,Francisco del Rosario Sánchez,Independent,1844-06-09,1844-07-12,CENTRIST,UNRATED,,
+Dominican Republic,10007,Pedro Santana,Independent,1844-07-12,1844-11-14,CENTRIST,UNRATED,,
+Dominican Republic,10008,Pedro Santana,Independent,1844-11-14,1848-08-04,CENTRIST,UNRATED,,
+Dominican Republic,10010,Manuel Jimenes,Independent,1848-09-08,1849-05-30,CENTRIST,UNRATED,,
+Dominican Republic,10011,Pedro Santana,Independent,1849-05-30,1849-09-24,CENTRIST,UNRATED,,
+Dominican Republic,10012,Buenaventura Báez,Independent,1849-09-24,1853-02-15,CENTRIST,UNRATED,,
+Dominican Republic,10013,Pedro Santana,Independent,1853-02-15,1856-05-26,CENTRIST,UNRATED,,
+Dominican Republic,10014,Manuel de Regla Mota,Independent,1856-05-26,1856-10-08,CENTRIST,UNRATED,,
+Dominican Republic,10015,Buenaventura Báez,Independent,1856-10-08,1857-07-07,CENTRIST,UNRATED,,
+Dominican Republic,10016,José Desiderio Valverde,Independent,1857-07-07,1858-06-13,CENTRIST,UNRATED,,
+Dominican Republic,10017,Pedro Santana,Independent,1858-06-13,1859-01-31,CENTRIST,UNRATED,,
+Dominican Republic,10018,Pedro Santana,Independent,1859-01-31,1861-03-18,CENTRIST,UNRATED,,
+Dominican Republic,10019,Pedro Santana,Independent,1861-03-18,1862-07-20,CENTRIST,UNRATED,,
+Dominican Republic,10020,Felipe Ribero y Lemoine,Independent,1862-07-20,1863-09-14,CENTRIST,UNRATED,,
+Dominican Republic,10021,José Antonio Salcedo,Independent,1863-09-14,1864-10-10,CENTRIST,UNRATED,,
+Dominican Republic,10022,Gaspar Polanco,Independent,1864-10-10,1865-01-24,CENTRIST,UNRATED,,
+Dominican Republic,10023,Benigno Filomeno de Rojas,Independent,1865-01-24,1865-03-25,CENTRIST,UNRATED,,
+Dominican Republic,10024,Pedro Antonio Pimentel,Independent,1865-03-25,1865-07-11,CENTRIST,UNRATED,,
+Dominican Republic,10025,Pedro Antonio Pimentel,Independent,1865-07-11,1865-08-04,CENTRIST,UNRATED,,
+Dominican Republic,10026,José María Cabral,Blue Party,1865-08-04,1865-11-15,CENTRIST,UNRATED,,
+Dominican Republic,10027,Pedro Guillermo,Independent,1865-11-15,1865-12-08,CENTRIST,UNRATED,,
+Dominican Republic,10028,Buenaventura Báez,Red Party,1865-12-08,1866-05-29,RIGHT,UNRATED,,
+Dominican Republic,10029,Triumvirate,Independent,1866-05-29,1866-08-22,CENTRIST,UNRATED,,
+Dominican Republic,10030,José María Cabral,Blue Party,1866-08-22,1866-09-29,CENTRIST,UNRATED,,
+Dominican Republic,10031,José María Cabral,Blue Party,1866-09-29,1868-01-31,CENTRIST,UNRATED,,
+Dominican Republic,10032,Manuel Altagracia Cáceres,Independent,1868-01-31,1868-02-13,CENTRIST,UNRATED,,
+Dominican Republic,10033,Junta of Generals,Independent,1868-02-13,1868-05-02,CENTRIST,UNRATED,,
+Dominican Republic,10034,Buenaventura Báez,Red Party,1868-05-02,1873-11-25,RIGHT,UNRATED,,
+Dominican Republic,10035,Ignacio María González,Green Party,1873-11-25,1874-01-21,CENTRIST,UNRATED,,
+Dominican Republic,10036,Ignacio María González,Green Party,1874-01-21,1874-02-05,CENTRIST,UNRATED,,
+Dominican Republic,10037,Ignacio María González,Green Party,1874-02-05,1876-02-23,CENTRIST,UNRATED,,
+Dominican Republic,10038,Council of Secretaries of State,Independent,1876-02-23,1876-04-29,CENTRIST,UNRATED,,
+Dominican Republic,10039,Ulises Francisco Espaillat,Blue Party,1876-04-29,1876-10-05,CENTRIST,UNRATED,,
+Dominican Republic,10040,Superior Governing Junta,Independent,1876-10-05,1876-11-11,CENTRIST,UNRATED,,
+Dominican Republic,10041,Ignacio María González,Green Party,1876-11-11,1876-12-10,CENTRIST,UNRATED,,
+Dominican Republic,10042,Marcos Antonio Cabral,Independent,1876-12-10,1876-12-27,CENTRIST,UNRATED,,
+Dominican Republic,10043,Buenaventura Báez,Red Party,1876-12-27,1878-03-01,RIGHT,UNRATED,,
+Dominican Republic,10044,Ignacio María González,Green Party,1878-03-01,1878-03-02,CENTRIST,UNRATED,,
+Dominican Republic,10045,Council of Secretaries of State,Independent,1878-03-02,1878-03-05,CENTRIST,UNRATED,,
+Dominican Republic,10046,Cesáreo Guillermo,Red Party,1878-03-05,1878-07-06,RIGHT,UNRATED,,
+Dominican Republic,10047,Ignacio María González,Green Party,1878-07-06,1878-09-02,CENTRIST,UNRATED,,
+Dominican Republic,10048,Superior Leaders of the Revolutionary Movement,Independent,1878-09-02,1878-09-07,CENTRIST,UNRATED,,
+Dominican Republic,10049,Jacinto de Castro,Independent,1878-09-07,1878-09-30,CENTRIST,UNRATED,,
+Dominican Republic,10050,Council of Secretaries of State,Independent,1878-09-30,1879-02-27,CENTRIST,UNRATED,,
+Dominican Republic,10051,Cesáreo Guillermo,Red Party,1879-02-27,1879-10-06,RIGHT,UNRATED,,
+Dominican Republic,10052,Gregorio Luperón,Blue Party,1879-10-06,1880-09-01,CENTRIST,UNRATED,,
+Dominican Republic,10053,Fernando Arturo de Meriño,Blue Party,1880-09-01,1882-09-01,CENTRIST,UNRATED,,
+Dominican Republic,10054,Ulises Heureaux,Blue Party,1882-09-01,1884-09-01,CENTRIST,UNRATED,,
+Dominican Republic,10055,Francisco Gregorio Billini,Blue Party,1884-09-01,1885-05-16,CENTRIST,UNRATED,,
+Dominican Republic,10056,Alejandro Woss y Gil,Blue Party,1885-05-16,1887-01-06,CENTRIST,UNRATED,,
+Dominican Republic,10057,Ulises Heureaux,Blue Party,1887-01-06,1889-02-27,CENTRIST,UNRATED,,
+Dominican Republic,10058,Ulises Heureaux,Blue Party,1889-02-27,1893-02-27,CENTRIST,UNRATED,,
+Dominican Republic,10059,Ulises Heureaux,Blue Party,1893-02-27,1897-02-27,CENTRIST,UNRATED,,
+Dominican Republic,10060,Ulises Heureaux,Blue Party,1897-02-27,1899-07-26,CENTRIST,UNRATED,,
+Dominican Republic,10061,Wenceslao Figuereo,Blue Party,1899-07-26,1899-08-30,CENTRIST,UNRATED,,
+Dominican Republic,10062,Horacio Vásquez,Red Party,1899-08-30,1899-11-15,RIGHT,UNRATED,,
+Dominican Republic,10063,Juan Isidro Jimenes,Blue Party,1899-11-15,1902-05-02,CENTRIST,UNRATED,,
+Dominican Republic,10064,Horacio Vásquez,Red Party,1902-05-02,1903-04-23,RIGHT,UNRATED,,
+Dominican Republic,10065,Alejandro Woss y Gil,Blue Party,1903-04-23,1903-11-24,CENTRIST,UNRATED,,
+Dominican Republic,10066,Carlos Felipe Morales Languasco,Red Party,1903-11-24,1905-12-25,RIGHT,UNRATED,,
+Dominican Republic,10067,Council of Secretaries of State,Independent,1905-12-25,1905-12-29,CENTRIST,UNRATED,,
+Dominican Republic,10068,Ramón Cáceres,Red Party,1905-12-29,1911-11-19,RIGHT,UNRATED,,
+Dominican Republic,10069,Council of Secretaries of State,Independent,1911-11-19,1911-12-05,CENTRIST,UNRATED,,
+Dominican Republic,10070,Eladio Victoria,Independent,1911-12-05,1912-12-01,CENTRIST,UNRATED,,
+Dominican Republic,10071,Adolfo Alejandro Nouel,Independent,1912-12-01,1913-04-13,CENTRIST,UNRATED,,
+Dominican Republic,10072,José Bordas Valdez,Independent,1913-04-13,1914-08-27,CENTRIST,UNRATED,,
+Dominican Republic,10073,Ramón Báez,Independent,1914-08-27,1914-12-05,CENTRIST,UNRATED,,
+Dominican Republic,10074,Juan Isidro Jimenes Pereyra,Blue Party,1914-12-05,1916-05-04,CENTRIST,UNRATED,,
+Dominican Republic,10075,United States Occupation of the Dominican Republic,Independent,1916-05-04,1924-07-24,CENTRIST,UNRATED,,
+Dominican Republic,10076,Horacio Vásquez,Red Party,1924-07-24,1930-03-03,RIGHT,UNRATED,,
+Puerto Rico,26126,Theodore Roosevelt,Republican Party,1901-09-14,1909-03-04,RIGHT,CENTRIST,Theodore Roosevelt,C
+Puerto Rico,26127,William Howard Taft,Republican Party,1909-03-04,1913-03-04,RIGHT,RIGHT,William Howard Taft,R
+Puerto Rico,26128,Woodrow Wilson,Democratic Party,1913-03-04,1921-03-04,LEFT,CENTRIST,Woodrow Wilson,C
+Puerto Rico,26129,Warren G. Harding,Republican Party,1921-03-04,1923-08-02,RIGHT,RIGHT,Warren G. Harding,R
+Puerto Rico,26130,Calvin Coolidge,Republican Party,1923-08-02,1929-03-04,RIGHT,RIGHT,Calvin Coolidge,R
+Puerto Rico,26131,Herbert Hoover,Republican Party,1929-03-04,1933-03-04,RIGHT,RIGHT,Herbert Hoover,R
+Puerto Rico,26132,Franklin D. Roosevelt,Democratic Party,1933-03-04,1945-04-12,LEFT,LEFT,Franklin D. Roosevelt,L
+Puerto Rico,26047,Captain General of Puerto Rico,Kingdom of Spain,1580-01-01,1898-10-18,MONARCHY,UNRATED,,
+Puerto Rico,26048,William McKinley,Republican Party,1898-10-18,1901-09-14,RIGHT,RIGHT,William McKinley,R

@@ -1,15 +1,23 @@
 node_modules
-
-.cache
+.DS_Store
+dist
+dist-ssr
+*.local
+.claude/settings.local.json
+count.txt
 .env
-.vercel
+.env.prod
+backups/
+.nitro
+.tanstack
+.wrangler
 .output
+.vinxi
+todos.json
 
-/build/
-/public/build
-/api/index.js
-/api/index.js.map
-/test-results/
-/playwright-report/
-/playwright/.cache/
-/tests/unit/coverage
+# Test outputs
+coverage/
+playwright-report/
+test-results/
+.vitest/
+.vercel/
