@@ -1,5 +1,5 @@
 {
-  "name": "latamap-upgrade",
+  "name": "latamap",
   "private": true,
   "type": "module",
   "scripts": {
