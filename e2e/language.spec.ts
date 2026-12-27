@@ -25,9 +25,14 @@ for (const [browser, path, lang] of [
 	});
 }
 
-test("remembers the language picked in the menu", async ({ page }) => {
-	await page.goto("/?country=Brazil&date=1820-01-01&menu=true");
-	await page.getByRole("link", { name: "Español" }).click();
+test("remembers the language picked in the header", async ({ page }) => {
+	await page.goto("/?country=Brazil&date=1820-01-01");
+	// The button does nothing until the page has loaded its scripts.
+	await expect(async () => {
+		await page.getByRole("button", { name: "Language: English" }).click();
+		await expect(page.getByRole("menuitem", { name: "Español" })).toBeVisible({ timeout: 1000 });
+	}).toPass();
+	await page.getByRole("menuitem", { name: "Español" }).click();
 	await expect(page).toHaveURL(/\/es\?.*country=Brazil/);
 	await expect(page).toHaveTitle(title.es);
 	await expect(page.locator("html")).toHaveAttribute("lang", "es");

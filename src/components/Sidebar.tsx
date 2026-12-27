@@ -18,7 +18,6 @@ import {
 } from "@heroicons/react/24/solid";
 import { getRouteApi, useNavigate } from "@tanstack/react-router";
 import * as React from "react";
-import { LanguageSwitch } from "~/components/LanguageSwitch";
 import { useI18n } from "~/i18n";
 
 const route = getRouteApi("/{-$locale}/");
@@ -175,7 +174,6 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 												<p key={text}>{text}</p>
 											))}
 										</div>
-										<LanguageSwitch />
 										{sections.map(({ title, options }) => (
 											<React.Fragment key={title}>
 												<div className="my-2 text-xs leading-6 font-semibold text-gray-900">

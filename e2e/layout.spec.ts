@@ -12,8 +12,8 @@ const overlaps = (a: Box, b: Box) =>
 // Paraguay wraps two rows; Argentina has the longest leader name in the data.
 const languages = [
 	{ path: "/", feedback: "Feedback", foreignRule: "Foreign Rule", event: "American Revolution" },
-	{ path: "/es", feedback: "Comentar", foreignRule: "Dominio extranjero", event: "Revolución estadounidense" },
-	{ path: "/pt", feedback: "Comentar", foreignRule: "Domínio estrangeiro", event: "Revolução Americana" },
+	{ path: "/es", feedback: "Comentarios", foreignRule: "Dominio extranjero", event: "Revolución estadounidense" },
+	{ path: "/pt", feedback: "Feedback", foreignRule: "Domínio estrangeiro", event: "Revolução Americana" },
 ];
 const cases = [{ width: 360, height: 600 }, { width: 411, height: 764 }].flatMap((viewport) =>
 	["Paraguay", "Argentina"].flatMap((country) => languages.map((language) => ({ viewport, country, language }))),
@@ -42,6 +42,18 @@ for (const { viewport, country, language } of cases) {
 }
 
 for (const { path, event } of languages) {
+	test(`the date is centered in the header at ${path}`, async ({ page }) => {
+		for (const width of [360, 390, 1000]) {
+			await page.setViewportSize({ width, height: 600 });
+			await page.goto(`${path}?date=2000-09-27`);
+			const heading = page.getByRole("heading", { level: 1 });
+			const date = await box(heading.locator(".."));
+			expect(Math.abs((date.x + date.right) / 2 - width / 2), `at ${width}px`).toBeLessThan(2);
+			const picker = await box(page.locator("header [aria-haspopup=menu]"));
+			expect(overlaps(date, picker), `picker covers the date at ${width}px`).toBe(false);
+		}
+	});
+
 	test(`the header and the timeline fit on a phone at ${path}`, async ({ page }) => {
 		await page.setViewportSize({ width: 360, height: 600 });
 		// The longest month in Spanish and Portuguese

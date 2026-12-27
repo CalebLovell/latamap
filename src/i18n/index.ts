@@ -36,8 +36,11 @@ const createI18n = (locale: Locale) => {
 		data: (text: string) => translateData(text, locale),
 		event: (title: string, description: string) =>
 			translateEvent(title, description, locale),
-		date: (date: Date, style: keyof (typeof dateFormats)[Locale]) =>
-			format(date, dateFormats[locale][style], options),
+		date: (date: Date, style: keyof (typeof dateFormats)[Locale]) => {
+			const text = format(date, dateFormats[locale][style], options);
+			// Portuguese writes the first of the month as "1º de janeiro".
+			return locale === `pt` ? text.replace(/^1 de /, `1º de `) : text;
+		},
 		/** Months and days as the date picker lists them. */
 		month: (month: number) =>
 			format(new Date(2000, month - 1, 1), `LLLL`, options),

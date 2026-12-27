@@ -180,21 +180,21 @@ export const eventTranslations: Record<
 	"Second Pink Tide": {
 		es: {
 			title: `Segunda marea rosa`,
-			description: `Lula da Silva es elegido presidente de Brasil, lo que culmina una segunda ola de líderes de izquierda elegidos en América Latina, con líderes como AMLO en México, Gustavo Petro en Colombia, Gabriel Boric en Chile y un resurgido Nicolás Maduro en Venezuela dominando el panorama político.`,
+			description: `Lula da Silva es elegido presidente de Brasil, lo que culmina una segunda ola de líderes de izquierda elegidos en América Latina, con líderes como AMLO en México, Gustavo Petro en Colombia, Gabriel Boric en Chile y un Nicolás Maduro fortalecido en Venezuela dominando el panorama político.`,
 		},
 		pt: {
 			title: `Segunda onda rosa`,
-			description: `Lula da Silva é eleito presidente do Brasil, coroando uma segunda onda de líderes de esquerda eleitos na América Latina, com líderes como AMLO no México, Gustavo Petro na Colômbia, Gabriel Boric no Chile e um ressurgido Nicolás Maduro na Venezuela dominando o cenário político.`,
+			description: `Lula da Silva é eleito presidente do Brasil, coroando uma segunda onda de líderes de esquerda eleitos na América Latina, com líderes como AMLO no México, Gustavo Petro na Colômbia, Gabriel Boric no Chile e um Nicolás Maduro fortalecido na Venezuela dominando o cenário político.`,
 		},
 	},
 	"End of Second Pink Tide": {
 		es: {
 			title: `Fin de la segunda marea rosa`,
-			description: `El MAS pierde las elecciones con una derrota aplastante, lo que lleva a Bolivia hacia la derecha por primera vez en dos décadas. Esto sigue una tendencia de derrotas de la izquierda en toda la región y marca un claro final de la segunda marea rosa.`,
+			description: `El MAS sufre una derrota aplastante en las elecciones, lo que lleva a Bolivia hacia la derecha por primera vez en dos décadas. Esto sigue una tendencia de derrotas de la izquierda en toda la región y marca un claro final de la segunda marea rosa.`,
 		},
 		pt: {
 			title: `Fim da segunda onda rosa`,
-			description: `O MAS perde as eleições com uma derrota esmagadora, levando a Bolívia para a direita pela primeira vez em duas décadas. Isso segue uma tendência de derrotas da esquerda em toda a região e marca um claro fim da segunda onda rosa.`,
+			description: `O MAS sofre uma derrota esmagadora nas eleições, levando a Bolívia para a direita pela primeira vez em duas décadas. Isso segue uma tendência de derrotas da esquerda em toda a região e marca um claro fim da segunda onda rosa.`,
 		},
 	},
 	"Capture of Nicolás Maduro": {

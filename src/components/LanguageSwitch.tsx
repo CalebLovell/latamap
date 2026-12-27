@@ -1,3 +1,4 @@
+import { Menu, MenuButton, MenuItem, MenuItems } from "@headlessui/react";
 import { Link } from "@tanstack/react-router";
 import clsx from "clsx";
 import { useI18n } from "~/i18n";
@@ -9,38 +10,43 @@ import {
 	rememberLocale,
 } from "~/i18n/locale";
 
-/** Real links, so each language can be opened in a tab and found by search engines. */
 export const LanguageSwitch = () => {
 	const { locale, m } = useI18n();
 
 	return (
-		<nav aria-label={m.language}>
-			<div className="my-2 text-xs leading-6 font-semibold text-gray-900">
-				{m.language}
-			</div>
-			<div className="flex gap-2">
+		<Menu as="div" className="relative">
+			<MenuButton
+				title={m.language}
+				aria-label={`${m.language}: ${localeNames[locale]}`}
+				className="flex h-10 w-7 items-center justify-center rounded-md text-sm font-semibold text-blue-900 uppercase duration-150 ease-in-out hover:bg-gray-200 active:scale-95 md:w-10 md:text-base"
+			>
+				{locale}
+			</MenuButton>
+			<MenuItems className="absolute top-full left-0 z-20 mt-1 w-12 rounded-md border border-gray-300 bg-white p-1 shadow-lg focus:outline-none">
 				{locales.map((x) => (
-					<Link
-						key={x}
-						from="/{-$locale}/"
-						to="/{-$locale}"
-						params={{ locale: localeParam(x) }}
-						search={(prev) => prev}
-						hrefLang={htmlLang[x]}
-						lang={htmlLang[x]}
-						aria-current={x === locale ? `true` : undefined}
-						onClick={() => rememberLocale(x)}
-						className={clsx(
-							x === locale
-								? `border-blue-900 bg-blue-900 text-white`
-								: `border-gray-400 bg-gray-200 text-gray-900 hover:bg-gray-300`,
-							`flex-1 rounded-md border p-2 text-center text-sm font-medium transition duration-150 ease-in-out active:scale-95`,
-						)}
-					>
-						{localeNames[x]}
-					</Link>
+					<MenuItem key={x}>
+						<Link
+							from="/{-$locale}/"
+							to="/{-$locale}"
+							params={{ locale: localeParam(x) }}
+							search={(prev) => prev}
+							hrefLang={htmlLang[x]}
+							lang={htmlLang[x]}
+							aria-label={localeNames[x]}
+							aria-current={x === locale ? `true` : undefined}
+							onClick={() => rememberLocale(x)}
+							className={clsx(
+								x === locale
+									? `bg-blue-900 text-white`
+									: `text-gray-900 data-focus:bg-gray-200`,
+								`block rounded py-2 text-center text-sm font-semibold uppercase`,
+							)}
+						>
+							{x}
+						</Link>
+					</MenuItem>
 				))}
-			</div>
-		</nav>
+			</MenuItems>
+		</Menu>
 	);
 };
