@@ -1,9 +1,8 @@
 import { getRouteApi, useNavigate } from "@tanstack/react-router";
 import type { Feature, GeoJsonProperties, Geometry } from "geojson";
-import { useId } from "react";
 import { path } from "~/data/map";
-import type { LeaderReturn } from "~/data/types";
-import { getLeaningColors } from "~/data/types";
+import type { GovernmentType, LeaderReturn } from "~/data/types";
+import { getLeaningColors, governmentTypes, noDataColor } from "~/data/types";
 
 const route = getRouteApi("/");
 
@@ -11,6 +10,7 @@ type Props = {
 	feature: Feature<Geometry, GeoJsonProperties>;
 	centroid: [number, number];
 	leader: LeaderReturn | undefined;
+	governmentType: GovernmentType | undefined;
 	onSelect: () => void;
 	onDeselect: () => void;
 };
@@ -19,12 +19,12 @@ export const Country = ({
 	feature,
 	centroid,
 	leader,
+	governmentType,
 	onSelect,
 	onDeselect,
 }: Props) => {
 	const { scheme, country: selectedCountry } = route.useSearch();
 	const navigate = useNavigate();
-	const patternId = useId();
 
 	const name = feature.properties?.ADMIN;
 	const ISO_A3 = feature.properties?.ISO_A3;
@@ -32,7 +32,8 @@ export const Country = ({
 		? getLeaningColors(scheme)[
 				leader.leaning as keyof ReturnType<typeof getLeaningColors>
 			]
-		: `url(#${patternId})`;
+		: noDataColor;
+	const pattern = governmentType && governmentTypes[governmentType].pattern;
 	const pathResult = path(feature);
 	const d = pathResult ? String(pathResult) : undefined;
 
@@ -79,17 +80,9 @@ export const Country = ({
 			>
 				<title>{name}</title>
 			</path>
-			<defs>
-				<pattern
-					id={patternId}
-					width="5"
-					height="5"
-					patternUnits="userSpaceOnUse"
-					patternTransform="rotate(45)"
-				>
-					<line x1="0" y1="0" x2="0" y2="5" stroke="black" strokeWidth="0.5" />
-				</pattern>
-			</defs>
+			{pattern ? (
+				<path d={d} fill={`url(#${pattern})`} className="pointer-events-none" />
+			) : null}
 			<text
 				x={Math.round(centroid[0] * 100) / 100}
 				y={Math.round(centroid[1] * 100) / 100}

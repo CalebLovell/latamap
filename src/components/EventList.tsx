@@ -22,7 +22,7 @@ export const EventList = () => {
 					leaveFrom="translate-x-0"
 					leaveTo="translate-x-full"
 				>
-					<div className="pointer-events-auto h-0 w-screen max-w-xl pl-2">
+					<div className="pointer-events-auto h-0 w-[calc(100vw-2.5rem)] max-w-xl pl-2">
 						<div className="mt-12 h-0.5 w-full" />
 						<div className="h-slideover flex w-full flex-col bg-white min-[1920px]:bg-transparent">
 							<SlideoverContent />

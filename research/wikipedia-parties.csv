@@ -1,0 +1,157 @@
+country,id,name,party,took_office,left_office,old,new,wording_on_page,source_url
+Mexico,18056,José María Iglesias,Liberal Party,1876-11-20,1876-11-28,CENTRIST,RIGHT,"Centre-right, 1876–1884",https://en.wikipedia.org/wiki/Liberal_Party_(Mexico)
+Mexico,18058,Juan N. Méndez,Liberal Party,1876-12-06,1877-02-17,CENTRIST,RIGHT,"Centre-right, 1876–1884",https://en.wikipedia.org/wiki/Liberal_Party_(Mexico)
+Guatemala,13030,Carlos Herrera y Luna,Unionist Party,1920-04-15,1921-12-10,UNRATED,RIGHT,Centre-right,"https://en.wikipedia.org/wiki/Unionist_Party_(Guatemala,_1920)"
+Guatemala,13032,Lázaro Chacón González,Unionist Party,1926-09-26,1931-01-02,UNRATED,RIGHT,Centre-right,"https://en.wikipedia.org/wiki/Unionist_Party_(Guatemala,_1920)"
+Guatemala,13034,Jorge Ubico Castañeda,Progressive Liberal Party,1931-02-14,1944-07-04,UNRATED,RIGHT,Far-right,https://en.wikipedia.org/wiki/Progressive_Liberal_Party_(Guatemala)
+Guatemala,13035,Juan Federico Ponce Vaides,Progressive Liberal Party,1944-07-04,1944-10-20,UNRATED,RIGHT,Far-right,https://en.wikipedia.org/wiki/Progressive_Liberal_Party_(Guatemala)
+Guatemala,13042,Luis Arturo González López,National Liberation Movement,1957-07-27,1957-10-24,RIGHT,RIGHT,Far-right,https://en.wikipedia.org/wiki/National_Liberation_Movement_(Guatemala)
+El Salvador,12087,Arturo Araujo,Labor Party,1931-03-01,1931-12-04,UNRATED,LEFT,Centre-left,https://en.wikipedia.org/wiki/Salvadoran_Laborist_Party
+El Salvador,12088,Maximiliano Hernández Martínez,National Pro Patria Party,1931-12-04,1934-08-29,UNRATED,RIGHT,Far-right,https://en.wikipedia.org/wiki/National_Pro_Patria_Party
+El Salvador,12089,Andrés Ignacio Menéndez,Armed Forces of El Salvador / National Pro-Patria Party,1934-08-29,1935-03-01,UNRATED,RIGHT,Far-right,https://en.wikipedia.org/wiki/National_Pro_Patria_Party
+El Salvador,12090,Maximiliano Hernández Martínez,National Pro Patria Party,1935-03-01,1944-05-09,UNRATED,RIGHT,Far-right,https://en.wikipedia.org/wiki/National_Pro_Patria_Party
+El Salvador,12091,Andrés Ignacio Menéndez,Armed Forces of El Salvador / National Pro-Patria Party,1944-05-09,1944-10-21,UNRATED,RIGHT,Far-right,https://en.wikipedia.org/wiki/National_Pro_Patria_Party
+Honduras,16052,Manuel Bonilla,National Party of Honduras,1903-04-13,1907-02-25,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/National_Party_of_Honduras
+Honduras,16055,Francisco Bertrand,National Party of Honduras,1911-03-28,1912-02-01,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/National_Party_of_Honduras
+Honduras,16056,Manuel Bonilla,National Party of Honduras,1912-02-01,1913-03-21,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/National_Party_of_Honduras
+Honduras,16057,Francisco Bertrand,National Party of Honduras,1913-03-21,1919-09-09,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/National_Party_of_Honduras
+Honduras,16058,Salvador Aguirre,National Party of Honduras,1919-09-09,1919-09-16,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/National_Party_of_Honduras
+Honduras,16065,Miguel Paz Barahona,National Party of Honduras,1925-02-01,1929-02-01,RIGHT,RIGHT,Right-wing,https://en.wikipedia.org/wiki/National_Party_of_Honduras
+Nicaragua,19044,José Vicente Cuadra,Conservative Party,1871-03-01,1875-03-01,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Nicaragua)
+Nicaragua,19045,Pedro Joaquín Chamorro Alfaro,Conservative Party,1875-03-01,1879-03-01,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Nicaragua)
+Nicaragua,19046,Joaquín Zavala,Conservative Party,1879-03-01,1883-03-01,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Nicaragua)
+Nicaragua,19047,Adán Cárdenas,Conservative Party,1883-03-01,1887-03-01,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Nicaragua)
+Nicaragua,19048,Evaristo Carazo,Conservative Party,1887-03-01,1889-08-05,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Nicaragua)
+Nicaragua,19049,Roberto Sacasa,Conservative Party,1889-08-05,1891-01-01,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Nicaragua)
+Nicaragua,19050,Ignacio Chávez,Conservative Party,1891-01-01,1891-03-01,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Nicaragua)
+Nicaragua,19051,Roberto Sacasa,Conservative Party,1891-03-01,1893-07-25,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Nicaragua)
+Nicaragua,19052,José Santos Zelaya,Liberal Party,1893-07-25,1909-12-21,UNRATED,LEFT,"Centre-left, 1893–1909",https://en.wikipedia.org/wiki/Liberal_Party_(Nicaragua)
+Nicaragua,19054,José Dolores Estrada,Conservative Party,1910-08-20,1910-08-27,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Nicaragua)
+Nicaragua,19055,Luis Mena,Conservative Party,1910-08-27,1910-08-30,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Nicaragua)
+Nicaragua,19056,Juan José Estrada,Conservative Party,1910-08-30,1911-05-09,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Nicaragua)
+Nicaragua,19057,Adolfo Díaz,Conservative Party,1911-05-09,1917-01-01,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Nicaragua)
+Nicaragua,19058,Emiliano Chamorro Vargas,Conservative Party,1917-01-01,1921-01-01,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Nicaragua)
+Nicaragua,19059,Diego Manuel Chamorro,Conservative Party,1921-01-01,1923-10-12,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Nicaragua)
+Nicaragua,19060,Rosendo Chamorro,Conservative Party,1923-10-12,1923-10-27,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Nicaragua)
+Nicaragua,19061,Bartolomé Martínez,Conservative Party,1923-10-27,1925-01-01,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Nicaragua)
+Nicaragua,19062,Carlos José Solórzano,Conservative Party,1925-01-01,1926-03-14,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Nicaragua)
+Nicaragua,19063,Emiliano Chamorro Vargas,Conservative Party,1926-03-14,1926-11-14,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Nicaragua)
+Nicaragua,19064,Adolfo Díaz,Conservative Party,1926-11-14,1929-01-01,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Nicaragua)
+Nicaragua,19067,Carlos Alberto Brenes,Nationalist Liberal Party,1936-06-09,1937-01-01,UNRATED,RIGHT,Right-wing to far-right,https://en.wikipedia.org/wiki/Nationalist_Liberal_Party
+Nicaragua,19069,Leonardo Argüello Barreto,Nationalist Liberal Party,1947-05-01,1947-05-26,RIGHT,RIGHT,Right-wing to far-right,https://en.wikipedia.org/wiki/Nationalist_Liberal_Party
+Nicaragua,19070,Benjamín Lacayo Sacasa,Nationalist Liberal Party,1947-05-26,1947-08-15,RIGHT,RIGHT,Right-wing to far-right,https://en.wikipedia.org/wiki/Nationalist_Liberal_Party
+Nicaragua,19071,Víctor Manuel Román y Reyes,Nationalist Liberal Party,1947-08-15,1950-05-21,RIGHT,RIGHT,Right-wing to far-right,https://en.wikipedia.org/wiki/Nationalist_Liberal_Party
+Nicaragua,19079,Francisco Urcuyo,Nationalist Liberal Party,1979-07-17,1979-07-18,UNRATED,RIGHT,Right-wing to far-right,https://en.wikipedia.org/wiki/Nationalist_Liberal_Party
+Costa Rica,8043,Juan Bautista Quirós Segura,Peliquista Party,1919-08-13,1919-09-02,RIGHT,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Peliquista_Party
+Costa Rica,8044,Francisco Aguilar Barquero,National Union Party,1919-09-02,1920-05-08,CENTRIST,RIGHT,Centre-right (all parties with this name),https://en.wikipedia.org/wiki/National_Union_Party_(Costa_Rica)
+Costa Rica,8052,Santos León Herrera,National Republican Party,1948-04-20,1948-05-08,UNRATED,LEFT,"Left-wing, from 1940",https://en.wikipedia.org/wiki/National_Republican_Party_(Costa_Rica)
+Panama,20039,José Domingo de Obaldía,National Liberal Party,1907-06-24,1907-12-29,UNRATED,CENTRIST,Centre,https://en.wikipedia.org/wiki/National_Liberal_Party_(Panama)
+Panama,20041,José Domingo de Obaldía,National Liberal Party,1908-10-01,1910-03-01,UNRATED,CENTRIST,Centre,https://en.wikipedia.org/wiki/National_Liberal_Party_(Panama)
+Panama,20042,Carlos Antonio Mendoza,National Liberal Party,1910-03-01,1910-10-01,UNRATED,CENTRIST,Centre,https://en.wikipedia.org/wiki/National_Liberal_Party_(Panama)
+Panama,20043,Federico Boyd,National Liberal Party,1910-10-01,1910-10-05,UNRATED,CENTRIST,Centre,https://en.wikipedia.org/wiki/National_Liberal_Party_(Panama)
+Panama,20044,Pablo Arosemena,National Liberal Party,1910-10-05,1912-10-01,UNRATED,CENTRIST,Centre,https://en.wikipedia.org/wiki/National_Liberal_Party_(Panama)
+Panama,20045,Belisario Porras Barahona,National Liberal Party,1912-10-01,1916-10-01,UNRATED,CENTRIST,Centre,https://en.wikipedia.org/wiki/National_Liberal_Party_(Panama)
+Panama,20046,Ramón Maximiliano Valdés,National Liberal Party,1916-10-01,1918-06-03,UNRATED,CENTRIST,Centre,https://en.wikipedia.org/wiki/National_Liberal_Party_(Panama)
+Panama,20047,Ciro Luis Urriola,National Liberal Party,1918-06-03,1918-10-01,UNRATED,CENTRIST,Centre,https://en.wikipedia.org/wiki/National_Liberal_Party_(Panama)
+Panama,20049,Belisario Porras Barahona,National Liberal Party,1918-10-12,1920-01-30,UNRATED,CENTRIST,Centre,https://en.wikipedia.org/wiki/National_Liberal_Party_(Panama)
+Panama,20050,Ernesto Tisdel Lefevre,National Liberal Party,1920-01-30,1920-10-01,UNRATED,CENTRIST,Centre,https://en.wikipedia.org/wiki/National_Liberal_Party_(Panama)
+Panama,20051,Belisario Porras Barahona,National Liberal Party,1920-10-01,1924-10-01,UNRATED,CENTRIST,Centre,https://en.wikipedia.org/wiki/National_Liberal_Party_(Panama)
+Panama,20052,Rodolfo Chiari,National Liberal Party,1924-10-01,1928-10-01,UNRATED,CENTRIST,Centre,https://en.wikipedia.org/wiki/National_Liberal_Party_(Panama)
+Panama,20053,Florencio Harmodio Arosemena,National Liberal Party,1928-10-01,1931-01-03,UNRATED,CENTRIST,Centre,https://en.wikipedia.org/wiki/National_Liberal_Party_(Panama)
+Panama,20054,Harmodio Arias Madrid,National Revolutionary Party,1931-01-03,1931-01-16,UNRATED,RIGHT,Centre-right to right-wing,https://en.wikipedia.org/wiki/National_Revolutionary_Party_(Panama)
+Panama,20055,Ricardo Joaquín Alfaro Jované,National Liberal Party,1931-01-16,1932-06-05,UNRATED,CENTRIST,Centre,https://en.wikipedia.org/wiki/National_Liberal_Party_(Panama)
+Panama,20056,Harmodio Arias Madrid,National Revolutionary Party,1932-06-05,1936-10-01,UNRATED,RIGHT,Centre-right to right-wing,https://en.wikipedia.org/wiki/National_Revolutionary_Party_(Panama)
+Panama,20057,Juan Demóstenes Arosemena,National Liberal Party,1936-10-01,1939-12-16,RIGHT,CENTRIST,Centre,https://en.wikipedia.org/wiki/National_Liberal_Party_(Panama)
+Panama,20058,Ezequiel Fernández,National Revolutionary Party,1939-12-16,1939-12-18,UNRATED,RIGHT,Centre-right to right-wing,https://en.wikipedia.org/wiki/National_Revolutionary_Party_(Panama)
+Panama,20059,Augusto Samuel Boyd,National Revolutionary Party,1939-12-18,1940-10-01,UNRATED,RIGHT,Centre-right to right-wing,https://en.wikipedia.org/wiki/National_Revolutionary_Party_(Panama)
+Panama,20064,Daniel Chanis Pinzón,National Liberal Party,1949-07-28,1949-11-20,RIGHT,CENTRIST,Centre,https://en.wikipedia.org/wiki/National_Liberal_Party_(Panama)
+Panama,20069,José Ramón Guizado,National Patriotic Coalition,1955-01-02,1955-03-29,LEFT,RIGHT,Centre-right to right-wing,https://en.wikipedia.org/wiki/National_Patriotic_Coalition
+Venezuela,27028,Guillermo Tell Villegas,Great Liberal Party of Venezuela,1870-04-16,1870-04-27,CENTRIST,LEFT,Centre to left-wing,https://en.wikipedia.org/wiki/Great_Liberal_Party_of_Venezuela
+Venezuela,27031,José Gregorio Valera,Great Liberal Party of Venezuela,1878-11-30,1879-02-26,CENTRIST,LEFT,Centre to left-wing,https://en.wikipedia.org/wiki/Great_Liberal_Party_of_Venezuela
+Venezuela,27038,Guillermo Tell Villegas,Great Liberal Party of Venezuela,1892-06-17,1892-08-31,CENTRIST,LEFT,Centre to left-wing,https://en.wikipedia.org/wiki/Great_Liberal_Party_of_Venezuela
+Venezuela,27039,Guillermo Tell Villegas Pulido,Great Liberal Party of Venezuela,1892-08-31,1892-10-07,CENTRIST,LEFT,Centre to left-wing,https://en.wikipedia.org/wiki/Great_Liberal_Party_of_Venezuela
+Venezuela,27050,Isaías Medina Angarita,Venezuelan Democratic Party,1941-05-05,1945-10-19,UNRATED,RIGHT,Centre-right,https://en.wikipedia.org/wiki/Venezuelan_Democratic_Party
+Ecuador,11020,Francisco Xavier León,Conservative Party,1875-08-06,1875-09-15,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Ecuador)
+Ecuador,11021,José Javier Eguiguren,Conservative Party,1875-09-15,1875-12-09,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Ecuador)
+Ecuador,11026,Pedro José Cevallos,Conservative Party,1888-07-01,1888-08-17,RIGHT,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Ecuador)
+Ecuador,11029,Vicente Lucio Salazar,Conservative Party,1895-04-16,1895-06-05,RIGHT,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Ecuador)
+Ecuador,11032,Lizardo García,Ecuadorian Radical Liberal Party,1905-09-01,1906-01-16,CENTRIST,LEFT,Centre-left,https://en.wikipedia.org/wiki/Ecuadorian_Radical_Liberal_Party
+Ecuador,11034,Carlos Freile Zaldumbide,Ecuadorian Radical Liberal Party,1911-08-11,1911-09-01,CENTRIST,LEFT,Centre-left,https://en.wikipedia.org/wiki/Ecuadorian_Radical_Liberal_Party
+Ecuador,11035,Emilio Estrada,Ecuadorian Radical Liberal Party,1911-09-01,1911-12-22,CENTRIST,LEFT,Centre-left,https://en.wikipedia.org/wiki/Ecuadorian_Radical_Liberal_Party
+Ecuador,11036,Carlos Freile Zaldumbide,Ecuadorian Radical Liberal Party,1911-12-22,1912-03-06,CENTRIST,LEFT,Centre-left,https://en.wikipedia.org/wiki/Ecuadorian_Radical_Liberal_Party
+Ecuador,11046,Luis Larrea Alba,Ecuadorian Radical Liberal Party,1931-08-24,1931-10-15,UNRATED,LEFT,Centre-left,https://en.wikipedia.org/wiki/Ecuadorian_Radical_Liberal_Party
+Ecuador,11048,Carlos Freile Larrea,Ecuadorian Radical Liberal Party,1932-08-28,1932-09-02,UNRATED,LEFT,Centre-left,https://en.wikipedia.org/wiki/Ecuadorian_Radical_Liberal_Party
+Ecuador,11049,Alberto Guerrero Martínez,Ecuadorian Radical Liberal Party,1932-09-02,1932-12-05,UNRATED,LEFT,Centre-left,https://en.wikipedia.org/wiki/Ecuadorian_Radical_Liberal_Party
+Ecuador,11053,Antonio Pons,Conservative Party,1935-08-21,1935-09-26,RIGHT,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Ecuador)
+Ecuador,11054,Federico Páez Chiriboga,Ecuadorian Socialist Party,1935-09-26,1937-10-23,LEFT,LEFT,Centre-left to left-wing,https://en.wikipedia.org/wiki/Ecuadorian_Socialist_Party
+Ecuador,11056,Manuel María Borrero,Ecuadorian Radical Liberal Party,1938-08-10,1938-12-02,UNRATED,LEFT,Centre-left,https://en.wikipedia.org/wiki/Ecuadorian_Radical_Liberal_Party
+Ecuador,11060,Julio Enrique Moreno,Ecuadorian Radical Liberal Party,1940-08-10,1940-09-01,UNRATED,LEFT,Centre-left,https://en.wikipedia.org/wiki/Ecuadorian_Radical_Liberal_Party
+Ecuador,11062,Julio Teodoro Salem,Ecuadorian Radical Liberal Party,1944-05-29,1944-06-01,CENTRIST,LEFT,Centre-left,https://en.wikipedia.org/wiki/Ecuadorian_Radical_Liberal_Party
+Ecuador,11065,Mariano Suárez,Conservative Party,1947-09-02,1947-09-17,RIGHT,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Conservative_Party_(Ecuador)
+Ecuador,11085,Rosalía Arteaga,Alfarista Radical Front,1997-02-09,1997-02-11,UNRATED,RIGHT,Centre to centre-right,https://en.wikipedia.org/wiki/Alfarista_Radical_Front
+Peru,22030,Mariano Herencia Zevallos,Civilista Party,1872-07-27,1872-08-02,CENTRIST,RIGHT,"Centre-right (marked ""citation needed"")",https://en.wikipedia.org/wiki/Civilista_Party
+Peru,22036,Lizardo Montero,Civilista Party,1881-11-06,1882-12-30,CENTRIST,RIGHT,"Centre-right (marked ""citation needed"")",https://en.wikipedia.org/wiki/Civilista_Party
+Peru,22039,Andrés Avelino Cáceres,Constitutional Party,1886-06-05,1890-08-10,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Constitutional_Party_(Peru)
+Peru,22040,Remigio Morales Bermúdez,Constitutional Party,1890-08-10,1894-04-01,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Constitutional_Party_(Peru)
+Peru,22041,Justiniano Borgoño Castañeda,Constitutional Party,1894-04-01,1894-08-10,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Constitutional_Party_(Peru)
+Peru,22042,Andrés Avelino Cáceres,Constitutional Party,1894-08-10,1895-03-20,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Constitutional_Party_(Peru)
+Peru,22043,Manuel Candamo,Civilista Party,1895-03-20,1895-09-08,CENTRIST,RIGHT,"Centre-right (marked ""citation needed"")",https://en.wikipedia.org/wiki/Civilista_Party
+Peru,22046,Manuel Candamo,Civilista Party,1903-09-08,1904-05-07,CENTRIST,RIGHT,"Centre-right (marked ""citation needed"")",https://en.wikipedia.org/wiki/Civilista_Party
+Peru,22058,David Samanez Ocampo,Democratic Party of Peru,1931-03-11,1931-12-08,UNRATED,LEFT,Centre-left,https://en.wikipedia.org/wiki/Democratic_Party_(Peru)
+Bolivia,3042,Felipe Segundo Guzmán,Republican Party,1925-09-03,1926-01-10,CENTRIST,LEFT,"Centre to centre-left, 1920–1935",https://en.wikipedia.org/wiki/Republican_Party_(Bolivia)
+Bolivia,3078,Wálter Guevara,Authentic Revolutionary Party,1979-08-08,1979-11-01,UNRATED,RIGHT,Centre-right,https://en.wikipedia.org/wiki/Authentic_Revolutionary_Party
+Brazil,4023,Carlos Luz,Social Democratic Party,1955-11-08,1955-11-11,RIGHT,CENTRIST,Centre,"https://en.wikipedia.org/wiki/Social_Democratic_Party_(Brazil,_1945%E2%80%931965)"
+Argentina,1092,Ramón Puerta,Justicialist Party / Peronist,2001-12-20,2001-12-22,UNRATED,RIGHT,"Centre-right in the 1990s, moving left after 2003",https://en.wikipedia.org/wiki/Justicialist_Party
+Argentina,1093,Adolfo Rodríguez Saá,Justicialist Party / Peronist,2001-12-22,2001-12-30,UNRATED,RIGHT,"Centre-right in the 1990s, moving left after 2003",https://en.wikipedia.org/wiki/Justicialist_Party
+Argentina,1094,Eduardo Camaño,Justicialist Party / Peronist,2001-12-30,2002-01-02,UNRATED,RIGHT,"Centre-right in the 1990s, moving left after 2003",https://en.wikipedia.org/wiki/Justicialist_Party
+Chile,6046,Claudio Vicuña Guerrero,Liberal Party,1891-08-29,1891-08-29,UNRATED,CENTRIST,"Centre, 1891–1932","https://en.wikipedia.org/wiki/Liberal_Party_(Chile,_1849)"
+Chile,6051,Aníbal Zañartu,Liberal Party,1901-07-12,1901-09-18,UNRATED,CENTRIST,"Centre, 1891–1932","https://en.wikipedia.org/wiki/Liberal_Party_(Chile,_1849)"
+Chile,6054,Elías Fernández Albano,National Party,1910-08-16,1910-09-06,RIGHT,RIGHT,Centre-right,"https://en.wikipedia.org/wiki/National_Party_(Chile,_1857%E2%80%931933)"
+Chile,6061,Emilio Bello Codesido,Liberal Democratic Party,1925-01-27,1925-03-12,UNRATED,CENTRIST,Centre,"https://en.wikipedia.org/wiki/Liberal_Democratic_Party_(Chile,_1893)"
+Chile,6063,Luis Barros Borgoño,Liberal Party,1925-10-01,1925-12-23,UNRATED,CENTRIST,"Centre, 1891–1932","https://en.wikipedia.org/wiki/Liberal_Party_(Chile,_1849)"
+Chile,6066,Pedro Opaso,Liberal Democratic Party,1931-07-26,1931-07-27,CENTRIST,CENTRIST,Centre,"https://en.wikipedia.org/wiki/Liberal_Democratic_Party_(Chile,_1893)"
+Chile,6068,Manuel Trucco,Radical Party,1931-08-20,1931-11-15,UNRATED,LEFT,Centre-left,https://en.wikipedia.org/wiki/Radical_Party_(Chile)
+Paraguay,21032,Albino Jara,Liberal Party,1911-01-17,1911-07-05,CENTRIST,CENTRIST,Centre,https://en.wikipedia.org/wiki/Liberal_Party_(Paraguay)
+Paraguay,21034,Pedro Peña,Liberal Party,1912-02-28,1912-03-22,CENTRIST,CENTRIST,Centre,https://en.wikipedia.org/wiki/Liberal_Party_(Paraguay)
+Paraguay,21042,Luis Alberto Riart,Liberal Party,1924-03-17,1924-08-15,CENTRIST,CENTRIST,Centre,https://en.wikipedia.org/wiki/Liberal_Party_(Paraguay)
+Paraguay,21050,Juan Manuel Frutos,Colorado Party,1948-06-03,1948-08-15,RIGHT,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Colorado_Party_(Paraguay)
+Paraguay,21052,Raimundo Rolón,Colorado Party,1949-01-30,1949-02-27,RIGHT,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Colorado_Party_(Paraguay)
+Paraguay,21055,Tomás Romero Pereira,Colorado Party,1954-05-05,1954-08-15,RIGHT,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Colorado_Party_(Paraguay)
+Cuba,9002,Tomás Estrada Palma,Republican Party of Havana,1902-05-20,1906-09-28,UNRATED,RIGHT,Right-wing,https://en.wikipedia.org/wiki/Republican_Party_of_Havana
+Cuba,9005,José Miguel Gómez,Liberal Party,1909-01-28,1913-05-20,UNRATED,RIGHT,Centre to centre-right,https://en.wikipedia.org/wiki/Liberal_Party_of_Cuba
+Cuba,9006,Mario García Menocal,National Conservative Party,1913-05-20,1921-05-20,UNRATED,RIGHT,Centre-right to right-wing,https://en.wikipedia.org/wiki/National_Conservative_Party_(Cuba)
+Cuba,9007,Alfredo Zayas y Alfonso,National Conservative Party,1921-05-20,1925-05-20,UNRATED,RIGHT,Centre-right to right-wing,https://en.wikipedia.org/wiki/National_Conservative_Party_(Cuba)
+Cuba,9008,Gerardo Machado,National Conservative Party,1925-05-20,1933-08-12,UNRATED,RIGHT,Centre-right to right-wing,https://en.wikipedia.org/wiki/National_Conservative_Party_(Cuba)
+Cuba,9010,Carlos Manuel de Céspedes y Quesada,Liberal Party,1933-08-13,1933-09-05,UNRATED,RIGHT,Centre to centre-right,https://en.wikipedia.org/wiki/Liberal_Party_of_Cuba
+Cuba,9013,Carlos Hevia,Authentic Party,1934-01-15,1934-01-18,UNRATED,LEFT,Centre-left to left-wing,https://en.wikipedia.org/wiki/Partido_Aut%C3%A9ntico
+Cuba,9025,Anselmo Alliegro y Milá,Progressive Action Party,1959-01-01,1959-01-02,RIGHT,RIGHT,Right-wing (on the list of Cuban parties),https://en.wikipedia.org/wiki/List_of_political_parties_in_Cuba
+Cuba,9026,Carlos Manuel Piedra,Progressive Action Party,1959-01-02,1959-01-03,RIGHT,RIGHT,Right-wing (on the list of Cuban parties),https://en.wikipedia.org/wiki/List_of_political_parties_in_Cuba
+Haiti,15021,Pierre Théoma Boisrond-Canal,Liberal Party,1876-04-23,1879-07-26,UNRATED,RIGHT,Centre-right,https://en.wikipedia.org/wiki/Liberal_Party_(Haiti)
+Haiti,15024,Pierre Théoma Boisrond-Canal,Liberal Party,1888-08-10,1888-10-16,UNRATED,RIGHT,Centre-right,https://en.wikipedia.org/wiki/Liberal_Party_(Haiti)
+Haiti,15025,François Denys Légitime,Liberal Party,1888-10-16,1889-08-23,UNRATED,RIGHT,Centre-right,https://en.wikipedia.org/wiki/Liberal_Party_(Haiti)
+Haiti,15029,Pierre Théoma Boisrond-Canal,Liberal Party,1902-05-12,1902-12-21,UNRATED,RIGHT,Centre-right,https://en.wikipedia.org/wiki/Liberal_Party_(Haiti)
+Haiti,15031,François C. Antoine Simon,Liberal Party,1908-12-06,1911-08-15,UNRATED,RIGHT,Centre-right,https://en.wikipedia.org/wiki/Liberal_Party_(Haiti)
+Haiti,15050,Daniel Fignolé,Peasant Worker Movement,1957-05-25,1957-06-14,UNRATED,LEFT,Left-wing,https://en.wikipedia.org/wiki/Movement_for_the_Organization_of_the_Country
+Haiti,15055,Leslie Manigat,Rally of Progressive National Democrats,1988-02-07,1988-06-20,UNRATED,RIGHT,Centre-right,https://en.wikipedia.org/wiki/Rally_of_Progressive_National_Democrats
+Dominican Republic,10039,Ulises Francisco Espaillat,Blue Party,1876-04-29,1876-10-05,UNRATED,CENTRIST,Centre-left to centre-right (on the list of Dominican parties),https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Dominican_Republic
+Dominican Republic,10043,Buenaventura Báez,Red Party,1876-12-27,1878-03-01,UNRATED,RIGHT,Centre-right to right-wing,https://en.wikipedia.org/wiki/Red_Party_(Dominican_Republic)
+Dominican Republic,10046,Cesáreo Guillermo,Red Party,1878-03-05,1878-07-06,UNRATED,RIGHT,Centre-right to right-wing,https://en.wikipedia.org/wiki/Red_Party_(Dominican_Republic)
+Dominican Republic,10051,Cesáreo Guillermo,Red Party,1879-02-27,1879-10-06,UNRATED,RIGHT,Centre-right to right-wing,https://en.wikipedia.org/wiki/Red_Party_(Dominican_Republic)
+Dominican Republic,10052,Gregorio Luperón,Blue Party,1879-10-06,1880-09-01,UNRATED,CENTRIST,Centre-left to centre-right (on the list of Dominican parties),https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Dominican_Republic
+Dominican Republic,10053,Fernando Arturo de Meriño,Blue Party,1880-09-01,1882-09-01,UNRATED,CENTRIST,Centre-left to centre-right (on the list of Dominican parties),https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Dominican_Republic
+Dominican Republic,10054,Ulises Heureaux,Blue Party,1882-09-01,1884-09-01,UNRATED,CENTRIST,Centre-left to centre-right (on the list of Dominican parties),https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Dominican_Republic
+Dominican Republic,10055,Francisco Gregorio Billini,Blue Party,1884-09-01,1885-05-16,UNRATED,CENTRIST,Centre-left to centre-right (on the list of Dominican parties),https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Dominican_Republic
+Dominican Republic,10056,Alejandro Woss y Gil,Blue Party,1885-05-16,1887-01-06,UNRATED,CENTRIST,Centre-left to centre-right (on the list of Dominican parties),https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Dominican_Republic
+Dominican Republic,10057,Ulises Heureaux,Blue Party,1887-01-06,1889-02-27,UNRATED,CENTRIST,Centre-left to centre-right (on the list of Dominican parties),https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Dominican_Republic
+Dominican Republic,10058,Ulises Heureaux,Blue Party,1889-02-27,1893-02-27,UNRATED,CENTRIST,Centre-left to centre-right (on the list of Dominican parties),https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Dominican_Republic
+Dominican Republic,10059,Ulises Heureaux,Blue Party,1893-02-27,1897-02-27,UNRATED,CENTRIST,Centre-left to centre-right (on the list of Dominican parties),https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Dominican_Republic
+Dominican Republic,10060,Ulises Heureaux,Blue Party,1897-02-27,1899-07-26,UNRATED,CENTRIST,Centre-left to centre-right (on the list of Dominican parties),https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Dominican_Republic
+Dominican Republic,10061,Wenceslao Figuereo,Blue Party,1899-07-26,1899-08-30,UNRATED,CENTRIST,Centre-left to centre-right (on the list of Dominican parties),https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Dominican_Republic
+Dominican Republic,10062,Horacio Vásquez,Red Party,1899-08-30,1899-11-15,UNRATED,RIGHT,Centre-right to right-wing,https://en.wikipedia.org/wiki/Red_Party_(Dominican_Republic)
+Dominican Republic,10063,Juan Isidro Jimenes,Blue Party,1899-11-15,1902-05-02,UNRATED,CENTRIST,Centre-left to centre-right (on the list of Dominican parties),https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Dominican_Republic
+Dominican Republic,10064,Horacio Vásquez,Red Party,1902-05-02,1903-04-23,UNRATED,RIGHT,Centre-right to right-wing,https://en.wikipedia.org/wiki/Red_Party_(Dominican_Republic)
+Dominican Republic,10065,Alejandro Woss y Gil,Blue Party,1903-04-23,1903-11-24,UNRATED,CENTRIST,Centre-left to centre-right (on the list of Dominican parties),https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Dominican_Republic
+Dominican Republic,10066,Carlos Felipe Morales Languasco,Red Party,1903-11-24,1905-12-25,UNRATED,RIGHT,Centre-right to right-wing,https://en.wikipedia.org/wiki/Red_Party_(Dominican_Republic)
+Dominican Republic,10068,Ramón Cáceres,Red Party,1905-12-29,1911-11-19,UNRATED,RIGHT,Centre-right to right-wing,https://en.wikipedia.org/wiki/Red_Party_(Dominican_Republic)
+Dominican Republic,10074,Juan Isidro Jimenes Pereyra,Blue Party,1914-12-05,1916-05-04,UNRATED,CENTRIST,Centre-left to centre-right (on the list of Dominican parties),https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Dominican_Republic
+Dominican Republic,10076,Horacio Vásquez,Red Party,1924-07-24,1930-03-03,UNRATED,RIGHT,Centre-right to right-wing,https://en.wikipedia.org/wiki/Red_Party_(Dominican_Republic)

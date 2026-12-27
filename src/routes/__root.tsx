@@ -5,31 +5,11 @@ import {
 	Outlet,
 	Scripts,
 } from "@tanstack/react-router";
-import { lazy } from "react";
 import { Toaster } from "sonner";
 
 const queryClient = new QueryClient();
 
 import appCss from "../styles.css?url";
-
-const DevTools = lazy(() =>
-	Promise.all([
-		import("@tanstack/react-devtools"),
-		import("@tanstack/react-router-devtools"),
-	]).then(([{ TanStackDevtools }, { TanStackRouterDevtoolsPanel }]) => ({
-		default: () => (
-			<TanStackDevtools
-				config={{ position: "bottom-right" }}
-				plugins={[
-					{
-						name: "Tanstack Router",
-						render: <TanStackRouterDevtoolsPanel />,
-					},
-				]}
-			/>
-		),
-	})),
-);
 
 export const Route = createRootRoute({
 	notFoundComponent: () => <p>Page not found</p>,
@@ -128,7 +108,6 @@ function RootDocument({ children }: { children: React.ReactNode }) {
 				/>
 				{children}
 				<Toaster richColors position="bottom-center" />
-				{import.meta.env.DEV && <DevTools />}
 				<Scripts />
 			</body>
 		</html>

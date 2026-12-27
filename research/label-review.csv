@@ -1,0 +1,115 @@
+id,name,changed,reason
+15081,Council of Ministers - Alix Didier Fils-Aimé,leaning: UNRATED; leaningSource: none; leaningSourceUrl: None,"The owner's decision: only his business background is documented, and the link was his predecessor's page"
+20000,Viceroyalty of New Granada,leftOffice: 28 November 1821,Panama stayed Spanish until 28 November 1821; it never joined the 1810 republic
+20003,Simón Bolívar - Gran Colombia,tookOffice: 28 November 1821,Panama joined Gran Colombia on 28 November 1821
+27000,Captaincy General of Venezuela,name: Captaincy General of Venezuela; tookOffice: 8 September 1777,V-Dem: Captaincy-General of Venezuela. Separated from New Granada on 8 September 1777
+27003,Captaincy General of Venezuela,name: Captaincy General of Venezuela; party: Kingdom of Spain; leaning: COLONIAL; leaningSource: none; leaningSourceUrl: None; rulerType: spanishColony; leftOffice: 7 August 1813,"V-Dem: Spanish reconquest, 1812-1813. Colombia's reconquest was already colonial"
+27074,Second Republic of Venezuela - Simón Bolívar,added,"V-Dem: Second Venezuelan republic, 1813-1814. Rated like Bolívar's other terms. The party line held a government or an event, not a party. Worded like other leaders without one"
+27075,Captaincy General of Venezuela,added,"V-Dem: Spanish reconquest, 1814-1819"
+6000,Captaincy General of Chile,name: Captaincy General of Chile,V-Dem: Captaincy General of Chile
+6018,Mariano Osorio,rulerType: spanishColony,"V-Dem: The Reconquista, 1814-1817. Spain governed Chile again"
+6019,Casimiro Marcó del Pont,rulerType: spanishColony,"V-Dem: The Reconquista, 1814-1817. Spain governed Chile again"
+25005,"Carlos Frederico Lecor - United Kingdom of Portugal, Brazil and the Algarves",rulerType: foreignOccupation,"Governed Uruguay for Portugal, then Brazil. V-Dem starts in 1825, so this links to Wikipedia"
+15005,Henri Christophe,leftOffice: 10 March 1807,"Elected president after Dessalines, then left to rule only the north. V-Dem follows the southern republic from 1807"
+15083,Alexandre Pétion,added,"The owner's decision: follow V-Dem, which lists him as head of state in 1807-1817. Changed the order of his time: ""seized commercial plantations from the rich gentry"" and gave the land to his supporters and the peasantry"
+15007,Jean-Pierre Boyer,tookOffice: 29 March 1818,V-Dem: head of state from 1818. He succeeded Pétion in the south and took the north in 1820
+25019,Fructuoso Rivera,leftOffice: 16 February 1843,The owner's decision: show whoever had more power. See Oribe
+25080,Manuel Oribe,added,"The owner's decision. He besieged Montevideo and governed the rest of the country (es.wikipedia.org/wiki/Gobierno_del_Cerrito). V-Dem lists Suárez, who held only the city. Rated like his first term"
+25020,Joaquín Suárez,tookOffice: 8 October 1851,His government held only Montevideo until the peace of 8 October 1851
+15041,Sténio Vincent,rulerType: usOccupation; leftOffice: 15 August 1934,V-Dem: US occupation of Haiti until 15 August 1934
+15082,Sténio Vincent,added,"The rest of his term, after the occupation"
+4000,Colonial Brazil,leftOffice: 16 December 1815,Brazil stopped being a colony when it became a kingdom on 16 December 1815
+4045,João VI,added,"The owner's decision. V-Dem: Kingdom of Brazil, 1815-1822. Rule: kings are right; his page notes ""his attachment to absolutism"""
+18054,Benito Juárez,leftOffice: 10 April 1864,The owner's decision: show whoever had more power. See Maximilian
+18090,Maximilian I,added,"V-Dem: head of state in 1864-1866. French troops held the capital and the major cities. Mix: installed by Conservatives and France, but ""sought to implement liberal policies, losing him his domestic conservative backers"""
+18091,Benito Juárez,added,"The rest of his presidency, after the empire fell. Same rating"
+1000,Viceroyalty of the Río de la Plata,name: Viceroyalty of the Río de la Plata,The United Provinces only began in 1810
+15002,French Saint-Domingue,name: French Saint-Domingue; party: French Empire,"The label said 'Vacant Presidency', but Haiti was a French colony with no presidency"
+26047,Captaincy General of Puerto Rico,name: Captaincy General of Puerto Rico,"Names the colony, like the other entries, not the office"
+18002,Second Regency,party: First Mexican Empire,"The second regency belonged to the first empire, not the second"
+18003,Agustín I,party: First Mexican Empire,Same wording as his entries in Central America
+9001,"United States Occupation - John R. Brooke, Leonard Wood","name: United States Occupation - John R. Brooke, Leonard Wood; party: United States Government","Brooke was the governor, not the party"
+10075,United States Occupation of the Dominican Republic,party: United States Government,Same wording as the occupation of Cuba
+10020,Felipe Ribero y Lemoine,party: Royal Governor,"Spanish governor, worded like Chile's"
+9008,Gerardo Machado,party: Liberal Party; leaning: RIGHT; leaningSource: wikipedia; leaningSourceUrl: https://en.wikipedia.org/wiki/Liberal_Party_of_Cuba,Elected as the leader of the Liberal Party
+9003,William H. Taft,leaning: CENTRIST; leaningSource: wikipedia; leaningSourceUrl: https://en.wikipedia.org/wiki/Second_Occupation_of_Cuba,"Rule: US officials follow the president, Theodore Roosevelt, like Magoon"
+15018,Jean-Nicolas Nissage Saget,leaning: LEFT; leaningSource: wikipedia; leaningSourceUrl: https://fr.wikipedia.org/wiki/Nissage_Saget,"His own page calls this presidency progressive, and already rates his 1867 term"
+19032,Norberto Ramírez,leaning: CENTRIST; leaningSource: wikipedia; leaningSourceUrl: https://en.wikipedia.org/wiki/Norberto_Ram%C3%ADrez,Same person and page as his term in El Salvador
+16016,José María Guerrero,party: Independent; leaning: CENTRIST; leaningSource: wikipedia; leaningSourceUrl: https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Guerrero_de_Arcos,Same person as Nicaragua's centrist president of 1847-1849
+1026,Vicente López y Planes - United Provinces of the Rio de la Plata,party: Independent; leaning: CENTRIST; leaningSource: wikipedia; leaningSourceUrl: https://es.wikipedia.org/wiki/Vicente_L%C3%B3pez_y_Planes,Same person and page as his 1852 term. He replaced the Unitarian president
+27018,Pedro Gual Escandón,party: Conservative Party; leaning: RIGHT; leaningSource: wikipedia; leaningSourceUrl: https://en.wikipedia.org/wiki/Pedro_Gual_Escand%C3%B3n,His own page: Conservative Centralist party
+27020,Pedro Gual Escandón,party: Conservative Party; leaning: RIGHT; leaningSource: wikipedia; leaningSourceUrl: https://en.wikipedia.org/wiki/Pedro_Gual_Escand%C3%B3n,His own page: Conservative Centralist party
+27022,Pedro Gual Escandón,party: Conservative Party; leaning: RIGHT; leaningSource: wikipedia; leaningSourceUrl: https://en.wikipedia.org/wiki/Pedro_Gual_Escand%C3%B3n,His own page: Conservative Centralist party
+27021,Manuel Felipe de Tovar,party: Conservative Party; leaning: RIGHT; leaningSource: wikipedia; leaningSourceUrl: https://es.wikipedia.org/wiki/Manuel_Felipe_de_Tovar,His own page: member of the Conservative Party
+1025,No Leader,leaning: UNRATED; leaningSource: none; leaningSourceUrl: None,"No leader to rate, so No Data like other unrated entries"
+10009,No Leader,leaning: UNRATED; leaningSource: none; leaningSourceUrl: None,"No leader to rate, so No Data like other unrated entries"
+25999,Articles of Confederation,leaning: UNRATED; leaningSource: none; leaningSourceUrl: None,"No leader to rate, so No Data like other unrated entries"
+1001,Cornelio Saavedra - United Provinces of the Rio de la Plata,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+1002,Domingo Matheu - United Provinces of the Rio de la Plata,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+1003,"First Triumvirate - Feliciano Chiclana, Manuel de Sarratea, Juan José Paso, Juan Martín de Pueyrredón - United Provinces of the Rio de la Plata",party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+1004,"Second Triumvirate - Nicolás Rodríguez Peña, Antonio Álvarez Jonte, Juan José Paso, Gervasio Antonio de Posadas, Juan Larrea - United Provinces of the Rio de la Plata",party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+1005,Gervasio Antonio de Posadas - United Provinces of the Rio de la Plata,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+1006,Carlos María de Alvear - United Provinces of the Rio de la Plata,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+1007,"Junta of Observation - José de San Martín, Matías de Irigoyen, Manuel de Sarratea - United Provinces of the Rio de la Plata",party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+1008,José Rondeau - United Provinces of the Rio de la Plata,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+1009,Ignacio Álvarez Thomas - United Provinces of the Rio de la Plata,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+1010,Antonio González de Balcarce - United Provinces of the Rio de la Plata,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+1011,Juan Martín de Pueyrredón - United Provinces of the Rio de la Plata,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+1012,José Rondeau - United Provinces of the Rio de la Plata,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+1013,Juan Pedro Aguirre - United Provinces of the Rio de la Plata,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+1014,Matías de Irigoyen - United Provinces of the Rio de la Plata,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+1015,Manuel de Sarratea - United Provinces of the Rio de la Plata,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+1016,Juan Ramón Balcarce - United Provinces of the Rio de la Plata,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+1017,Manuel de Sarratea - United Provinces of the Rio de la Plata,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+1018,Ildefonso Ramos Mexía - United Provinces of the Rio de la Plata,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+1019,Ildefonso Ramos Mexía and Miguel Estanislao Soler - United Provinces of the Rio de la Plata,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+1020,Miguel Estanislao Soler - United Provinces of the Rio de la Plata,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+1021,Manuel Dorrego - United Provinces of the Rio de la Plata,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+1022,Martín Rodríguez - United Provinces of the Rio de la Plata,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+1023,Juan Gregorio de las Heras - United Provinces of the Rio de la Plata,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+6001,Mateo de Toro y Zambrano,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+6002,Juan Martínez de Rozas,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+6003,Fernando Márquez de la Plata,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+6004,Juan Antonio Ovalle,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+6005,Martín Calvo Encalada,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+6006,Juan Enrique Rosales,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+6007,José Miguel Carrera,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+6008,José Santiago Portales y Larraín,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+6009,Pedro José Prado Jaraquemada,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+6010,José Miguel Carrera,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+6011,Juan José Carrera,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+6012,Francisco Antonio Pérez,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+6013,José Miguel Infante,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+6014,Agustín Eyzaguirre,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+6015,Antonio José de Irisarri,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+6016,Francisco de la Lastra,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+6017,José Miguel Carrera,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+6020,Bernardo O'Higgins,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+6021,Agustín Eyzaguirre,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+6022,Ramón Freire,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+21002,Fulgencio Yegros,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+21003,José Gaspar Rodríguez de Francia,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+21004,Fulgencio Yegros,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+21005,José Gaspar Rodríguez de Francia,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+21006,Manuel Antonio Ortiz,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+21007,Triumvirate,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+21008,Mariano Roque Alonso,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+21009,Carlos Antonio López & Mariano Roque Alonso,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+22038,Antonio Arenas,party: Independent,"The party line held the office, not a party. Worded like other leaders without one"
+18004,Provisional Government of Mexico,party: Independent,"The party line held a government or an event, not a party. Worded like other leaders without one"
+12094,Revolutionary Council of Government,party: Independent,"The party line held a government or an event, not a party. Worded like other leaders without one"
+12097,Junta of Government,party: Independent,"The party line held a government or an event, not a party. Worded like other leaders without one"
+12098,Civic-Military Directory,party: Independent,"The party line held a government or an event, not a party. Worded like other leaders without one"
+16045,Council of Ministers,party: Independent,"The party line held a government or an event, not a party. Worded like other leaders without one"
+27001,Cristóbal Mendoza,party: Independent,"The party line held a government or an event, not a party. Worded like other leaders without one"
+27002,Francisco Espejo,party: Independent,"The party line held a government or an event, not a party. Worded like other leaders without one"
+11043,First Provisional Government,party: Independent,"The party line held a government or an event, not a party. Worded like other leaders without one"
+11044,Second Provisional Government,party: Independent,"The party line held a government or an event, not a party. Worded like other leaders without one"
+22002,"Supreme Governing Junta - José de La Mar, Felipe Antonio Alvarado, Manuel Salazar y Baquíjano",party: Independent,"The party line held a government or an event, not a party. Worded like other leaders without one"
+3033,Government Junta,party: Independent,"The party line held a government or an event, not a party. Worded like other leaders without one"
+4016,"Augusto Tasso Fragoso, Isaías de Noronha, João de Deus Mena Barreto",party: Independent,"The party line held a government or an event, not a party. Worded like other leaders without one"
+4032,"Augusto Hamann Rademaker Grünewald, Aurélio de Lira Tavares, Márcio Melo",party: Independent,"The party line held a government or an event, not a party. Worded like other leaders without one"
+25063,National Council of Government,party: Independent,"The party line held a government or an event, not a party. Worded like other leaders without one"
+20001,,removed,Panama was not part of this republic
+20002,,removed,"Merged into the colonial entry, which now runs to 1821"
+15006,,removed,"Henry I, king of the north only. The owner's decision: follow V-Dem, which lists the southern republic's presidents"

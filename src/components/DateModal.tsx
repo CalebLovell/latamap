@@ -155,7 +155,7 @@ export const DateModal = () => {
 										search: (prev) => ({ ...prev, dateModal: false }),
 									})
 								}
-								className="flex items-center rounded bg-gray-800 px-6 py-2.5 text-xs leading-tight font-medium text-white uppercase transition duration-150 ease-in-out hover:scale-105 hover:bg-gray-900 focus:border-gray-800 focus:ring-2 focus:ring-gray-800 focus:ring-offset-2 focus:outline-none active:bg-gray-800"
+								className="flex items-center rounded bg-blue-900 px-6 py-2.5 text-xs leading-tight font-medium text-white uppercase transition duration-150 ease-in-out hover:scale-105 hover:bg-blue-800 focus:border-blue-900 focus:ring-2 focus:ring-blue-900 focus:ring-offset-2 focus:outline-none active:bg-blue-950"
 							>
 								Close
 							</button>

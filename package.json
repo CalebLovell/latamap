@@ -22,6 +22,14 @@
     "db:seed": "dotenv -e .env -- prisma db seed",
     "db:reset": "dotenv -e .env -- prisma migrate reset --force",
     "db:repopulate": "npm run db:reset && npm run db:seed",
+    "db:dev": "dotenv -e .env -- prisma dev -n latamap -d",
+    "db:dev:stop": "dotenv -e .env -- prisma dev stop latamap",
+    "db:migrate:prod": "dotenv -e .env.prod -- prisma migrate deploy",
+    "db:seed:prod": "dotenv -e .env.prod -- prisma db seed",
+    "db:status:prod": "dotenv -e .env.prod -- prisma migrate status",
+    "db:backup:prod": "dotenv -e .env.prod -- tsx prisma/backup.ts save",
+    "db:restore:prod": "dotenv -e .env.prod -- tsx prisma/backup.ts restore",
+    "db:studio:prod": "dotenv -e .env.prod -- prisma studio",
     "prepare": "husky"
   },
   "dependencies": {
@@ -31,10 +39,8 @@
     "@prisma/client": "^7.10.1",
     "@t3-oss/env-core": "^0.13.8",
     "@tailwindcss/vite": "^4.3.5",
-    "@tanstack/react-devtools": "^0.10.17",
     "@tanstack/react-query": "^5.107.1",
     "@tanstack/react-router": "^1.170.46",
-    "@tanstack/react-router-devtools": "^1.167.2",
     "@tanstack/react-router-ssr-query": "^1.167.3",
     "@tanstack/react-start": "^1.169.4",
     "@tanstack/router-plugin": "^1.168.48",
@@ -56,7 +62,6 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.12",
     "@playwright/test": "^1.58.2",
-    "@tanstack/devtools-vite": "^0.8.6",
     "@testing-library/dom": "^10.4.0",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.2.0",

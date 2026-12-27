@@ -3,6 +3,7 @@ import * as d3 from "d3";
 import * as React from "react";
 import { Borders } from "~/components/Borders";
 import { Country } from "~/components/Country";
+import { RegimePatterns } from "~/components/RegimePatterns";
 import {
 	adjustCentroids,
 	laTopoJson,
@@ -10,13 +11,13 @@ import {
 	mapWidth,
 	path,
 } from "~/data/map";
-import { getLeadersByDate } from "~/data/types";
+import { getGovernment, getLeadersByDate } from "~/data/types";
 import { parseDateParam } from "~/routes/index";
 
 const route = getRouteApi("/");
 
 export const Latamap = () => {
-	const { leaders } = route.useLoaderData();
+	const { leaders, regimePeriods } = route.useLoaderData();
 	const { date: dateParam } = route.useSearch();
 	const date = parseDateParam(dateParam);
 	const leadersByDate = getLeadersByDate(leaders, date);
@@ -138,6 +139,7 @@ export const Latamap = () => {
 			style={{ cursor: "grab" }}
 		>
 			<title>Pan or click to reset</title>
+			<RegimePatterns />
 			<g ref={gRef}>
 				{laTopoJson.features.map((feature) => {
 					const name = feature.properties?.ADMIN;
@@ -150,6 +152,9 @@ export const Latamap = () => {
 							feature={feature}
 							centroid={centroid}
 							leader={leader}
+							governmentType={
+								getGovernment(regimePeriods, name, date, leader).type
+							}
 							onSelect={() => panTo(geoCentroid)}
 							onDeselect={unzoom}
 						/>

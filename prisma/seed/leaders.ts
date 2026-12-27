@@ -22,7 +22,7 @@ import { panama } from './panama';
 import { paraguay } from './paraguay';
 import { peru } from './peru';
 // import { suriname } from './suriname';
-import { trinidadAndTobago } from './trinidad-and-tobago';
+// import { trinidadAndTobago } from './trinidad-and-tobago';
 import { uruguay } from './uruguay';
 import { puertoRico, usa } from './usa';
 import { venezuela } from './venezuela';
@@ -90,6 +90,6 @@ export const leaders = [
 	// ...jamaica,
 	...haiti,
 	...dominicanRepublic,
-	...trinidadAndTobago,
+	// ...trinidadAndTobago,
 	...puertoRico,
 ];

@@ -5,11 +5,9 @@ import {
 	TransitionChild,
 } from "@headlessui/react";
 import {
-	ArrowPathRoundedSquareIcon,
 	BookOpenIcon,
 	CalendarIcon,
 	ChatBubbleLeftEllipsisIcon,
-	ClockIcon,
 	ExclamationTriangleIcon,
 	KeyIcon,
 	SwatchIcon,
@@ -90,17 +88,21 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 		},
 	];
 
-	const formattedLastUpdated = `Data last updated on ${format(lastUpdated, `MMM do, yyyy`)}`;
-	const formattedMostRecentLeader = `Newest officeholder: ${
-		mostRecentLeader
-			? `${mostRecentLeader.name}, ${mostRecentLeader.Country.name}`
-			: `Unknown`
-	}`;
-	const formattedTookOffice = `Took office: ${
-		mostRecentLeader
-			? format(toCalendarDate(mostRecentLeader.tookOffice), `MMM do, yyyy`)
-			: `Unknown`
-	}`;
+	const latestData = [
+		{ label: `Last updated`, value: format(lastUpdated, `MMM do, yyyy`) },
+		{
+			label: `Newest leader`,
+			value: mostRecentLeader
+				? `${mostRecentLeader.name}, ${mostRecentLeader.Country.name}`
+				: `Unknown`,
+		},
+		{
+			label: `Took office`,
+			value: mostRecentLeader
+				? format(toCalendarDate(mostRecentLeader.tookOffice), `MMM do, yyyy`)
+				: `Unknown`,
+		},
+	];
 
 	return (
 		<Transition show={menu}>
@@ -154,7 +156,7 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 									>
 										<p className="mr-2 font-semibold">Close</p>
 										<XMarkIcon
-											className="h-6 w-6 text-red-600"
+											className="h-6 w-6 text-blue-900"
 											aria-hidden="true"
 										/>
 									</button>
@@ -265,25 +267,18 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 											</React.Fragment>
 										))}
 									</div>
-									<div className="flex flex-col justify-center pt-2">
-										<div className="flex items-center justify-center space-x-1 pt-2">
-											<ArrowPathRoundedSquareIcon className="h-3.5 w-3.5 text-gray-900" />
-											<p className="text-center text-xs font-semibold text-gray-900 italic">
-												{formattedLastUpdated}
-											</p>
+									<div>
+										<div className="my-2 text-xs leading-6 font-semibold text-gray-900">
+											Latest Data
 										</div>
-										<div className="flex items-center justify-center space-x-1 pt-2">
-											<ClockIcon className="h-3.5 w-3.5 text-gray-900" />
-											<p className="text-center text-xs font-semibold text-gray-900 italic">
-												{formattedMostRecentLeader}
-											</p>
-										</div>
-										<div className="flex items-center justify-center space-x-1 pt-2">
-											<CalendarIcon className="h-3.5 w-3.5 text-gray-900" />
-											<p className="text-center text-xs font-semibold text-gray-900 italic">
-												{formattedTookOffice}
-											</p>
-										</div>
+										<dl className="space-y-1 text-sm">
+											{latestData.map(({ label, value }) => (
+												<div key={label} className="flex justify-between gap-4">
+													<dt className="shrink-0 text-gray-600">{label}</dt>
+													<dd className="text-right text-gray-900">{value}</dd>
+												</div>
+											))}
+										</dl>
 										<div className="flex items-center justify-center space-x-2 pt-2">
 											{socials.map((x) => (
 												<a

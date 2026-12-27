@@ -47,6 +47,11 @@ export { Prisma }
  */
 export type Country = Prisma.CountryModel
 /**
+ * Model RegimePeriod
+ * A run of years a country held one regime type (LIED, coded per year).
+ */
+export type RegimePeriod = Prisma.RegimePeriodModel
+/**
  * Model Leader
  * 
  */
