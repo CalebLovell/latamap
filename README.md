@@ -1,3 +1,5 @@
+> **Legacy version.** This branch keeps the original Remix app that ran latamap.com until February 2026. The current site is on [`main`](https://github.com/CalebLovell/latamap).
+
 # Latin American Political History Map
 
 This project is a visual timeline of the political history of Latin America.
