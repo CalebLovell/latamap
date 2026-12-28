@@ -65,7 +65,7 @@ for (const name of [
 for (const address of ["https://latamap.com/", "http://www.latamap.com/"]) {
 	report(
 		`${address} forwards`,
-		!(await fetch(address)).url.startsWith(ORIGIN) &&
+		new URL((await fetch(address)).url).origin !== ORIGIN &&
 			"doesn't lead to the site",
 	);
 }
