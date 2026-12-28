@@ -10,8 +10,8 @@
 	font-family: 'Inter';
 	font-style: normal;
 	font-weight: 100 900;
-	font-display: block;
-	src: url(/fonts/inter-var.ttf) format('truetype');
+	font-display: swap;
+	src: url(/fonts/inter.woff2) format('woff2');
 }
 
 button {

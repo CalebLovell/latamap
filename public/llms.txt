@@ -1,0 +1,20 @@
+# Latamap
+
+> An interactive map of who governed Latin America on any day from 1789 to today, and whether they were on the left, in the center or on the right. It also shows how each country was governed: as a democracy, as an autocracy or by a foreign power.
+
+Made by [Caleb Lovell](https://www.caleblovell.com/). Leanings and government types come from published datasets where possible, and each one links to its source. Reducing leaders to one left-right axis is a simplification, so treat the map as a quick reference rather than an authority.
+
+## Pages
+
+- [English](https://www.latamap.com/)
+- [Spanish](https://www.latamap.com/es)
+- [Portuguese](https://www.latamap.com/pt)
+
+## Links to a date and country
+
+Add `date` (YYYY-MM-DD) and `country` (its English name) to any of the pages, for example [Brazil on June 1, 1970](https://www.latamap.com/?date=1970-06-01&country=Brazil).
+
+## More
+
+- [How the map was built](https://www.caleblovell.com/blog/building-latamap-website)
+- [GitHub repository](https://github.com/CalebLovell/latamap)

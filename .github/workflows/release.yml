@@ -1,0 +1,26 @@
+name: Release
+
+# Writes a version number and release notes from the commit messages: "fix:" and "feat:" make a release, "chore:" doesn't
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency: release
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npx --yes semantic-release@25
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

@@ -29,8 +29,11 @@ export const getLocale = (param: string | undefined): Locale =>
 export const localeParam = (locale: Locale) =>
 	locale === defaultLocale ? undefined : locale;
 
+/** Without "www." visitors get redirected here. */
+export const siteUrl = `https://www.latamap.com`;
+
 export const localeUrl = (locale: Locale) =>
-	`https://latamap.com/${localeParam(locale) ?? ``}`;
+	`${siteUrl}/${localeParam(locale) ?? ``}`;
 
 const storageKey = `latamap-language`;
 

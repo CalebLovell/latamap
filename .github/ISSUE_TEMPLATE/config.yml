@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Send feedback without a GitHub account
+    url: https://www.latamap.com/?feedbackModal=true
+    about: Questions, ideas, or anything private.

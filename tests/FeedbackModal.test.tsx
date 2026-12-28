@@ -1,5 +1,10 @@
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import {
+	cleanup,
+	fireEvent,
+	render,
+	screen,
+	waitFor,
+} from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 
 const navigateMock = vi.fn();
@@ -17,6 +22,7 @@ vi.mock("~/data/sendFeedback", () => ({
 }));
 
 vi.mock("sonner", () => ({
+	Toaster: () => null,
 	toast: { success: vi.fn(), error: vi.fn() },
 }));
 
@@ -30,12 +36,7 @@ afterEach(() => {
 });
 
 function renderModal() {
-	const queryClient = new QueryClient();
-	return render(
-		<QueryClientProvider client={queryClient}>
-			<FeedbackModal />
-		</QueryClientProvider>,
-	);
+	return render(<FeedbackModal />);
 }
 
 describe("FeedbackModal", () => {
@@ -43,9 +44,12 @@ describe("FeedbackModal", () => {
 		sendFeedbackMock.mockResolvedValueOnce({ success: true });
 		renderModal();
 
-		fireEvent.change(screen.getByPlaceholderText("Type your feedback here..."), {
-			target: { value: "  Great map!  " },
-		});
+		fireEvent.change(
+			screen.getByPlaceholderText("Type your feedback here..."),
+			{
+				target: { value: "  Great map!  " },
+			},
+		);
 		fireEvent.change(screen.getByPlaceholderText("Your email (optional)"), {
 			target: { value: "  me@example.com  " },
 		});
@@ -53,7 +57,7 @@ describe("FeedbackModal", () => {
 
 		await waitFor(() =>
 			expect(sendFeedbackMock).toHaveBeenCalledWith({
-				data: { message: "Great map!", email: "me@example.com" },
+				data: { message: "Great map!", email: "me@example.com", website: "" },
 			}),
 		);
 	});
@@ -62,14 +66,17 @@ describe("FeedbackModal", () => {
 		sendFeedbackMock.mockResolvedValueOnce({ success: true });
 		renderModal();
 
-		fireEvent.change(screen.getByPlaceholderText("Type your feedback here..."), {
-			target: { value: "No email here" },
-		});
+		fireEvent.change(
+			screen.getByPlaceholderText("Type your feedback here..."),
+			{
+				target: { value: "No email here" },
+			},
+		);
 		fireEvent.click(screen.getByRole("button", { name: /submit/i }));
 
 		await waitFor(() =>
 			expect(sendFeedbackMock).toHaveBeenCalledWith({
-				data: { message: "No email here", email: "" },
+				data: { message: "No email here", email: "", website: "" },
 			}),
 		);
 	});
@@ -86,9 +93,12 @@ describe("FeedbackModal", () => {
 		const confirmSpy = vi.spyOn(window, "confirm").mockReturnValue(false);
 		renderModal();
 
-		fireEvent.change(screen.getByPlaceholderText("Type your feedback here..."), {
-			target: { value: "Don't lose this" },
-		});
+		fireEvent.change(
+			screen.getByPlaceholderText("Type your feedback here..."),
+			{
+				target: { value: "Don't lose this" },
+			},
+		);
 		fireEvent.click(screen.getByRole("button", { name: /close/i }));
 
 		expect(confirmSpy).toHaveBeenCalledWith("Discard your feedback?");
@@ -99,9 +109,12 @@ describe("FeedbackModal", () => {
 		vi.spyOn(window, "confirm").mockReturnValue(true);
 		renderModal();
 
-		fireEvent.change(screen.getByPlaceholderText("Type your feedback here..."), {
-			target: { value: "Discard me" },
-		});
+		fireEvent.change(
+			screen.getByPlaceholderText("Type your feedback here..."),
+			{
+				target: { value: "Discard me" },
+			},
+		);
 		fireEvent.click(screen.getByRole("button", { name: /close/i }));
 
 		expect(navigateMock).toHaveBeenCalledTimes(1);
@@ -109,12 +122,17 @@ describe("FeedbackModal", () => {
 
 	it("shows an error toast and keeps the modal open when submission fails", async () => {
 		const { toast } = await import("sonner");
-		sendFeedbackMock.mockRejectedValueOnce(new Error("Failed to send feedback"));
+		sendFeedbackMock.mockRejectedValueOnce(
+			new Error("Failed to send feedback"),
+		);
 		renderModal();
 
-		fireEvent.change(screen.getByPlaceholderText("Type your feedback here..."), {
-			target: { value: "This will fail" },
-		});
+		fireEvent.change(
+			screen.getByPlaceholderText("Type your feedback here..."),
+			{
+				target: { value: "This will fail" },
+			},
+		);
 		fireEvent.click(screen.getByRole("button", { name: /submit/i }));
 
 		await waitFor(() => expect(toast.error).toHaveBeenCalled());

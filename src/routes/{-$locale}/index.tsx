@@ -6,15 +6,11 @@ import {
 } from "@tanstack/react-router";
 import { SpeedInsights } from "@vercel/speed-insights/react";
 import { DataPanel } from "~/components/DataPanel";
-import { DateModal } from "~/components/DateModal";
-import { DisclaimerModal } from "~/components/DisclaimerModal";
-import { EventList } from "~/components/EventList";
 import { FeedbackButton } from "~/components/FeedbackButton";
-import { FeedbackModal } from "~/components/FeedbackModal";
 import { Header } from "~/components/Header";
 import { Key } from "~/components/Key";
 import { Latamap } from "~/components/Latamap";
-import { Sidebar } from "~/components/Sidebar";
+import { LazyPanels } from "~/components/LazyPanels";
 import { Timeline } from "~/components/Timeline";
 import { UpdateCard } from "~/components/UpdateCard";
 import { fetchData } from "~/data/fetchData";
@@ -105,7 +101,7 @@ export const Route = createFileRoute("/{-$locale}/")({
 				{ property: "og:locale", content: ogLocales[locale] },
 				{ name: "twitter:title", content: m.siteTitle },
 				{ name: "twitter:description", content: m.siteDescription },
-				{ name: "twitter:image:alt", content: m.screenshotAlt },
+				{ name: "twitter:image:alt", content: m.socialImageAlt },
 			],
 			links: [
 				{ rel: "canonical", href: localeUrl(locale) },
@@ -146,17 +142,13 @@ function App() {
 					</div>
 					<Timeline />
 				</main>
-				<EventList />
-				<Sidebar
-					lastUpdated={new Date(lastUpdated)}
-					mostRecentLeader={mostRecentLeader}
-				/>
 			</div>
 			<FeedbackButton />
 			<UpdateCard />
-			<DateModal />
-			<DisclaimerModal />
-			<FeedbackModal />
+			<LazyPanels
+				lastUpdated={new Date(lastUpdated)}
+				mostRecentLeader={mostRecentLeader}
+			/>
 			<SpeedInsights />
 		</LocaleProvider>
 	);

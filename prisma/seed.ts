@@ -1,8 +1,8 @@
-import { all } from '@prisma/orm-postgres/orm-client';
+import { all } from "@prisma/orm-postgres/orm-client";
 
-import { db } from '../src/db';
-import { countries, createdAt, leaders, parseSeedDate } from './seed/leaders';
-import { regimePeriods } from './seed/regimes';
+import { db } from "../src/db";
+import { countries, createdAt, leaders, parseSeedDate } from "./seed/leaders";
+import { regimePeriods } from "./seed/regimes";
 
 async function main() {
 	const { Country, Leader } = db.orm.public;
@@ -17,7 +17,18 @@ async function main() {
 	console.log({ seededCountries });
 
 	const upsertLeaderPromises = leaders.map(
-		({ id, countryId, name, party, leaning, leaningSource, leaningSourceUrl, rulerType, tookOffice, leftOffice }) => {
+		({
+			id,
+			countryId,
+			name,
+			party,
+			leaning,
+			leaningSource,
+			leaningSourceUrl,
+			rulerType,
+			tookOffice,
+			leftOffice,
+		}) => {
 			const data = {
 				countryId,
 				name,
@@ -36,13 +47,17 @@ async function main() {
 		},
 	);
 	// Upserting never removes entries dropped from the seed files, and they would overlap their replacements.
-	const dropped = Leader.where(({ id }) => id.notIn(leaders.map((leader) => leader.id)));
+	const dropped = Leader.where(({ id }) =>
+		id.notIn(leaders.map((leader) => leader.id)),
+	);
 	const removedLeaders = await dropped
-		.select('id', 'name')
+		.select("id", "name")
 		.orderBy(({ id }) => id.asc())
 		.all();
 	await dropped.deleteAll();
-	console.log({ removedLeaders: removedLeaders.map(({ id, name }) => `${id} ${name}`) });
+	console.log({
+		removedLeaders: removedLeaders.map(({ id, name }) => `${id} ${name}`),
+	});
 
 	const seededLeaders = await Promise.all(upsertLeaderPromises);
 	console.log({ seededLeaders: seededLeaders.length });
@@ -56,7 +71,7 @@ async function main() {
 }
 
 main()
-	.catch(e => {
+	.catch((e) => {
 		console.error(e);
 		process.exit(1);
 	})

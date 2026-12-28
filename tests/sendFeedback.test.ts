@@ -9,9 +9,9 @@ const feedbackSchema = z.object({
 const mockSend = vi.fn();
 
 vi.mock("resend", () => ({
-	Resend: vi.fn().mockImplementation(function () {
-		return { emails: { send: mockSend } };
-	}),
+	Resend: class {
+		emails = { send: mockSend };
+	},
 }));
 
 vi.mock("~/env", () => ({
@@ -135,6 +135,18 @@ describe("sendFeedback", () => {
 				subject: "Latamap Feedback",
 				text: "Test feedback",
 			});
+		});
+
+		it("drops messages from bots, which fill in the hidden field", async () => {
+			mockSend.mockClear();
+			const { sendFeedback } = await import("~/data/sendFeedback");
+
+			const result = await sendFeedback({
+				data: { message: "Buy now", website: "https://example.com" },
+			});
+
+			expect(result).toEqual({ success: true });
+			expect(mockSend).not.toHaveBeenCalled();
 		});
 
 		it("throws when Resend returns an error", async () => {

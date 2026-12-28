@@ -16,7 +16,6 @@ env:
   # Throwaway values: tests use the service database and never send email
   DATABASE_URL: postgresql://postgres:postgres@localhost:5432/latamap
   RESEND_API_KEY: re_dummy
-  HUSKY: 0
 
 jobs:
   checks:
@@ -38,31 +37,7 @@ jobs:
       - run: npm run build
 
   e2e:
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    services:
-      postgres:
-        image: postgres:17
-        env:
-          POSTGRES_PASSWORD: postgres
-          POSTGRES_DB: latamap
-        ports: ["5432:5432"]
-        options: >-
-          --health-cmd pg_isready
-          --health-interval 5s
-          --health-timeout 5s
-          --health-retries 10
-    steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
-        with:
-          node-version: 22
-          cache: npm
-      - run: npm ci
-      - run: npx playwright install --with-deps chromium
-      - run: npx prisma db migrate
-      - run: npx tsx prisma/seed.ts
-      - run: npm run test:e2e
+    uses: ./.github/workflows/e2e.yml
 
   # Merges Dependabot's minor and patch npm updates once every check passes.
   # Majors and GitHub Actions updates stay open for review.

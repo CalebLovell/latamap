@@ -1,16 +1,16 @@
 import { describe, expect, it } from "vitest";
-import { createMockLeader } from "./factories";
 import {
+	getGovernment,
 	getLeadersByDate,
 	getLeaningColors,
-	getGovernment,
 	getRegimeByDate,
 	governmentTypes,
-	regimeTypes,
-	regimes,
 	leaningLabels,
 	leanings,
+	regimes,
+	regimeTypes,
 } from "~/data/types";
+import { createMockLeader } from "./factories";
 
 describe("getLeadersByDate", () => {
 	it("returns leaders in office on the given date", () => {
@@ -138,9 +138,7 @@ describe("constants", () => {
 
 	it("leaningLabels has a label for every leaning value", () => {
 		for (const value of Object.values(leanings)) {
-			expect(
-				leaningLabels[value as keyof typeof leaningLabels],
-			).toBeDefined();
+			expect(leaningLabels[value as keyof typeof leaningLabels]).toBeDefined();
 		}
 	});
 });
@@ -163,7 +161,11 @@ describe("getGovernment", () => {
 		);
 
 	it("shows a colony or occupation as foreign rule, whatever LIED says", () => {
-		for (const regime of [undefined, regimes.NON_ELECTORAL_AUTOCRACY, regimes.MALE_DEMOCRACY]) {
+		for (const regime of [
+			undefined,
+			regimes.NON_ELECTORAL_AUTOCRACY,
+			regimes.MALE_DEMOCRACY,
+		]) {
 			expect(government(regime, "spanishColony")).toMatchObject({
 				type: "foreignRule",
 				label: "Foreign Rule",
@@ -180,28 +182,41 @@ describe("getGovernment", () => {
 			rulerType: "spanishColony",
 			leaning: leanings.COLONIAL,
 		});
-		expect(getGovernment([], "Cuba", new Date(1850, 5, 1), leader)).toMatchObject({
+		expect(
+			getGovernment([], "Cuba", new Date(1850, 5, 1), leader),
+		).toMatchObject({
 			type: "foreignRule",
 			label: "Foreign Rule",
 		});
 	});
 
 	it("uses the key's words, also for military rulers and kings", () => {
-		expect(government(regimes.ONE_PARTY_AUTOCRACY, null).label).toBe("Closed Autocracy");
+		expect(government(regimes.ONE_PARTY_AUTOCRACY, null).label).toBe(
+			"Closed Autocracy",
+		);
 		expect(government(regimes.MULTI_PARTY_AUTOCRACY, "military").label).toBe(
 			"Autocracy",
 		);
-		expect(government(regimes.NON_ELECTORAL_AUTOCRACY, "monarchy").label).toBe("Closed Autocracy");
+		expect(government(regimes.NON_ELECTORAL_AUTOCRACY, "monarchy").label).toBe(
+			"Closed Autocracy",
+		);
 		expect(government(regimes.FULL_DEMOCRACY, null).label).toBe("Democracy");
 	});
 
 	it("shows No Data with neither", () => {
-		expect(government(undefined, null)).toMatchObject({ type: undefined, label: "No Data" });
+		expect(government(undefined, null)).toMatchObject({
+			type: undefined,
+			label: "No Data",
+		});
 	});
 });
 
 describe("getRegimeByDate", () => {
-	const period = (regime: number, startYear: number, endYear: number | null) => ({
+	const period = (
+		regime: number,
+		startYear: number,
+		endYear: number | null,
+	) => ({
 		regime,
 		startYear,
 		endYear,
@@ -212,12 +227,18 @@ describe("getRegimeByDate", () => {
 	const periods = [period(2, 1959, 2001), period(1, 2002, null)];
 
 	it("finds the period containing the date's year", () => {
-		expect(getRegimeByDate(periods, "Venezuela", new Date(2001, 11, 31))?.regime).toBe(2);
-		expect(getRegimeByDate(periods, "Venezuela", new Date(2002, 0, 1))?.regime).toBe(1);
+		expect(
+			getRegimeByDate(periods, "Venezuela", new Date(2001, 11, 31))?.regime,
+		).toBe(2);
+		expect(
+			getRegimeByDate(periods, "Venezuela", new Date(2002, 0, 1))?.regime,
+		).toBe(1);
 	});
 
 	it("treats a null end year as still current", () => {
-		expect(getRegimeByDate(periods, "Venezuela", new Date(2026, 5, 1))?.regime).toBe(1);
+		expect(
+			getRegimeByDate(periods, "Venezuela", new Date(2026, 5, 1))?.regime,
+		).toBe(1);
 	});
 
 	describe("in a year the rating changed", () => {
@@ -227,7 +248,12 @@ describe("getRegimeByDate", () => {
 			period(6, 1989, 1989),
 			period(7, 1990, null),
 		];
-		const regimeOf = (year: number, took: number, left: number, rulerType: string | null = null) =>
+		const regimeOf = (
+			year: number,
+			took: number,
+			left: number,
+			rulerType: string | null = null,
+		) =>
 			getRegimeByDate(
 				chile,
 				"Venezuela",
@@ -267,7 +293,11 @@ describe("getRegimeByDate", () => {
 	});
 
 	it("returns undefined outside coverage or for other countries", () => {
-		expect(getRegimeByDate(periods, "Venezuela", new Date(1900, 0, 1))).toBeUndefined();
-		expect(getRegimeByDate(periods, "Chile", new Date(2010, 0, 1))).toBeUndefined();
+		expect(
+			getRegimeByDate(periods, "Venezuela", new Date(1900, 0, 1)),
+		).toBeUndefined();
+		expect(
+			getRegimeByDate(periods, "Chile", new Date(2010, 0, 1)),
+		).toBeUndefined();
 	});
 });

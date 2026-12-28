@@ -50,7 +50,7 @@ const SourceLink = ({
 			rel="noreferrer"
 			title={label}
 			aria-label={`${label}, ${m.opensInNewTab}`}
-			className="relative flex h-4 flex-none items-center text-gray-600 before:absolute before:-inset-x-2 before:-inset-y-1 hover:text-blue-900 md:h-5"
+			className="-mx-2 -my-1 flex h-6 flex-none items-center px-2 text-gray-600 hover:text-blue-900 md:h-7"
 		>
 			<ArrowTopRightOnSquareIcon className="h-3.5 w-3.5" aria-hidden="true" />
 		</a>
@@ -71,7 +71,8 @@ const Row = ({
 	source?: ComponentProps<typeof SourceLink>;
 	children: ReactNode;
 }) => (
-	<div className="flex w-full flex-none items-start gap-x-1.5">
+	// The two source links are in the last rows, and need a bit more space to be easy to tap
+	<div className="flex w-full flex-none items-start gap-x-1.5 last:pt-0.5 md:last:pt-0">
 		<dt className="flex h-4 flex-none items-center md:h-5">
 			<span className="sr-only">{label}</span>
 			<Icon className="h-4 w-4 text-gray-600" aria-hidden="true" />
@@ -153,73 +154,67 @@ export const DataPanel = () => {
 				ref={nodeRef}
 				className="absolute top-2 right-2 w-40 rounded-lg border border-gray-300 bg-white md:top-8 md:right-8 md:w-60"
 			>
-				<dl className="flex flex-col">
-					<div className="relative flex-auto p-1 md:p-2">
-						<dt className="text-center text-xs leading-tight font-semibold text-gray-900 md:text-base">
-							{country}
-						</dt>
-					</div>
+				<h2 className="p-1 text-center text-xs leading-tight font-semibold text-gray-900 md:p-2 md:text-base">
+					{country}
+				</h2>
 
-					{leader?.name ? (
-						<>
-							<div className="space-y-1.5 border-y border-gray-300 p-1.5 md:p-2">
-								<Row
-									icon={UserCircleIcon}
-									label={m.leader}
-									className="font-medium text-gray-900"
+				{leader?.name ? (
+					<>
+						<dl className="space-y-1.5 border-y border-gray-300 p-1.5 pb-1 md:p-2">
+							<Row
+								icon={UserCircleIcon}
+								label={m.leader}
+								className="font-medium text-gray-900"
+							>
+								{name}
+							</Row>
+							<Row
+								icon={CalendarDaysIcon}
+								label={m.timeInOffice}
+								className="text-gray-500 italic"
+							>
+								<time
+									dateTime={
+										leader.tookOffice ? toDateKey(leader.tookOffice) : undefined
+									}
 								>
-									{name}
-								</Row>
-								<Row
-									icon={CalendarDaysIcon}
-									label={m.timeInOffice}
-									className="text-gray-500 italic"
-								>
-									<time
-										dateTime={
-											leader.tookOffice
-												? toDateKey(leader.tookOffice)
-												: undefined
-										}
-									>
-										{/* Breaks between the two dates, never inside one. */}
-										<span className="whitespace-nowrap">
-											{formatDate(leader.tookOffice)} -
-										</span>{" "}
-										<span className="whitespace-nowrap">{endOfTerm}</span>
-									</time>
-								</Row>
-								<Row icon={UserGroupIcon} label={m.politicalParty}>
-									{party}
-								</Row>
-								<Row
-									icon={ScaleIcon}
-									label={m.politicalLeaning}
-									source={leaningSource}
-								>
-									{leaning}
-								</Row>
-								<Row
-									icon={BuildingLibraryIcon}
-									label={m.regimeType}
-									source={government.source}
-								>
-									{government.type ? m.governments[government.type] : m.noData}
-								</Row>
-							</div>
+									{/* Breaks between the two dates, never inside one. */}
+									<span className="whitespace-nowrap">
+										{formatDate(leader.tookOffice)} -
+									</span>{" "}
+									<span className="whitespace-nowrap">{endOfTerm}</span>
+								</time>
+							</Row>
+							<Row icon={UserGroupIcon} label={m.politicalParty}>
+								{party}
+							</Row>
+							<Row
+								icon={ScaleIcon}
+								label={m.politicalLeaning}
+								source={leaningSource}
+							>
+								{leaning}
+							</Row>
+							<Row
+								icon={BuildingLibraryIcon}
+								label={m.regimeType}
+								source={government.source}
+							>
+								{government.type ? m.governments[government.type] : m.noData}
+							</Row>
+						</dl>
 
-							<div className="relative flex-auto p-1 md:p-2">
-								<button
-									type="button"
-									onClick={clearData}
-									className="w-full rounded-md bg-white px-2.5 py-1 text-xs font-semibold text-gray-900 shadow-sm ring-1 ring-gray-300 ring-inset hover:bg-gray-50 active:scale-95"
-								>
-									{m.clear}
-								</button>
-							</div>
-						</>
-					) : null}
-				</dl>
+						<div className="p-1 md:p-2">
+							<button
+								type="button"
+								onClick={clearData}
+								className="w-full rounded-md bg-white px-2.5 py-1 text-xs font-semibold text-gray-900 shadow-sm ring-1 ring-gray-300 ring-inset hover:bg-gray-50 active:scale-95"
+							>
+								{m.clear}
+							</button>
+						</div>
+					</>
+				) : null}
 			</div>
 		</Draggable>
 	);

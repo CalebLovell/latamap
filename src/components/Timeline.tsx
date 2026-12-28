@@ -95,19 +95,15 @@ const Slider = ({ selectedYear, setSelectedYear }: Props) => {
 				<ChevronLeftIcon className="mr-0.5 h-6 w-6 text-gray-800" />
 			</button>
 			<Range
+				label={m.selectYear}
 				values={[selectedYear]}
 				step={step}
 				min={min}
 				max={max}
 				onChange={onChange}
 				renderTrack={({ props, children }) => (
+					// biome-ignore lint/a11y/noStaticElementInteractions: the thumb inside is the slider
 					<div
-						role="slider"
-						tabIndex={-1}
-						aria-valuenow={selectedYear}
-						aria-valuemin={min}
-						aria-valuemax={max}
-						aria-valuetext={`${selectedYear}`}
 						onMouseDown={props.onMouseDown}
 						onTouchStart={props.onTouchStart}
 						className="flex h-full w-full px-6"

@@ -19,7 +19,12 @@ const partyNames = new Set(
 );
 /** The United States' parties are already in their own language, so they have no row there. */
 const usParties = [
-	"Federalist Party", "Democratic-Republican Party", "Democratic Party", "Whig Party", "Republican Party", "National Union Party",
+	"Federalist Party",
+	"Democratic-Republican Party",
+	"Democratic Party",
+	"Whig Party",
+	"Republican Party",
+	"National Union Party",
 ];
 
 describe("what the database holds", () => {
@@ -27,7 +32,12 @@ describe("what the database holds", () => {
 		const unknown = leaders.flatMap(({ id, party, countryId }) =>
 			splitData(party)
 				.map((x) => x.replace(/ \((Concordancia|Modernista)\)$/, ""))
-				.filter((x) => !isTranslated(x) && !partyNames.has(x) && !([1, 23].includes(countryId) && usParties.includes(x)))
+				.filter(
+					(x) =>
+						!isTranslated(x) &&
+						!partyNames.has(x) &&
+						!([1, 23].includes(countryId) && usParties.includes(x)),
+				)
 				.map((x) => `${id} ${x}`),
 		);
 		expect(unknown).toEqual([]);
@@ -45,44 +55,69 @@ describe("what the database holds", () => {
 	});
 
 	it("translates every monarch, and no other person", () => {
-		const names = leaders.filter((l) => l.rulerType === "monarchy" && / (I|II|VI)$/.test(l.name)).map((l) => l.name);
+		const names = leaders
+			.filter((l) => l.rulerType === "monarchy" && / (I|II|VI)$/.test(l.name))
+			.map((l) => l.name);
 		expect([...new Set(names)].sort()).toEqual(Object.keys(monarchs).sort());
-		expect(translateData("Ernesto Samper Pizano", "es")).toBe("Ernesto Samper Pizano");
+		expect(translateData("Ernesto Samper Pizano", "es")).toBe(
+			"Ernesto Samper Pizano",
+		);
 		expect(translateData("João VI", "es")).toBe("Juan VI");
 	});
 
 	it("has a translation for every country", () => {
-		for (const name of [...countryNames, ...countries.map((c) => c.name)]) expect(isTranslated(name), name).toBe(true);
+		for (const name of [...countryNames, ...countries.map((c) => c.name)])
+			expect(isTranslated(name), name).toBe(true);
 	});
 
 	it("translates only the descriptions in a name of several parts", () => {
-		const name = "Military Junta - Hugo Banzer, Andrés Selich Chop, Jaime Florentino Mendieta";
+		const name =
+			"Military Junta - Hugo Banzer, Andrés Selich Chop, Jaime Florentino Mendieta";
 		expect(translateData(name, "en")).toBe(name);
-		expect(translateData(name, "es")).toBe("Junta Militar - Hugo Banzer, Andrés Selich Chop, Jaime Florentino Mendieta");
-		expect(translateData("Simón Bolívar - Gran Colombia", "pt")).toBe("Simón Bolívar - Grã-Colômbia");
-		expect(translateData("Partido Nacional / Partido Blanco / Civic-Military Dictatorship", "es")).toBe(
-			"Partido Nacional / Partido Blanco / Dictadura cívico-militar",
+		expect(translateData(name, "es")).toBe(
+			"Junta Militar - Hugo Banzer, Andrés Selich Chop, Jaime Florentino Mendieta",
 		);
+		expect(translateData("Simón Bolívar - Gran Colombia", "pt")).toBe(
+			"Simón Bolívar - Grã-Colômbia",
+		);
+		expect(
+			translateData(
+				"Partido Nacional / Partido Blanco / Civic-Military Dictatorship",
+				"es",
+			),
+		).toBe("Partido Nacional / Partido Blanco / Dictadura cívico-militar");
 	});
 
 	it("has every event in every language", () => {
-		expect(Object.keys(eventTranslations).sort()).toEqual(events.map((x) => x.title).sort());
+		expect(Object.keys(eventTranslations).sort()).toEqual(
+			events.map((x) => x.title).sort(),
+		);
 	});
 });
 
 describe("site texts", () => {
-	it.each(["es", "pt"] as const)("has as many paragraphs in %s as in English", (locale) => {
-		for (const key of ["mapInformationText", "disclaimerText", "methodologyText"] as const)
-			expect(messages[locale][key]).toHaveLength(messages.en[key].length);
-	});
+	it.each(["es", "pt"] as const)(
+		"has as many paragraphs in %s as in English",
+		(locale) => {
+			for (const key of [
+				"mapInformationText",
+				"disclaimerText",
+				"methodologyText",
+			] as const)
+				expect(messages[locale][key]).toHaveLength(messages.en[key].length);
+		},
+	);
 });
 
 describe("language redirect", () => {
 	const replace = vi.fn();
 	const visit = (url: string, languages: string[]) => {
 		replace.mockClear();
-		const { pathname, search, hash } = new URL(url, "https://latamap.com");
-		new Function("location", "navigator", languageRedirectScript)({ pathname, search, hash, replace }, { languages });
+		const { pathname, search, hash } = new URL(url, "https://www.latamap.com");
+		new Function("location", "navigator", languageRedirectScript)(
+			{ pathname, search, hash, replace },
+			{ languages },
+		);
 		return replace.mock.calls[0]?.[0];
 	};
 	beforeEach(() => localStorage.clear());
@@ -118,9 +153,11 @@ describe("language redirect", () => {
 	});
 
 	it("still works when the browser blocks storage", () => {
-		const blocked = vi.spyOn(Storage.prototype, "getItem").mockImplementation(() => {
-			throw new Error("blocked");
-		});
+		const blocked = vi
+			.spyOn(Storage.prototype, "getItem")
+			.mockImplementation(() => {
+				throw new Error("blocked");
+			});
 		expect(visit("/", ["es"])).toBe("/es");
 		blocked.mockRestore();
 	});

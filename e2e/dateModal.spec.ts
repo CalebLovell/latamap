@@ -28,9 +28,7 @@ test.describe("Date Modal", () => {
 		await expect(page).toHaveURL(/date=2005-03-03/);
 	});
 
-	test("clamps the day when switching to a shorter month", async ({
-		page,
-	}) => {
+	test("clamps the day when switching to a shorter month", async ({ page }) => {
 		await page.goto("/?dateModal=true&date=2020-01-31");
 		await page.waitForLoadState("networkidle");
 		const dialog = page.getByRole("dialog");
