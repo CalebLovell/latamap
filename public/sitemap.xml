@@ -4,4 +4,12 @@
     <loc>https://latamap.com/</loc>
     <priority>1.0</priority>
   </url>
+  <url>
+    <loc>https://latamap.com/es</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://latamap.com/pt</loc>
+    <priority>1.0</priority>
+  </url>
 </urlset>

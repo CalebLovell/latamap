@@ -4,12 +4,13 @@ import type { Feature, GeoJsonProperties, Geometry } from "geojson";
 import { path } from "~/data/map";
 import type { GovernmentType, LeaderReturn } from "~/data/types";
 import { getLeaningColors, governmentTypes, noDataColor } from "~/data/types";
+import { useI18n } from "~/i18n";
 
 const patterns = Object.values(governmentTypes).flatMap(({ pattern }) =>
 	pattern ? [pattern] : [],
 );
 
-const route = getRouteApi("/");
+const route = getRouteApi("/{-$locale}/");
 
 type Props = {
 	feature: Feature<Geometry, GeoJsonProperties>;
@@ -28,10 +29,13 @@ export const Country = ({
 	onSelect,
 	onDeselect,
 }: Props) => {
+	const i18n = useI18n();
+	const { m } = i18n;
 	const { scheme, country: selectedCountry } = route.useSearch();
 	const navigate = useNavigate();
 
 	const name = feature.properties?.ADMIN;
+	const label = i18n.data(String(name));
 	const ISO_A3 = feature.properties?.ISO_A3;
 	const fill = leader
 		? getLeaningColors(scheme)[
@@ -49,7 +53,7 @@ export const Country = ({
 			return;
 		}
 		navigate({
-			from: "/",
+			from: "/{-$locale}/",
 			search: (prev) => ({ ...prev, country: name }),
 		});
 		onSelect();
@@ -61,7 +65,7 @@ export const Country = ({
 			<path
 				role="button"
 				tabIndex={0}
-				aria-label={`Select ${name}`}
+				aria-label={m.selectCountry(label)}
 				onKeyDown={(e) => {
 					if (e.key === "Enter" || e.key === " ") {
 						e.stopPropagation();
@@ -70,7 +74,7 @@ export const Country = ({
 							return;
 						}
 						navigate({
-							from: "/",
+							from: "/{-$locale}/",
 							search: (prev) => ({ ...prev, country: name }),
 						});
 						onSelect();
@@ -83,7 +87,7 @@ export const Country = ({
 				className="cursor-pointer outline-none [transition:fill_var(--year-fade)_ease-in-out,opacity_500ms_ease-in-out] hover:opacity-80 focus:opacity-80 active:opacity-50"
 				style={{ WebkitTapHighlightColor: `transparent` }}
 			>
-				<title>{name}</title>
+				<title>{label}</title>
 			</path>
 			{/* Every pattern is always drawn, so a change of government fades like a change of color. */}
 			{patterns.map((id) => (

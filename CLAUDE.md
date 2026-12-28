@@ -40,6 +40,8 @@ Latamap is a React app built with TanStack Start (SSR), Vite, Prisma (PostgreSQL
 - **State/Data:** TanStack Router loaders for server data
 - **UI Components:** In `src/components/`; uses Headless UI, Heroicons, Lucide icons, Framer Motion
 - **Maps:** D3 + TopoJSON for geographic visualization
+- **Languages:** English at `/`, Spanish at `/es`, Portuguese at `/pt`; texts in `src/i18n/`, used through `useI18n()`. No hardcoded text in components
+- **Names in the data:** people and parties keep their own name in every language (parties in their country's language, with a page in `research/party-names.csv`); monarchs and descriptions ("Military Junta", "Independent") are stored in English and translated in `src/i18n/data.ts`
 - **Env validation:** `@t3-oss/env-core` with Zod; defined in `src/env.ts`
 
 ## Testing

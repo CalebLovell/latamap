@@ -1,4 +1,9 @@
-import { createFileRoute, stripSearchParams } from "@tanstack/react-router";
+import {
+	createFileRoute,
+	notFound,
+	redirect,
+	stripSearchParams,
+} from "@tanstack/react-router";
 import { SpeedInsights } from "@vercel/speed-insights/react";
 import { DataPanel } from "~/components/DataPanel";
 import { DateModal } from "~/components/DateModal";
@@ -14,9 +19,17 @@ import { Timeline } from "~/components/Timeline";
 import { UpdateCard } from "~/components/UpdateCard";
 import { fetchData } from "~/data/fetchData";
 import { countryNames } from "~/data/map";
-import { formatDateParam, parseDateParam } from "~/utils/date";
-
-export { formatDateParam, parseDateParam };
+import { LocaleProvider } from "~/i18n";
+import {
+	defaultLocale,
+	getLocale,
+	htmlLang,
+	isLocale,
+	locales,
+	localeUrl,
+} from "~/i18n/locale";
+import { messages } from "~/i18n/messages";
+import { formatDateParam } from "~/utils/date";
 
 const searchDefaults = {
 	menu: false,
@@ -30,7 +43,20 @@ const searchDefaults = {
 	country: "United States of America",
 };
 
-export const Route = createFileRoute("/")({
+const ogLocales = { en: "en_US", es: "es_LA", pt: "pt_BR" };
+
+export const Route = createFileRoute("/{-$locale}/")({
+	beforeLoad: ({ params, search }) => {
+		if (params.locale === undefined) return;
+		if (!isLocale(params.locale)) throw notFound();
+		// English has no address of its own
+		if (params.locale === defaultLocale)
+			throw redirect({
+				to: "/{-$locale}",
+				params: { locale: undefined },
+				search,
+			});
+	},
 	validateSearch: (search: Record<string, unknown>) => ({
 		menu: search.menu === true,
 		timeline: search.timeline === true,
@@ -65,6 +91,37 @@ export const Route = createFileRoute("/")({
 		],
 	},
 	loader: () => fetchData(),
+	head: ({ params }) => {
+		const locale = getLocale(params.locale);
+		const m = messages[locale];
+		return {
+			meta: [
+				{ title: m.siteTitle },
+				{ name: "description", content: m.siteDescription },
+				{ property: "og:title", content: m.siteTitle },
+				{ property: "og:description", content: m.siteDescription },
+				{ property: "og:site_name", content: m.siteTitle },
+				{ property: "og:url", content: localeUrl(locale) },
+				{ property: "og:locale", content: ogLocales[locale] },
+				{ name: "twitter:title", content: m.siteTitle },
+				{ name: "twitter:description", content: m.siteDescription },
+				{ name: "twitter:image:alt", content: m.screenshotAlt },
+			],
+			links: [
+				{ rel: "canonical", href: localeUrl(locale) },
+				...locales.map((x) => ({
+					rel: "alternate",
+					hrefLang: htmlLang[x],
+					href: localeUrl(x),
+				})),
+				{
+					rel: "alternate",
+					hrefLang: "x-default",
+					href: localeUrl(defaultLocale),
+				},
+			],
+		};
+	},
 	// CDN-only cache: spares the DB on repeat hits while keeping data at most minutes old.
 	headers: () => ({
 		"Cache-Control":
@@ -75,9 +132,10 @@ export const Route = createFileRoute("/")({
 
 function App() {
 	const { lastUpdated, mostRecentLeader } = Route.useLoaderData();
+	const locale = getLocale(Route.useParams().locale);
 
 	return (
-		<>
+		<LocaleProvider value={locale}>
 			<div className="flex h-dvh flex-col items-center bg-radial-[at_bottom_right] from-red-100 via-orange-100 to-blue-100">
 				<Header />
 				<main className="flex min-h-0 w-full max-w-3xl flex-1 flex-col items-center">
@@ -100,6 +158,6 @@ function App() {
 			<DisclaimerModal />
 			<FeedbackModal />
 			<SpeedInsights />
-		</>
+		</LocaleProvider>
 	);
 }

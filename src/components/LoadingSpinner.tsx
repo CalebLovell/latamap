@@ -1,4 +1,7 @@
+import { useI18n } from "~/i18n";
+
 export const LoadingSpinner = () => {
+	const { m } = useI18n();
 	return (
 		<svg
 			className="ml-3 h-4 w-4 animate-spin text-gray-100"
@@ -6,7 +9,7 @@ export const LoadingSpinner = () => {
 			fill="none"
 			viewBox="0 0 24 24"
 		>
-			<title>Loading</title>
+			<title>{m.loading}</title>
 			<circle
 				className="opacity-25"
 				cx="12"

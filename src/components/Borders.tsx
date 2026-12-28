@@ -6,7 +6,7 @@ import type { GeometryObject } from "topojson-specification";
 import { path } from "~/data/map";
 import { geoJSON } from "~/data/worldGeojson";
 
-const route = getRouteApi("/");
+const route = getRouteApi("/{-$locale}/");
 
 export const Borders = () => {
 	return (

@@ -1,8 +1,9 @@
 import { XMarkIcon } from "@heroicons/react/24/solid";
 import { getRouteApi, useNavigate } from "@tanstack/react-router";
 import * as React from "react";
+import { useI18n } from "~/i18n";
 
-const route = getRouteApi("/");
+const route = getRouteApi("/{-$locale}/");
 
 /** Change this for the next announcement, so people who closed this one see it. */
 export const updateCardKey = `latamap-update-closed-2026-12`;
@@ -23,6 +24,7 @@ const rememberClosed = () => {
 };
 
 export const UpdateCard = () => {
+	const { m } = useI18n();
 	const { timeline } = route.useSearch();
 	const navigate = useNavigate();
 	// Closed until mounted: the server can't know whether this visitor closed it.
@@ -38,11 +40,11 @@ export const UpdateCard = () => {
 		>
 			<div className="flex items-start justify-between gap-2">
 				<h2 id="update-card-title" className="font-semibold">
-					The map just got a big update
+					{m.updateTitle}
 				</h2>
 				<button
 					type="button"
-					title="Close"
+					title={m.close}
 					onClick={() => {
 						rememberClosed();
 						setOpen(false);
@@ -52,34 +54,31 @@ export const UpdateCard = () => {
 					<XMarkIcon className="h-5 w-5" aria-hidden="true" />
 				</button>
 			</div>
-			<p className="mt-1 text-gray-700">
-				Leaders now have sources you can click, and the map goes further into
-				political history. See something wrong? Let me know.
-			</p>
+			<p className="mt-1 text-gray-700">{m.updateText}</p>
 			<div className="mt-3 flex gap-2">
 				<button
 					type="button"
 					onClick={() =>
 						navigate({
-							from: "/",
+							from: "/{-$locale}/",
 							search: (prev) => ({ ...prev, feedbackModal: true }),
 						})
 					}
 					className="rounded-md bg-blue-900 px-3 py-1.5 text-xs font-medium text-white transition duration-150 ease-in-out hover:bg-blue-800 active:scale-95"
 				>
-					Send Feedback
+					{m.sendFeedback}
 				</button>
 				<button
 					type="button"
 					onClick={() =>
 						navigate({
-							from: "/",
+							from: "/{-$locale}/",
 							search: (prev) => ({ ...prev, disclaimerModal: true }),
 						})
 					}
 					className="rounded-md px-3 py-1.5 text-xs font-medium text-blue-900 ring-1 ring-gray-300 transition duration-150 ease-in-out ring-inset hover:bg-gray-50 active:scale-95"
 				>
-					How it works
+					{m.howItWorks}
 				</button>
 			</div>
 		</section>

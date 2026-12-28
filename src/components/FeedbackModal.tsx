@@ -12,10 +12,12 @@ import { useState } from "react";
 import { toast } from "sonner";
 import { LoadingSpinner } from "~/components/LoadingSpinner";
 import { sendFeedback } from "~/data/sendFeedback";
+import { useI18n } from "~/i18n";
 
-const route = getRouteApi("/");
+const route = getRouteApi("/{-$locale}/");
 
 export const FeedbackModal = () => {
+	const { m } = useI18n();
 	const { feedbackModal } = route.useSearch();
 	const navigate = useNavigate();
 	const [message, setMessage] = useState("");
@@ -23,7 +25,7 @@ export const FeedbackModal = () => {
 
 	const close = () => {
 		navigate({
-			from: "/",
+			from: "/{-$locale}/",
 			search: (prev) => ({ ...prev, feedbackModal: false }),
 		});
 		setMessage("");
@@ -31,7 +33,7 @@ export const FeedbackModal = () => {
 	};
 
 	const handleClose = () => {
-		if (message.trim() && !window.confirm("Discard your feedback?")) return;
+		if (message.trim() && !window.confirm(m.discardFeedback)) return;
 		close();
 	};
 
@@ -43,10 +45,10 @@ export const FeedbackModal = () => {
 			]).then(([result]) => result),
 		onSuccess: () => {
 			close();
-			toast.success("Thank you for your feedback!");
+			toast.success(m.feedbackThanks);
 		},
 		onError: () => {
-			toast.error("Something went wrong. Please try again.");
+			toast.error(m.feedbackError);
 		},
 	});
 
@@ -86,19 +88,18 @@ export const FeedbackModal = () => {
 					<DialogPanel className="relative flex max-h-full w-full flex-col overflow-hidden rounded border-none bg-gray-100">
 						<div className="flex shrink-0 items-center justify-between rounded-t border-b border-gray-300 p-4">
 							<DialogTitle className="text-2xl font-bold">
-								Send Feedback
+								{m.sendFeedback}
 							</DialogTitle>
 						</div>
 						<form onSubmit={handleSubmit}>
 							<div className="relative flex-auto overflow-y-auto p-4">
 								<Description className="mb-3 text-sm">
-									Have a comment, suggestion, or found an error? Let me know!
-									You can leave your email if you want a reply.
+									{m.feedbackIntro}
 								</Description>
 								<textarea
 									value={message}
 									onChange={(e) => setMessage(e.target.value)}
-									placeholder="Type your feedback here..."
+									placeholder={m.feedbackPlaceholder}
 									rows={5}
 									required
 									disabled={mutation.isPending}
@@ -108,7 +109,7 @@ export const FeedbackModal = () => {
 									type="email"
 									value={email}
 									onChange={(e) => setEmail(e.target.value)}
-									placeholder="Your email (optional)"
+									placeholder={m.emailPlaceholder}
 									disabled={mutation.isPending}
 									className="mt-3 w-full rounded border border-gray-300 bg-white p-3 text-sm placeholder:text-gray-400 focus:border-blue-900 focus:ring-1 focus:ring-blue-900 focus:outline-none disabled:opacity-50"
 								/>
@@ -119,14 +120,14 @@ export const FeedbackModal = () => {
 									onClick={handleClose}
 									className="flex items-center rounded bg-white px-6 py-2.5 text-xs leading-tight font-medium text-blue-900 uppercase ring-1 ring-gray-300 transition duration-150 ease-in-out ring-inset hover:scale-105 hover:bg-gray-50 focus:ring-2 focus:ring-blue-900 focus:outline-none active:bg-gray-200"
 								>
-									Close
+									{m.close}
 								</button>
 								<button
 									type="submit"
 									disabled={mutation.isPending}
 									className="flex items-center rounded bg-blue-900 px-6 py-2.5 text-xs leading-tight font-medium text-white uppercase transition duration-150 ease-in-out hover:scale-105 hover:bg-blue-800 focus:border-blue-900 focus:ring-2 focus:ring-blue-900 focus:ring-offset-2 focus:outline-none active:bg-blue-950"
 								>
-									{mutation.isPending ? "Submitting..." : "Submit"}
+									{mutation.isPending ? m.submitting : m.submit}
 									{mutation.isPending && <LoadingSpinner />}
 								</button>
 							</div>

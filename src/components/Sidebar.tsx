@@ -17,10 +17,10 @@ import {
 	XMarkIcon,
 } from "@heroicons/react/24/solid";
 import { getRouteApi, useNavigate } from "@tanstack/react-router";
-import { format } from "date-fns";
 import * as React from "react";
+import { useI18n } from "~/i18n";
 
-const route = getRouteApi("/");
+const route = getRouteApi("/{-$locale}/");
 
 type SidebarProps = {
 	lastUpdated: Date;
@@ -34,18 +34,20 @@ type SidebarProps = {
 };
 
 export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
+	const i18n = useI18n();
+	const { m } = i18n;
 	const { menu } = route.useSearch();
 	const navigate = useNavigate();
 
 	const sections = [
 		{
-			title: `Map Controls`,
+			title: m.mapControls,
 			options: [
 				{
-					title: `Select a Date`,
+					title: m.selectDate,
 					onClick: () => {
 						navigate({
-							from: "/",
+							from: "/{-$locale}/",
 							search: (prev) => ({
 								...prev,
 								dateModal: true,
@@ -56,10 +58,10 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 					icon: <CalendarIcon className="h-6 w-6 text-blue-900" />,
 				},
 				{
-					title: `Invert Color Scheme`,
+					title: m.invertColors,
 					onClick: () =>
 						navigate({
-							from: "/",
+							from: "/{-$locale}/",
 							search: (prev) => ({
 								...prev,
 								scheme: prev.scheme === `inverted` ? `default` : `inverted`,
@@ -68,19 +70,19 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 					icon: <SwatchIcon className="h-6 w-6 text-blue-900" />,
 				},
 				{
-					title: `Toggle Map Key`,
+					title: m.toggleKey,
 					onClick: () =>
 						navigate({
-							from: "/",
+							from: "/{-$locale}/",
 							search: (prev) => ({ ...prev, key: !prev.key }),
 						}),
 					icon: <KeyIcon className="h-6 w-6 text-blue-900" />,
 				},
 				{
-					title: `Toggle Data Panel`,
+					title: m.togglePanel,
 					onClick: () =>
 						navigate({
-							from: "/",
+							from: "/{-$locale}/",
 							search: (prev) => ({ ...prev, panel: !prev.panel }),
 						}),
 					icon: <TableCellsIcon className="h-6 w-6 text-blue-900" />,
@@ -92,15 +94,15 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 	const latestData = [
 		{
 			Icon: ArrowPathIcon,
-			text: `Updated ${format(lastUpdated, `MMM do, yyyy`)}`,
+			text: m.updated(i18n.date(lastUpdated, `medium`)),
 		},
 		{
 			Icon: UserCircleIcon,
-			text: `Newest: ${
+			text: m.newest(
 				mostRecentLeader
-					? `${mostRecentLeader.name}, ${mostRecentLeader.Country.name}`
-					: `Unknown`
-			}`,
+					? `${i18n.data(mostRecentLeader.name)}, ${i18n.data(mostRecentLeader.Country.name)}`
+					: m.unknown,
+			),
 		},
 	];
 
@@ -111,7 +113,7 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 				className="fixed inset-0 z-40 overflow-hidden"
 				onClose={() =>
 					navigate({
-						from: "/",
+						from: "/{-$locale}/",
 						search: (prev) => ({ ...prev, menu: false }),
 					})
 				}
@@ -141,12 +143,12 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 							<div className="relative flex h-full w-80 shrink-0 flex-col items-center bg-white">
 								<div className="flex h-12 w-full items-center justify-end p-2">
 									<button
-										title="Close Menu"
+										title={m.closeMenu}
 										type="button"
 										className="flex transform rounded-md from-red-200 via-orange-200 to-blue-200 px-2 py-1.5 font-bold text-gray-900 duration-150 ease-in-out hover:bg-gray-300 active:scale-95"
 										onClick={() =>
 											navigate({
-												from: "/",
+												from: "/{-$locale}/",
 												search: (prev) => ({
 													...prev,
 													menu: false,
@@ -154,7 +156,7 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 											})
 										}
 									>
-										<p className="mr-2 font-semibold">Close</p>
+										<p className="mr-2 font-semibold">{m.close}</p>
 										<XMarkIcon
 											className="h-6 w-6 text-blue-900"
 											aria-hidden="true"
@@ -165,23 +167,12 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 								<div className="flex h-full w-full flex-col justify-between overflow-auto bg-radial-[at_bottom_right] from-red-50 via-orange-50 to-blue-50 p-2">
 									<div>
 										<div className="mb-2 text-xs leading-6 font-semibold text-gray-900">
-											Map Information
+											{m.mapInformation}
 										</div>
 										<div className="flex flex-col space-y-2 text-sm text-gray-900">
-											<p>
-												This website is a visualization of the political history
-												of Latin America. Use the timeline or calendar to select
-												a date, and click on any country to see its data.
-											</p>
-											<p>
-												You can also click and drag the map to pan around, and
-												use the scroll wheel (or your fingers) to zoom in and
-												out.
-											</p>
-											<p>
-												The info panel and key are also both draggable and
-												toggleable.
-											</p>
+											{m.mapInformationText.map((text) => (
+												<p key={text}>{text}</p>
+											))}
 										</div>
 										{sections.map(({ title, options }) => (
 											<React.Fragment key={title}>
@@ -204,7 +195,7 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 														type="button"
 														onClick={() => {
 															navigate({
-																from: "/",
+																from: "/{-$locale}/",
 																search: (prev) => ({
 																	...prev,
 																	feedbackModal: true,
@@ -214,18 +205,18 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 														}}
 														className="flex w-full items-center justify-between rounded-md border border-gray-400 bg-gray-200 p-2 text-center text-sm font-medium text-gray-900 transition duration-150 ease-in-out hover:bg-gray-300 active:scale-95"
 													>
-														Send Feedback
+														{m.sendFeedback}
 														<ChatBubbleLeftEllipsisIcon className="h-6 w-6 text-blue-900" />
 													</button>
 													<div className="my-2 text-xs leading-6 font-semibold text-gray-900">
-														Read More
+														{m.readMore}
 													</div>
 													<button
 														type="button"
 														key="Methodology Disclaimer"
 														onClick={() => {
 															navigate({
-																from: "/",
+																from: "/{-$locale}/",
 																search: (prev) => ({
 																	...prev,
 																	disclaimerModal: true,
@@ -235,7 +226,7 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 														}}
 														className="plausible-event-name=Disclaimer flex w-full items-center justify-between rounded-md border border-gray-400 bg-gray-200 p-2 text-center text-sm font-medium text-gray-900 transition duration-150 ease-in-out hover:bg-gray-300 active:scale-95"
 													>
-														Methodology Disclaimer
+														{m.methodologyDisclaimer}
 														<ExclamationTriangleIcon className="h-6 w-6 text-blue-900" />
 													</button>
 													<a
@@ -244,7 +235,7 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 														target="_blank"
 														rel="noreferrer"
 													>
-														Website Building Process
+														{m.buildingProcess}
 														<BookOpenIcon className="h-6 w-6 text-blue-900" />
 													</a>
 													<a
@@ -253,7 +244,7 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 														target="_blank"
 														rel="noreferrer"
 													>
-														Going Viral on Twitter
+														{m.goingViral}
 														<svg
 															className="h-6 w-6 text-blue-900"
 															fill="currentColor"

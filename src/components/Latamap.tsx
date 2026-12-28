@@ -12,14 +12,16 @@ import {
 	path,
 } from "~/data/map";
 import { getGovernment, getLeadersByDate } from "~/data/types";
-import { parseDateParam } from "~/routes/index";
+import { useI18n } from "~/i18n";
+import { parseDateParam } from "~/utils/date";
 
-const route = getRouteApi("/");
+const route = getRouteApi("/{-$locale}/");
 
 /** Longest fade between two dates, in ms. */
 const maxFade = 1000;
 
 export const Latamap = () => {
+	const { m } = useI18n();
 	const { leaders, regimePeriods } = route.useLoaderData();
 	const { date: dateParam } = route.useSearch();
 	const date = parseDateParam(dateParam);
@@ -148,10 +150,10 @@ export const Latamap = () => {
 					reset();
 				}
 			}}
-			aria-label="Latin America Map"
+			aria-label={m.map}
 			style={{ cursor: "grab" }}
 		>
-			<title>Pan or click to reset</title>
+			<title>{m.mapHint}</title>
 			<RegimePatterns />
 			<g ref={gRef}>
 				{laTopoJson.features.map((feature) => {

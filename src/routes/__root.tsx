@@ -4,34 +4,23 @@ import {
 	HeadContent,
 	Outlet,
 	Scripts,
+	useParams,
 } from "@tanstack/react-router";
 import { Toaster } from "sonner";
+import { getLocale, htmlLang, languageRedirectScript } from "~/i18n/locale";
+import { messages } from "~/i18n/messages";
 
 const queryClient = new QueryClient();
 
 import appCss from "../styles.css?url";
 
 export const Route = createRootRoute({
-	notFoundComponent: () => <p>Page not found</p>,
+	notFoundComponent: () => <p>{messages.en.pageNotFound}</p>,
 	head: () => ({
 		meta: [
 			{ charSet: "utf-8" },
 			{ name: "viewport", content: "width=device-width, initial-scale=1" },
-			{ title: "Latin American Political History Map" },
-			{
-				name: "description",
-				content: "A visual timeline of the political history of Latin America",
-			},
-			{ property: "og:title", content: "Latin American Political History Map" },
-			{
-				property: "og:description",
-				content: "A visual timeline of the political history of Latin America",
-			},
-			{ property: "og:url", content: "https://latamap.com" },
-			{
-				property: "og:site_name",
-				content: "Latin American Political History Map",
-			},
+			{ title: messages.en.siteTitle },
 			{ property: "og:type", content: "website" },
 			{
 				property: "og:image",
@@ -43,20 +32,8 @@ export const Route = createRootRoute({
 			{ name: "twitter:card", content: "summary_large_image" },
 			{ name: "twitter:site", content: "@CalebLovell" },
 			{
-				name: "twitter:title",
-				content: "Latin American Political History Map",
-			},
-			{
 				name: "twitter:image",
 				content: "https://latamap.com/images/screenshot.png",
-			},
-			{
-				name: "twitter:description",
-				content: "A visual timeline of the political history of Latin America",
-			},
-			{
-				name: "twitter:image:alt",
-				content: "A screenshot of the map set to January 1st, 2023",
 			},
 		],
 		links: [
@@ -95,9 +72,15 @@ function RootComponent() {
 }
 
 function RootDocument({ children }: { children: React.ReactNode }) {
+	const { locale } = useParams({ strict: false });
 	return (
-		<html lang="en">
+		<html lang={htmlLang[getLocale(locale)]}>
 			<head>
+				{/* First, so nobody sees the page in one language and then another */}
+				<script
+					// biome-ignore lint/security/noDangerouslySetInnerHtml: our own constant
+					dangerouslySetInnerHTML={{ __html: languageRedirectScript }}
+				/>
 				<HeadContent />
 			</head>
 			<body>

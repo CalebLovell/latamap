@@ -276,6 +276,8 @@ describe("the same case gets the same answer", () => {
 		const checked = [
 			"Alessandri", "Alarcón", "Belaúnde", "Batista", "Fernández", "Ibáñez", "Leguía", "Monagas", "Mosquera",
 			"Murillo Toro", "Núñez", "Paz Estenssoro", "Santa Anna",
+			// Governor of Cuba under one president, then president himself
+			"Taft",
 		];
 		const people = groupLeaders(
 			leaders.filter((l) => ([leanings.LEFT, leanings.CENTRIST, leanings.RIGHT] as number[]).includes(l.leaning)),
