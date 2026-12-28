@@ -51,6 +51,14 @@ test("keeps party names as they are and translates descriptions", async ({ page 
 	}
 });
 
+test("shows the United States' code in the page's language", async ({ page }) => {
+	for (const [path, code] of [["/", "USA"], ["/es", "EE.\u00a0UU."], ["/pt", "EUA"]]) {
+		await page.goto(`${path}?date=1950-01-01`);
+		await expect(page.locator("svg text").filter({ hasText: /^(USA|EE\.\sUU\.|EUA)$/ })).toHaveText(code);
+		await expect(page.locator("svg text").filter({ hasText: /^MEX$/ })).toBeVisible();
+	}
+});
+
 test("has no page for other languages", async ({ page }) => {
 	await page.goto("/en?date=1950-01-01");
 	await expect(page).toHaveURL("/?date=1950-01-01");

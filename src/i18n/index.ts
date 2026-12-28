@@ -2,7 +2,7 @@ import { type Locale as DateLocale, format } from "date-fns";
 import { es } from "date-fns/locale/es";
 import { ptBR } from "date-fns/locale/pt-BR";
 import * as React from "react";
-import { translateData } from "~/i18n/data";
+import { translateCountryCode, translateData } from "~/i18n/data";
 import { translateEvent } from "~/i18n/events";
 import { defaultLocale, type Locale } from "~/i18n/locale";
 import { messages } from "~/i18n/messages";
@@ -34,6 +34,8 @@ const createI18n = (locale: Locale) => {
 		m: messages[locale],
 		/** A country, leader or party from the database, in this language. */
 		data: (text: string) => translateData(text, locale),
+		/** The short code a country has on the map. */
+		countryCode: (code: string) => translateCountryCode(code, locale),
 		event: (title: string, description: string) =>
 			translateEvent(title, description, locale),
 		date: (date: Date, style: keyof (typeof dateFormats)[Locale]) => {

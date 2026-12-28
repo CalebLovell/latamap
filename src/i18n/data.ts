@@ -41,6 +41,17 @@ const countries: Translations = {
 	"Trinidad and Tobago": { es: `Trinidad y Tobago`, pt: `Trinidad e Tobago` },
 };
 
+/**
+ * The codes on the map that change. The rest are international (ISO) codes that
+ * also fit the Spanish and Portuguese names, such as DOM and SLV.
+ */
+const countryCodes: Translations = {
+	USA: { es: `EE.\u00a0UU.`, pt: `EUA` },
+};
+
+export const translateCountryCode = (code: string, locale: Locale) =>
+	locale === `en` ? code : (countryCodes[code]?.[locale] ?? code);
+
 /** The only people whose name changes: each language has its own for a monarch. */
 export const monarchs: Translations = {
 	"Agustín I": { es: `Agustín I`, pt: `Agostinho I` },
