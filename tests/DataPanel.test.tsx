@@ -1,6 +1,10 @@
 import { cleanup, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { type LeaderReturn, type RegimePeriodReturn, regimes } from "~/data/types";
+import {
+	type LeaderReturn,
+	type RegimePeriodReturn,
+	regimes,
+} from "~/data/types";
 import { createMockLeader } from "./factories";
 
 let mockLeaders: LeaderReturn[] = [];

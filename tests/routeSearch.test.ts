@@ -98,7 +98,8 @@ describe("index route validateSearch", () => {
 });
 
 describe("index route date stripping", () => {
-	const stripToday = Route.options.search?.middlewares?.[1] as unknown as (opts: {
+	const stripToday = Route.options.search
+		?.middlewares?.[1] as unknown as (opts: {
 		search: Record<string, unknown>;
 		next: (s: Record<string, unknown>) => Record<string, unknown>;
 	}) => Record<string, unknown>;

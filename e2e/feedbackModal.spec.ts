@@ -1,7 +1,9 @@
 import { expect, test } from "@playwright/test";
 
 test.describe("Feedback Modal", () => {
-	test("opens from the sidebar menu and closes when empty", async ({ page }) => {
+	test("opens from the sidebar menu and closes when empty", async ({
+		page,
+	}) => {
 		await page.goto("/?menu=true");
 		await page.waitForLoadState("networkidle");
 		await page
@@ -24,9 +26,15 @@ test.describe("Feedback Modal", () => {
 		await page.goto("/?disclaimerModal=true");
 		await page.waitForLoadState("networkidle");
 		await page.getByRole("button", { name: "Send me feedback here" }).click();
-		await expect(page.getByRole("heading", { name: "Send Feedback" })).toBeVisible();
-		await expect(page.getByRole("heading", { name: "Map Explanation" })).toBeHidden();
-		await expect(page.getByPlaceholder("Type your feedback here...")).toBeEditable();
+		await expect(
+			page.getByRole("heading", { name: "Send Feedback" }),
+		).toBeVisible();
+		await expect(
+			page.getByRole("heading", { name: "Map Explanation" }),
+		).toBeHidden();
+		await expect(
+			page.getByPlaceholder("Type your feedback here..."),
+		).toBeEditable();
 	});
 
 	test("asks for confirmation before discarding unsaved text", async ({

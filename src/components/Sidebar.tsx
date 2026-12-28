@@ -113,6 +113,7 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 	return (
 		<Transition show={menu}>
 			<Dialog
+				aria-label={m.menu}
 				as="div"
 				className="fixed inset-0 z-40 overflow-hidden"
 				onClose={() =>

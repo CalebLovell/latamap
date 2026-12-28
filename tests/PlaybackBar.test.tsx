@@ -17,9 +17,7 @@ describe("PlaybackBar", () => {
 
 	it("renders play button initially", () => {
 		render(<PlaybackBar {...defaultProps} />);
-		expect(
-			screen.getByTitle("Autoplay Timeline"),
-		).toBeInTheDocument();
+		expect(screen.getByTitle("Autoplay Timeline")).toBeInTheDocument();
 	});
 
 	it("toggles to pause button when clicked", () => {
@@ -38,12 +36,8 @@ describe("PlaybackBar", () => {
 
 	it("renders speed controls", () => {
 		render(<PlaybackBar {...defaultProps} />);
-		expect(
-			screen.getByTitle("Decrease Timeline Speed"),
-		).toBeInTheDocument();
-		expect(
-			screen.getByTitle("Increase Timeline Speed"),
-		).toBeInTheDocument();
+		expect(screen.getByTitle("Decrease Timeline Speed")).toBeInTheDocument();
+		expect(screen.getByTitle("Increase Timeline Speed")).toBeInTheDocument();
 	});
 
 	it("shows default speed of 1x", () => {

@@ -1,6 +1,15 @@
 import { describe, expect, it } from "vitest";
 import { countryNames } from "~/data/map";
-import { getGovernment, getSource, governmentTypes, type LeaderSeed, leanings, regimes, rulerTypes, sources } from "~/data/types";
+import {
+	getGovernment,
+	getSource,
+	governmentTypes,
+	type LeaderSeed,
+	leanings,
+	regimes,
+	rulerTypes,
+	sources,
+} from "~/data/types";
 import { countries, leaders, parseSeedDate } from "../prisma/seed/leaders";
 import { regimePeriods } from "../prisma/seed/regimes";
 
@@ -70,7 +79,9 @@ describe("seed data", () => {
 		const colonial = leaders.filter((l) => l.leaning === leanings.COLONIAL);
 		expect(colonial).toHaveLength(27);
 		expect(
-			colonial.filter((l) => !l.rulerType?.endsWith("Colony")).map(describeLeader),
+			colonial
+				.filter((l) => !l.rulerType?.endsWith("Colony"))
+				.map(describeLeader),
 		).toEqual([]);
 		expect(
 			leaders
@@ -98,9 +109,7 @@ describe("seed data", () => {
 			leanings.RIGHT,
 		]);
 		const bad = leaders.filter(
-			(l) =>
-				leftRight.has(l.leaning) &&
-				l.leaningSource === "latamap",
+			(l) => leftRight.has(l.leaning) && l.leaningSource === "latamap",
 		);
 		expect(bad.map(describeLeader)).toEqual([]);
 	});
@@ -126,7 +135,8 @@ describe("seed data", () => {
 	});
 
 	it("never gives an office as a leader's party", () => {
-		const office = /^(interim |junta )?(president|consul|governor|supreme|general commander|triumvirate|(first|second) triumvirate)/i;
+		const office =
+			/^(interim |junta )?(president|consul|governor|supreme|general commander|triumvirate|(first|second) triumvirate)/i;
 		const bad = leaders.filter((l) => office.test(l.party));
 		expect(bad.map(describeLeader)).toEqual([]);
 	});
@@ -152,7 +162,8 @@ describe("seed data", () => {
 				terms: leaders
 					.filter((l) => l.countryId === country.id)
 					.sort(
-						(a, b) => +parseSeedDate(a.tookOffice) - +parseSeedDate(b.tookOffice),
+						(a, b) =>
+							+parseSeedDate(a.tookOffice) - +parseSeedDate(b.tookOffice),
 					),
 			}))
 			.filter(({ terms }) => terms.length > 0),
@@ -191,7 +202,9 @@ describe("seed data", () => {
 			const ids = new Set(countries.map((c) => c.id));
 			const bad = regimePeriods.filter(
 				(p) =>
-					!known.has(p.regime) || !(p.source in sources) || !ids.has(p.countryId),
+					!known.has(p.regime) ||
+					!(p.source in sources) ||
+					!ids.has(p.countryId),
 			);
 			expect(bad).toEqual([]);
 		});
@@ -245,12 +258,14 @@ describe("seed data", () => {
 
 		it("links our own readings to a page, and credits everything else to LIED", () => {
 			const own = regimePeriods.filter((p) => p.source !== "lied");
-			expect([...new Set(own.map((p) => p.countryId))].sort((a, b) => a - b)).toEqual(
-				[3, 5, 6, 7, 8, 9, 10, 11, 12, 21],
-			);
+			expect(
+				[...new Set(own.map((p) => p.countryId))].sort((a, b) => a - b),
+			).toEqual([3, 5, 6, 7, 8, 9, 10, 11, 12, 21]);
 			for (const p of own) {
 				expect(p.source).toBe("latamap");
-				expect(p.sourceUrl).toMatch(/^https:\/\/(en|es)\.wikipedia\.org\/wiki\//);
+				expect(p.sourceUrl).toMatch(
+					/^https:\/\/(en|es)\.wikipedia\.org\/wiki\//,
+				);
 				expect(p.endYear).toBeLessThan(1840);
 			}
 		});
@@ -260,7 +275,10 @@ describe("seed data", () => {
 				.filter((l) => !l.rulerType)
 				.flatMap((l) => {
 					// The map starts in 1789.
-const first = Math.max(1789, parseSeedDate(l.tookOffice).getUTCFullYear());
+					const first = Math.max(
+						1789,
+						parseSeedDate(l.tookOffice).getUTCFullYear(),
+					);
 					const last = l.leftOffice
 						? parseSeedDate(l.leftOffice).getUTCFullYear()
 						: first;
@@ -305,8 +323,11 @@ const first = Math.max(1789, parseSeedDate(l.tookOffice).getUTCFullYear());
 					);
 					const link = source && (source.url ?? getSource(source.source).url);
 					const matches =
-						type && label === governmentTypes[type].label && link?.startsWith("https://");
-					if (!matches) problems.push(`${describeLeader(l)} ${year}: ${type} / ${label}`);
+						type &&
+						label === governmentTypes[type].label &&
+						link?.startsWith("https://");
+					if (!matches)
+						problems.push(`${describeLeader(l)} ${year}: ${type} / ${label}`);
 				}
 			}
 			expect(problems).toEqual([]);

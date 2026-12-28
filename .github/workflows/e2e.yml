@@ -1,0 +1,58 @@
+name: Browser tests
+
+# Used by ci.yml on every change, and by monthly.yml with every browser
+on:
+  workflow_call:
+    inputs:
+      all-browsers:
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+env:
+  # Throwaway values: tests use the service database and never send email
+  DATABASE_URL: postgresql://postgres:postgres@localhost:5432/latamap
+  RESEND_API_KEY: re_dummy
+
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: latamap
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps ${{ inputs.all-browsers && ' ' || 'chromium' }}
+      - run: npx prisma db migrate
+      - run: npx tsx prisma/seed.ts
+      - run: npm run build
+      - run: npm run test:e2e
+        env:
+          ALL_BROWSERS: ${{ inputs.all-browsers && 'true' || '' }}
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: playwright-report
+          path: playwright-report
+          retention-days: 7
+      # Only reports the scores, on the run's summary page. They vary too much between runs to block a change
+      - run: npx tsx scripts/lighthouse.ts
+        if: ${{ !inputs.all-browsers }}
+        continue-on-error: true

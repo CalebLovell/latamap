@@ -1,0 +1,34 @@
+name: Monthly checks
+
+on:
+  schedule:
+    - cron: "0 14 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          # LinkedIn and Twitter turn away anything that isn't a browser
+          args: >-
+            --max-retries 3
+            --accept 200..=299,403,429
+            --exclude linkedin.com
+            --exclude twitter.com
+            README.md
+            public/llms.txt
+            https://www.latamap.com
+            https://www.latamap.com/es
+            https://www.latamap.com/pt
+
+  all-browsers:
+    uses: ./.github/workflows/e2e.yml
+    with:
+      all-browsers: true

@@ -9,7 +9,9 @@ test.describe("Map Page", () => {
 
 	test("clicking a country shows data panel", async ({ page }) => {
 		await page.goto("/?country=Brazil");
-		await expect(page.getByRole("term").filter({ hasText: "Brazil" })).toBeVisible({ timeout: 15000 });
+		await expect(page.getByRole("heading", { name: "Brazil" })).toBeVisible({
+			timeout: 15000,
+		});
 	});
 
 	test("timeline navigation works", async ({ page }) => {

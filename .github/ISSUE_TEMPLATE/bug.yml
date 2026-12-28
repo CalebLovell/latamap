@@ -1,0 +1,22 @@
+name: Something is wrong
+description: A problem with the site, or a mistake in the data.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      description: What you expected and what you saw instead. For a mistake in the data, a source helps a lot.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the date and country
+      description: The address bar has both once you pick them.
+      placeholder: https://www.latamap.com/?date=1977-06-01&country=Argentina
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Safari on an iPhone

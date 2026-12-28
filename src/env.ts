@@ -3,7 +3,6 @@ import { z } from "zod";
 
 export const env = createEnv({
 	server: {
-		SERVER_URL: z.url().optional(),
 		RESEND_API_KEY: z.string().min(1),
 	},
 
@@ -13,9 +12,7 @@ export const env = createEnv({
 	 */
 	clientPrefix: "VITE_",
 
-	client: {
-		VITE_APP_TITLE: z.string().min(1).optional(),
-	},
+	client: {},
 
 	/**
 	 * What object holds the environment variables at runtime. This is usually
@@ -24,7 +21,6 @@ export const env = createEnv({
 	runtimeEnv: {
 		...import.meta.env,
 		RESEND_API_KEY: process.env.RESEND_API_KEY,
-		SERVER_URL: process.env.SERVER_URL,
 	},
 
 	/**

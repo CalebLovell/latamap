@@ -1,6 +1,10 @@
 import { cleanup, render, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { countries, leaders as seedLeaders, parseSeedDate } from "../prisma/seed/leaders";
+import {
+	countries,
+	parseSeedDate,
+	leaders as seedLeaders,
+} from "../prisma/seed/leaders";
 import { regimePeriods as seedPeriods } from "../prisma/seed/regimes";
 
 // The real seed data, in the shape the site loads it from the database.
@@ -39,9 +43,9 @@ import { Key } from "~/components/Key";
 import { Latamap } from "~/components/Latamap";
 import { countryNames } from "~/data/map";
 import {
+	getForeignRuleSource,
 	getGovernment,
 	getLeadersByDate,
-	getForeignRuleSource,
 	governmentTypes,
 	leaningLabels,
 	leanings,
@@ -51,13 +55,25 @@ import { formatDateParam, parseDateParam } from "~/utils/date";
 afterEach(cleanup);
 
 /** On the map, but left out on purpose. */
-const ignored = ["Belize", "Guyana", "Suriname", "French Guiana", "Trinidad and Tobago", "Jamaica"];
-const covered = [...countryNames].filter((name) => !ignored.includes(name)).sort();
+const ignored = [
+	"Belize",
+	"Guyana",
+	"Suriname",
+	"French Guiana",
+	"Trinidad and Tobago",
+	"Jamaica",
+];
+const covered = [...countryNames]
+	.filter((name) => !ignored.includes(name))
+	.sort();
 
 const describeLeader = (l: (typeof leaders)[number]) =>
 	`${l.id} ${l.name} (${l.Country.name}, ${formatDateParam(l.tookOffice)})`;
 
-const groupLeaders = (list: typeof leaders, key: (l: (typeof leaders)[number]) => string) => {
+const groupLeaders = (
+	list: typeof leaders,
+	key: (l: (typeof leaders)[number]) => string,
+) => {
 	const groups = new Map<string, typeof leaders>();
 	for (const l of list) groups.set(key(l), [...(groups.get(key(l)) ?? []), l]);
 	return groups;
@@ -67,18 +83,26 @@ const byCountry = groupLeaders(leaders, (l) => l.Country.name);
 /** Who the map shows on a date. On a handover day two leaders match and the site shows the first. */
 const shownOn = (country: string, date: string) => {
 	const day = parseDateParam(date);
-	const [leader] = getLeadersByDate(byCountry.get(country) ?? [], day) as typeof leaders;
+	const [leader] = getLeadersByDate(
+		byCountry.get(country) ?? [],
+		day,
+	) as typeof leaders;
 	return {
 		leader,
-		leaning: leader && leaningLabels[leader.leaning as keyof typeof leaningLabels],
+		leaning:
+			leader && leaningLabels[leader.leaning as keyof typeof leaningLabels],
 		government: getGovernment(regimePeriods, country, day, leader),
 	};
 };
 
 describe("the data is all there", () => {
 	it("covers every country on the map except the ones left out on purpose", () => {
-		expect([...new Set(leaders.map((l) => l.Country.name))].sort()).toEqual(covered);
-		expect([...new Set(regimePeriods.map((p) => p.Country.name))].sort()).toEqual(covered);
+		expect([...new Set(leaders.map((l) => l.Country.name))].sort()).toEqual(
+			covered,
+		);
+		expect(
+			[...new Set(regimePeriods.map((p) => p.Country.name))].sort(),
+		).toEqual(covered);
 	});
 
 	// Raise these when adding leaders. They catch a file or a block of leaders going missing.
@@ -106,7 +130,9 @@ describe("the data is all there", () => {
 		["Uruguay", 81],
 		["Venezuela", 76],
 	])("has at least all known leaders of %s", (country, count) => {
-		expect(leaders.filter((l) => l.Country.name === country).length).toBeGreaterThanOrEqual(count);
+		expect(
+			leaders.filter((l) => l.Country.name === country).length,
+		).toBeGreaterThanOrEqual(count);
 	});
 
 	it("shows a leader and a government type for every country, twice a year since 1789", () => {
@@ -114,7 +140,11 @@ describe("the data is all there", () => {
 		for (const country of covered) {
 			const own = byCountry.get(country) ?? [];
 			const periods = regimePeriods.filter((p) => p.Country.name === country);
-			for (let day = new Date(1789, 0, 1); day <= new Date(); day = new Date(day.getFullYear(), day.getMonth() + 6, 1)) {
+			for (
+				let day = new Date(1789, 0, 1);
+				day <= new Date();
+				day = new Date(day.getFullYear(), day.getMonth() + 6, 1)
+			) {
 				const [leader] = getLeadersByDate(own, day);
 				if (!leader || !getGovernment(periods, country, day, leader).type)
 					missing.push(`${country} ${formatDateParam(day)}`);
@@ -194,7 +224,10 @@ describe("who governed", () => {
 		["United States of America", "2000-01-01", "Center", "Democracy"],
 	])("%s on %s: %s, %s", (country, date, leaning, government) => {
 		const shown = shownOn(country, date);
-		expect([shown.leaning, shown.government.label]).toEqual([leaning, government]);
+		expect([shown.leaning, shown.government.label]).toEqual([
+			leaning,
+			government,
+		]);
 	});
 
 	it("shows the current leader of Haiti as No Data", () => {
@@ -215,15 +248,26 @@ describe("who governed", () => {
 		["Haiti", "1815-01-01", "Alexandre Pétion", "Left", closed],
 		["Haiti", "1819-01-01", "Jean-Pierre Boyer", "Center", closed],
 		["Haiti", "1830-01-01", "Jean-Pierre Boyer", "Center", closed],
-	])("shows who held power when a country was split: %s on %s is %s", (country, date, name, leaning, government) => {
-		const shown = shownOn(country, date);
-		expect([shown.leader?.name, shown.leaning, shown.government.label]).toEqual([name, leaning, government]);
-	});
+	])(
+		"shows who held power when a country was split: %s on %s is %s",
+		(country, date, name, leaning, government) => {
+			const shown = shownOn(country, date);
+			expect([
+				shown.leader?.name,
+				shown.leaning,
+				shown.government.label,
+			]).toEqual([name, leaning, government]);
+		},
+	);
 
 	it("marks every king and emperor as a monarchy, and nobody else", () => {
 		const isMonarchy = (l: (typeof leaders)[number]) =>
-			/^((First|Second) (Mexican Empire|Empire of Haiti)|Empire of Brazil|Kingdom of Brazil)$/.test(l.party);
-		const bad = leaders.filter((l) => isMonarchy(l) !== (l.rulerType === "monarchy"));
+			/^((First|Second) (Mexican Empire|Empire of Haiti)|Empire of Brazil|Kingdom of Brazil)$/.test(
+				l.party,
+			);
+		const bad = leaders.filter(
+			(l) => isMonarchy(l) !== (l.rulerType === "monarchy"),
+		);
 		expect(bad.map(describeLeader)).toEqual([]);
 	});
 
@@ -232,7 +276,8 @@ describe("who governed", () => {
 			(l) =>
 				(l.leaning === leanings.COLONIAL ||
 					["Royal Governor", "United States Government"].includes(l.party)) &&
-				getGovernment(regimePeriods, l.Country.name, l.tookOffice, l).type !== "foreignRule",
+				getGovernment(regimePeriods, l.Country.name, l.tookOffice, l).type !==
+					"foreignRule",
 		);
 		expect(bad.map(describeLeader)).toEqual([]);
 	});
@@ -248,7 +293,8 @@ describe("the same case gets the same answer", () => {
 			after.setUTCDate(after.getUTCDate() + 2);
 			return (
 				isUs &&
-				shownOn("United States of America", formatDateParam(after)).leader?.leaning !== l.leaning
+				shownOn("United States of America", formatDateParam(after)).leader
+					?.leaning !== l.leaning
 			);
 		});
 		expect(bad.map(describeLeader)).toEqual([]);
@@ -257,7 +303,11 @@ describe("the same case gets the same answer", () => {
 	it("rates leaders of several countries the same in each", () => {
 		const problems: string[] = [];
 		const compare = (a: string, b: string, from: string, to: string) => {
-			for (let day = parseDateParam(from); day < parseDateParam(to); day.setMonth(day.getMonth() + 3)) {
+			for (
+				let day = parseDateParam(from);
+				day < parseDateParam(to);
+				day.setMonth(day.getMonth() + 3)
+			) {
 				const date = formatDateParam(day);
 				const [x, y] = [shownOn(a, date), shownOn(b, date)];
 				if (x.leaning !== y.leaning || x.government.type !== y.government.type)
@@ -265,7 +315,12 @@ describe("the same case gets the same answer", () => {
 			}
 		};
 		// The Central American federation, and Panama as part of Colombia
-		for (const country of ["El Salvador", "Honduras", "Nicaragua", "Costa Rica"])
+		for (const country of [
+			"El Salvador",
+			"Honduras",
+			"Nicaragua",
+			"Costa Rica",
+		])
 			compare("Guatemala", country, "1789-01-01", "1838-01-01");
 		compare("Colombia", "Panama", "1821-12-01", "1903-11-01");
 		expect(problems).toEqual([]);
@@ -274,13 +329,28 @@ describe("the same case gets the same answer", () => {
 	it("only rates one person differently in two terms where that was checked", () => {
 		// They changed sides or were rated term by term by a dataset. See research/ for each.
 		const checked = [
-			"Alessandri", "Alarcón", "Belaúnde", "Batista", "Fernández", "Ibáñez", "Leguía", "Monagas", "Mosquera",
-			"Murillo Toro", "Núñez", "Paz Estenssoro", "Santa Anna",
+			"Alessandri",
+			"Alarcón",
+			"Belaúnde",
+			"Batista",
+			"Fernández",
+			"Ibáñez",
+			"Leguía",
+			"Monagas",
+			"Mosquera",
+			"Murillo Toro",
+			"Núñez",
+			"Paz Estenssoro",
+			"Santa Anna",
 			// Governor of Cuba under one president, then president himself
 			"Taft",
 		];
 		const people = groupLeaders(
-			leaders.filter((l) => ([leanings.LEFT, leanings.CENTRIST, leanings.RIGHT] as number[]).includes(l.leaning)),
+			leaders.filter((l) =>
+				(
+					[leanings.LEFT, leanings.CENTRIST, leanings.RIGHT] as number[]
+				).includes(l.leaning),
+			),
 			(l) => l.name.split(" - ")[0].replace(/ I+$/, ""),
 		);
 		const changed = [...people]
@@ -303,9 +373,26 @@ describe("the map, the panel and the key agree", () => {
 	const rgb = (color: string | null) => (color ?? "").replace(/\s/g, "");
 
 	it.each([
-		"1789-06-01", "1800-01-01", "1812-01-01", "1815-06-01", "1818-01-01", "1822-08-01", "1830-01-01", "1850-01-01",
-		"1862-01-01", "1872-06-01", "1882-06-01", "1900-01-01", "1906-10-01", "1920-01-01", "1934-01-01", "1950-01-01",
-		"1965-06-01", "1980-01-01", "2000-01-01", formatDateParam(new Date()),
+		"1789-06-01",
+		"1800-01-01",
+		"1812-01-01",
+		"1815-06-01",
+		"1818-01-01",
+		"1822-08-01",
+		"1830-01-01",
+		"1850-01-01",
+		"1862-01-01",
+		"1872-06-01",
+		"1882-06-01",
+		"1900-01-01",
+		"1906-10-01",
+		"1920-01-01",
+		"1934-01-01",
+		"1950-01-01",
+		"1965-06-01",
+		"1980-01-01",
+		"2000-01-01",
+		formatDateParam(new Date()),
 	])("on %s", (date) => {
 		search.date = date;
 		const { container: key } = render(<Key />);
@@ -315,8 +402,17 @@ describe("the map, the panel and the key agree", () => {
 		const swatches = new Map(
 			[...key.querySelectorAll("div.flex.items-center")].map((row) => {
 				const swatch = row.firstElementChild as HTMLElement;
-				const pattern = swatch.querySelectorAll("rect")[1]?.getAttribute("fill")?.replace("-key)", ")") ?? null;
-				return [row.textContent ?? "", swatch.tagName === "DIV" ? rgb(swatch.style.backgroundColor) : pattern];
+				const pattern =
+					swatch
+						.querySelectorAll("rect")[1]
+						?.getAttribute("fill")
+						?.replace("-key)", ")") ?? null;
+				return [
+					row.textContent ?? "",
+					swatch.tagName === "DIV"
+						? rgb(swatch.style.backgroundColor)
+						: pattern,
+				];
 			}),
 		);
 
@@ -329,8 +425,13 @@ describe("the map, the panel and the key agree", () => {
 			const pattern = visible[0] ?? null;
 
 			// The country's color and pattern are the ones the key gives for its labels
-			expect(swatches.has(leaning ?? ""), `${country}: ${leaning} in key`).toBe(true);
-			expect(rgb(shape?.getAttribute("fill") ?? null), `${country}: color`).toBe(swatches.get(leaning ?? ""));
+			expect(swatches.has(leaning ?? ""), `${country}: ${leaning} in key`).toBe(
+				true,
+			);
+			expect(
+				rgb(shape?.getAttribute("fill") ?? null),
+				`${country}: color`,
+			).toBe(swatches.get(leaning ?? ""));
 			const type = government.type && governmentTypes[government.type].label;
 			expect(swatches.has(type ?? ""), `${country}: ${type} in key`).toBe(true);
 			expect(pattern, `${country}: pattern`).toBe(swatches.get(type ?? ""));
@@ -339,12 +440,16 @@ describe("the map, the panel and the key agree", () => {
 			search.country = country;
 			const { container: panel, unmount } = render(<DataPanel />);
 			const text = (label: string) =>
-				within(panel).getByText(label).closest("dt")?.nextElementSibling?.textContent;
+				within(panel).getByText(label).closest("dt")?.nextElementSibling
+					?.textContent;
 			expect(text("Leader")).toBe(leader?.name);
 			expect(text("Political Leaning")).toBe(leaning);
 			expect(text("Regime Type")).toBe(government.label);
 			const links = (label: string) =>
-				within(panel).getByText(label).closest("dt")?.nextElementSibling?.querySelectorAll("a").length;
+				within(panel)
+					.getByText(label)
+					.closest("dt")
+					?.nextElementSibling?.querySelectorAll("a").length;
 			expect(links("Regime Type"), `${country}: government links`).toBe(1);
 			expect(links("Political Leaning"), `${country}: leaning links`).toBe(
 				leader?.leaning === leanings.UNRATED ? 0 : 1,

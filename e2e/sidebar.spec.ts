@@ -47,11 +47,14 @@ test.describe("Sidebar Menu", () => {
 		await expect(sidebar).not.toBeVisible();
 	});
 
-	test("stays open while its buttons say what they will do next", async ({ page }) => {
+	test("stays open while its buttons say what they will do next", async ({
+		page,
+	}) => {
 		await page.goto("/?menu=true");
 		await page.waitForLoadState("networkidle");
 		const sidebar = page.getByRole("dialog");
-		const press = (name: string) => sidebar.getByRole("button", { name, exact: true }).click();
+		const press = (name: string) =>
+			sidebar.getByRole("button", { name, exact: true }).click();
 
 		await press("Hide Legend");
 		await expect(page.getByText("Closed Autocracy")).not.toBeVisible();

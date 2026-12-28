@@ -1,10 +1,20 @@
 import { createServerFn } from "@tanstack/react-start";
 import { db } from "~/db";
 
-// Only the name goes to the browser. Selecting it in `include` would type Country as possibly null.
+const countries = new Map<string, { name: string }>();
+
+/**
+ * Only the name goes to the browser. Selecting it in `include` would type Country as possibly null.
+ * Rows share one object per country, which the page then holds once instead of 2,000 times.
+ */
 const withCountryName = <Row extends { Country: { name: string } }>(
 	row: Row,
-) => ({ ...row, Country: { name: row.Country.name } });
+) => {
+	const { name } = row.Country;
+	const country = countries.get(name) ?? { name };
+	countries.set(name, country);
+	return { ...row, Country: country };
+};
 
 export const fetchData = createServerFn({
 	method: "GET",
