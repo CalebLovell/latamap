@@ -19,7 +19,7 @@ export const FeedbackButton = () => {
 					search: (prev) => ({ ...prev, feedbackModal: true }),
 				})
 			}
-			className="fixed right-0 bottom-24 rounded-l-md border border-r-0 border-gray-300 bg-white px-1.5 py-3 text-xs text-gray-900 shadow transition-colors hover:bg-blue-50 hover:text-blue-900 md:top-2/5 md:bottom-auto md:-translate-y-1/2"
+			className="fixed right-0 bottom-27 rounded-l-md border border-r-0 border-gray-300 bg-white px-1.5 py-2 text-xs text-gray-900 shadow transition-colors hover:bg-blue-50 hover:text-blue-900 md:top-2/5 md:bottom-auto md:-translate-y-1/2 md:py-3"
 		>
 			<span className="rotate-180 [writing-mode:vertical-rl]">
 				{m.feedback}

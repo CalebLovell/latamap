@@ -75,3 +75,27 @@ for (const { path, event } of languages) {
 		expect((await box(page.getByRole("heading", { level: 1 }))).height, "date is on one line").toBeLessThan(30);
 	});
 }
+
+test("the speed controls fit on a phone and stay put as the speed changes", async ({ page }) => {
+	await page.setViewportSize({ width: 360, height: 600 });
+	for (const { path } of languages) {
+		await page.goto(`${path}?date=2000-09-27`);
+		const slower = page.getByTitle(/Decrease|Reducir|Diminuir/);
+		const faster = page.getByTitle(/Increase|Aumentar/);
+		// The year only shows once the page is interactive
+		await expect(page.getByRole("slider").first().getByText("2000")).toBeVisible({ timeout: 15000 });
+		const start = await box(faster);
+		await faster.click();
+		await expect(page.getByText(/1\.5x$/)).toBeVisible();
+		expect((await box(faster)).x, `at ${path}`).toBe(start.x);
+		const captions = page.locator("main p").filter({ hasText: /x$|^(Slower|Faster|Más|Mais) ?/ });
+		await expect(captions).toHaveCount(3);
+		const boxes = await Promise.all((await captions.all()).map(box));
+		boxes.slice(1).forEach((b, i) => {
+			expect(b.x - boxes[i].right, `space between captions at ${path}`).toBeGreaterThanOrEqual(4);
+		});
+		expect(boxes[0].x).toBeGreaterThanOrEqual(0);
+		expect(boxes[2].right).toBeLessThanOrEqual(360);
+		expect((await box(slower)).bottom).toBeLessThanOrEqual(600);
+	}
+});

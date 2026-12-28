@@ -13,84 +13,76 @@ type Props = {
 	setSelectedYear: (year: number) => void;
 };
 
+// Years per second at 1x. The other speeds are true multiples of it.
+const yearsPerSecond = 2;
+const speeds = [0.5, 0.75, 1, 1.5, 2, 4, 8];
+
+const captionClass =
+	"text-xs font-semibold leading-5 text-gray-900 whitespace-nowrap";
+const buttonClass =
+	"flex rounded-full p-0.5 text-gray-900 duration-150 ease-in-out enabled:hover:bg-blue-100 enabled:active:scale-95 disabled:opacity-30";
+
 export const PlaybackBar = ({ selectedYear, setSelectedYear }: Props) => {
 	const { m } = useI18n();
 	const { min, max } = timelineConfig;
 
 	const [isPlaying, setIsPlaying] = React.useState(false);
-	const speeds = [
-		{ value: 875, label: 0.25 },
-		{ value: 750, label: 0.5 },
-		{ value: 625, label: 0.75 },
-		{ value: 500, label: 1 },
-		{ value: 375, label: 1.25 },
-		{ value: 250, label: 1.5 },
-		{ value: 125, label: 1.75 },
-		{ value: 67.5, label: 2 },
-	];
-	const baseSpeed = speeds[3];
-	const [speed, setSpeed] = React.useState(baseSpeed);
+	const [speed, setSpeed] = React.useState(1);
 
-	const selectedYearRef = React.useRef(selectedYear);
-	selectedYearRef.current = selectedYear;
+	// Kept in a ref so that a new year doesn't restart the timer, which would
+	// add the time it takes to draw the map to every step.
+	const stepRef = React.useRef(() => {});
+	stepRef.current = () =>
+		setSelectedYear(selectedYear >= max ? min : selectedYear + 1);
 
 	React.useEffect(() => {
 		if (!isPlaying) return;
-		const interval = setInterval(() => {
-			const current = selectedYearRef.current;
-			if (current >= max) {
-				setSelectedYear(min);
-				return;
-			}
-			setSelectedYear(current + 1);
-		}, speed.value);
+		const interval = setInterval(
+			() => stepRef.current(),
+			1000 / (yearsPerSecond * speed),
+		);
 		return () => clearInterval(interval);
-	}, [isPlaying, speed, setSelectedYear]);
+	}, [isPlaying, speed]);
 
-	const increaseSpeed = () => {
-		const index = speeds.findIndex((s) => s.value === speed.value);
-		if (index === speeds.length - 1) return;
-		setSpeed(speeds[index + 1]);
-	};
+	const changeSpeed = (steps: number) =>
+		setSpeed(speeds[speeds.indexOf(speed) + steps] ?? speed);
 
-	const decreaseSpeed = () => {
-		const index = speeds.findIndex((s) => s.value === speed.value);
-		if (index === 0) return;
-		setSpeed(speeds[index - 1]);
-	};
+	const PlayIcon = isPlaying ? PauseCircleIcon : PlayCircleIcon;
 
 	return (
-		<div className="relative flex items-center gap-4">
-			<p className="absolute -left-19 text-sm font-bold">{m.speed}</p>
+		// Fixed columns, so the buttons stay put as the speed text gets longer
+		<div className="grid grid-cols-[repeat(3,6.5rem)] justify-items-center">
+			<p className={captionClass}>{m.slower}</p>
+			<p className={captionClass}>
+				{m.speed} {speed}x
+			</p>
+			<p className={captionClass}>{m.faster}</p>
 			<button
 				title={m.decreaseSpeed}
 				type="button"
-				className="flex rounded-full p-1.5 text-gray-900 duration-150 ease-in-out hover:bg-blue-100 active:scale-95"
-				onClick={decreaseSpeed}
+				className={buttonClass}
+				onClick={() => changeSpeed(-1)}
+				disabled={speed === speeds[0]}
 			>
 				<BackwardIcon className="h-8 w-8" />
 			</button>
 			<button
 				title={isPlaying ? m.pauseTimeline : m.playTimeline}
 				type="button"
-				className="rounded-full p-1.5 text-gray-900 duration-150 ease-in-out hover:bg-blue-100 active:scale-95"
+				className={buttonClass}
 				onClick={() => setIsPlaying(!isPlaying)}
 			>
-				{isPlaying ? (
-					<PauseCircleIcon className="h-8 w-8" />
-				) : (
-					<PlayCircleIcon className="h-8 w-8" />
-				)}
+				<PlayIcon className="h-9 w-9" />
 			</button>
 			<button
 				title={m.increaseSpeed}
 				type="button"
-				className="rounded-full p-1.5 text-gray-900 duration-150 ease-in-out hover:bg-blue-100 active:scale-95"
-				onClick={increaseSpeed}
+				className={buttonClass}
+				onClick={() => changeSpeed(1)}
+				disabled={speed === speeds[speeds.length - 1]}
 			>
 				<ForwardIcon className="h-8 w-8" />
 			</button>
-			<p className="absolute -right-12 text-sm font-bold">{speed.label}x</p>
 		</div>
 	);
 };

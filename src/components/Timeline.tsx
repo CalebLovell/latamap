@@ -34,11 +34,11 @@ export const Timeline = () => {
 	);
 
 	return (
-		<div className="mt-2 flex h-20 w-full flex-col px-2 md:px-12">
+		<div className="mt-2 flex h-24 w-full flex-col px-2 md:px-12">
 			<div className="flex h-8 w-full items-center justify-between">
 				<Slider selectedYear={selectedYear} setSelectedYear={setSelectedYear} />
 			</div>
-			<div className="flex h-12 w-full flex-col items-center justify-center">
+			<div className="mt-1 flex h-15 w-full flex-col items-center justify-center">
 				<PlaybackBar
 					selectedYear={selectedYear}
 					setSelectedYear={setSelectedYear}
