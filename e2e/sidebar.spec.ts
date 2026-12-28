@@ -11,13 +11,13 @@ test.describe("Sidebar Menu", () => {
 			sidebar.getByRole("button", { name: "Select a Date" }),
 		).toBeVisible();
 		await expect(
-			sidebar.getByRole("button", { name: "Invert Color Scheme" }),
+			sidebar.getByRole("button", { name: "Show the Left in Blue" }),
 		).toBeVisible();
 		await expect(
-			sidebar.getByRole("button", { name: "Toggle Map Key" }),
+			sidebar.getByRole("button", { name: "Hide Legend" }),
 		).toBeVisible();
 		await expect(
-			sidebar.getByRole("button", { name: "Toggle Data Panel" }),
+			sidebar.getByRole("button", { name: "Hide Data Panel" }),
 		).toBeVisible();
 	});
 
@@ -47,27 +47,27 @@ test.describe("Sidebar Menu", () => {
 		await expect(sidebar).not.toBeVisible();
 	});
 
-	test("Invert Color Scheme updates the URL search param", async ({
-		page,
-	}) => {
+	test("stays open while its buttons say what they will do next", async ({ page }) => {
 		await page.goto("/?menu=true");
 		await page.waitForLoadState("networkidle");
-		await page
-			.getByRole("dialog")
-			.getByRole("button", { name: "Invert Color Scheme" })
-			.click();
-		await expect(page).toHaveURL(/scheme=inverted/);
-	});
+		const sidebar = page.getByRole("dialog");
+		const press = (name: string) => sidebar.getByRole("button", { name, exact: true }).click();
 
-	test("Toggle Map Key hides and re-shows the legend", async ({ page }) => {
-		await page.goto("/?menu=true");
-		await page.waitForLoadState("networkidle");
+		await press("Hide Legend");
+		await expect(page.getByText("Closed Autocracy")).not.toBeVisible();
+		await press("Show Legend");
 		await expect(page.getByText("Closed Autocracy")).toBeVisible();
 
-		await page
-			.getByRole("dialog")
-			.getByRole("button", { name: "Toggle Map Key" })
-			.click();
-		await expect(page.getByText("Closed Autocracy")).not.toBeVisible();
+		await press("Hide Data Panel");
+		await expect(page.locator("dl")).not.toBeVisible();
+		await press("Show Data Panel");
+		await expect(page.locator("dl")).toBeVisible();
+
+		await press("Show the Left in Blue");
+		await expect(page).toHaveURL(/scheme=inverted/);
+		await press("Show the Left in Red");
+		await expect(page).not.toHaveURL(/scheme=inverted/);
+
+		await expect(sidebar).toBeVisible();
 	});
 });

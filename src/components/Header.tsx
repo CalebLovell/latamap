@@ -67,7 +67,7 @@ export const Header = () => {
 					</div>
 					<div className="flex justify-end">
 						<button
-							title={m.openTimeline}
+							title={timeline ? m.closeTimeline : m.openTimeline}
 							type="button"
 							className="plausible-event-name=Events flex rounded-md p-2 text-gray-900 transition duration-150 ease-in-out hover:bg-gray-200 active:scale-95"
 							onClick={() =>

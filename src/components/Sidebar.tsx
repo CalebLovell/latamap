@@ -36,7 +36,7 @@ type SidebarProps = {
 export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 	const i18n = useI18n();
 	const { m } = i18n;
-	const { menu } = route.useSearch();
+	const { key, menu, panel, scheme } = route.useSearch();
 	const navigate = useNavigate();
 
 	const sections = [
@@ -44,6 +44,7 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 			title: m.mapControls,
 			options: [
 				{
+					id: `date`,
 					title: m.selectDate,
 					onClick: () => {
 						navigate({
@@ -58,7 +59,8 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 					icon: <CalendarIcon className="h-6 w-6 text-blue-900" />,
 				},
 				{
-					title: m.invertColors,
+					id: `colors`,
+					title: scheme === `inverted` ? m.leftInRed : m.leftInBlue,
 					onClick: () =>
 						navigate({
 							from: "/{-$locale}/",
@@ -70,7 +72,8 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 					icon: <SwatchIcon className="h-6 w-6 text-blue-900" />,
 				},
 				{
-					title: m.toggleKey,
+					id: `key`,
+					title: key ? m.hideKey : m.showKey,
 					onClick: () =>
 						navigate({
 							from: "/{-$locale}/",
@@ -79,7 +82,8 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 					icon: <KeyIcon className="h-6 w-6 text-blue-900" />,
 				},
 				{
-					title: m.togglePanel,
+					id: `panel`,
+					title: panel ? m.hidePanel : m.showPanel,
 					onClick: () =>
 						navigate({
 							from: "/{-$locale}/",
@@ -183,7 +187,7 @@ export const Sidebar = ({ lastUpdated, mostRecentLeader }: SidebarProps) => {
 													{options.map((x) => (
 														<button
 															type="button"
-															key={x.title}
+															key={x.id}
 															onClick={x.onClick}
 															className="flex w-full items-center justify-between rounded-md border border-gray-400 bg-gray-200 p-2 text-center text-sm font-medium text-gray-900 transition duration-150 ease-in-out hover:bg-gray-300 active:scale-95"
 														>
