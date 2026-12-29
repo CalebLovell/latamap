@@ -39,8 +39,8 @@ jobs:
   e2e:
     uses: ./.github/workflows/e2e.yml
 
-  # Merges Dependabot's minor and patch npm updates once every check passes.
-  # Majors and GitHub Actions updates stay open for review.
+  # Merges Dependabot's npm updates, major versions too, once every check passes. One that fails stays open.
+  # GitHub Actions updates are merged by hand: a workflow's own token may not change workflow files
   merge-dependabot:
     needs: [checks, e2e]
     if: >-
@@ -54,12 +54,9 @@ jobs:
       contents: write
       pull-requests: write
     steps:
-      - id: metadata
-        uses: dependabot/fetch-metadata@25dd0e34f4fe68f24cc83900b1fe3fe149efef98 # v3
-      - if: >-
-          steps.metadata.outputs.update-type == 'version-update:semver-minor' ||
-          steps.metadata.outputs.update-type == 'version-update:semver-patch'
-        run: gh pr merge "$PR_URL" --squash --match-head-commit "$HEAD_SHA"
+      # Fails unless Dependabot wrote every commit
+      - uses: dependabot/fetch-metadata@25dd0e34f4fe68f24cc83900b1fe3fe149efef98 # v3
+      - run: gh pr merge "$PR_URL" --squash --match-head-commit "$HEAD_SHA"
         env:
           GH_TOKEN: ${{ github.token }}
           PR_URL: ${{ github.event.pull_request.html_url }}
